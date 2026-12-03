@@ -16,13 +16,13 @@
     if (el) el.classList.toggle('hidden', !visible);
   }
 
-  // Any HTTP answer (even 503 from a DB check) means the process is up. no-cors: the response is opaque, which is
-  // enough here, and it works even though /healthz is mounted before the server's CORS middleware.
+  // Any HTTP answer (even 404 or 503) means the process is up; only a network failure/timeout counts as asleep.
+  // /ping is a cheap no-DB endpoint. no-cors: the response is opaque, which is enough here.
   async function ping() {
     const ctrl = new AbortController();
     const timer = setTimeout(() => ctrl.abort(), ATTEMPT_TIMEOUT_MS);
     try {
-      await fetch(url('/healthz'), { mode: 'no-cors', cache: 'no-store', signal: ctrl.signal });
+      await fetch(url('/ping'), { mode: 'no-cors', cache: 'no-store', signal: ctrl.signal });
       return true;
     } catch {
       return false;

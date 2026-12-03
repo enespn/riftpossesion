@@ -82,6 +82,7 @@ const TRANSLATIONS = {
     err_INVALID_REQUEST: "Invalid request!",
     err_SERVER_BUSY: "The server is busy right now. Please try again in a moment.",
     connectionLost: "Connection lost. Please refresh the page to continue.",
+    tooManyConnections: "Too many connections from your network. Please try again later.",
     err_AUTH_REQUIRED: "Your session could not be verified. Reconnecting...",
     err_GAME_OVER: "The game is already over.",
     err_SESSION_REPLACED: "This game was opened in another tab. Reload this page to play here instead.",
@@ -596,6 +597,7 @@ const TRANSLATIONS = {
     err_INVALID_REQUEST: "Geçersiz istek!",
     err_SERVER_BUSY: "Sunucu şu an yoğun. Lütfen biraz sonra tekrar deneyin.",
     connectionLost: "Bağlantı kesildi. Devam etmek için sayfayı yenileyin.",
+    tooManyConnections: "Ağından çok fazla bağlantı kuruldu. Lütfen daha sonra tekrar dene.",
     err_AUTH_REQUIRED: "Oturumun doğrulanamadı. Yeniden bağlanılıyor...",
     err_GAME_OVER: "Oyun zaten bitti.",
     err_SESSION_REPLACED: "Oyun başka bir sekmede açıldı. Burada oynamak için bu sayfayı yenile.",
@@ -1110,6 +1112,7 @@ const TRANSLATIONS = {
     err_INVALID_REQUEST: "잘못된 요청입니다!",
     err_SERVER_BUSY: "서버가 현재 혼잡합니다. 잠시 후 다시 시도하세요.",
     connectionLost: "연결이 끊어졌습니다. 계속하려면 페이지를 새로고침하세요.",
+    tooManyConnections: "네트워크에서 연결이 너무 많습니다. 나중에 다시 시도해 주세요.",
     err_AUTH_REQUIRED: "세션을 확인할 수 없습니다. 다시 연결하는 중...",
     err_GAME_OVER: "게임이 이미 끝났습니다.",
     err_SESSION_REPLACED: "이 게임이 다른 탭에서 열렸습니다. 여기서 플레이하려면 페이지를 새로고침하세요.",
@@ -4919,6 +4922,30 @@ socket.on('disconnect', (reason) => {
   if (systemMsg) setText(systemMsg, 'connectionLost');
   if (optionsStartBtn) optionsStartBtn.disabled = true;
   alert(text);
+});
+
+// Per-IP connection cap: the server rejects the handshake with TOO_MANY_CONNECTIONS. Show it once, stop socket.io's
+// own retries and retry manually with a growing delay (30 s, 60 s, ... capped at 5 min) instead of hammering.
+let tooManyConnAttempts = 0;
+let tooManyConnTimer = null;
+socket.on('connect', () => {
+  tooManyConnAttempts = 0;
+});
+socket.on('connect_error', (err) => {
+  if (!err || err.message !== 'TOO_MANY_CONNECTIONS') return;
+  socket.disconnect();
+  if (tooManyConnAttempts === 0) {
+    if (optionsStatus) {
+      setText(optionsStatus, 'tooManyConnections');
+      optionsStatus.style.color = "#ef4444";
+    }
+    if (systemMsg) setText(systemMsg, 'tooManyConnections');
+    alert(tx('tooManyConnections'));
+  }
+  const delay = Math.min(30000 * 2 ** tooManyConnAttempts, 300000);
+  tooManyConnAttempts += 1;
+  clearTimeout(tooManyConnTimer);
+  tooManyConnTimer = setTimeout(() => socket.connect(), delay);
 });
 
 // ==========================================================================
