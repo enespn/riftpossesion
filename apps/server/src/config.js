@@ -34,7 +34,7 @@ const DEFAULTS = {
       write: { windowMs: 60000, max: 20 },
       read: { windowMs: 60000, max: 120 },
       analyticsHit: { windowMs: 60000, max: 30 },
-      adminFail: { windowMs: 15 * 60 * 1000, max: 10 }, // failed admin auth attempts per IP
+      adminFail: { windowMs: 24 * 60 * 60 * 1000, max: 3 }, // failed admin auth attempts per IP per 24 h (in-memory, fixed window)
     },
   },
 };

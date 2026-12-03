@@ -86,6 +86,7 @@ Anonim ziyaret/süre istatistiklerini yalnızca sen görürsün. Render > `riftp
 - `ADMIN_TOKEN`: Terminalde `node -e "console.log(require('crypto').randomBytes(24).toString('hex'))"` ile 48 karakterlik değer üret, kutuya yapıştır. En az 24 karakter olmalı; boş/kısa ise yönetici adresleri 404 verir (özellik kapalı).
 - Bu değer panelde giriş şifrendir. Bir parola yöneticisine kaydet, sohbete/GitHub'a yapıştırma. Değiştirmek için aynı yerde yenisini yaz.
 - Veri 5 dakikada bir toplu olarak Neon'a yazılır (veritabanını sürekli uyanık tutmaz), 90 günden eski kayıtlar silinir. IP, çerez veya tarayıcı bilgisi saklanmaz.
+- Kaba kuvvet koruması: bir IP'den 24 saatte en fazla 3 başarısız giriş denemesi; sonrasında o IP 429 alır (doğru token yine geçer). Sayaç bellekte tutulur, Render yeniden başlatma/dağıtımda sıfırlanır; IP kaydedilmez. Kendi yanlış denemelerinle kilitlenirsen doğru token'la girebilirsin.
 - İlk dağıtımda `004_analytics.sql` migration'ı açılışta otomatik çalışır.
 
 ## 7. Kötü bir dağıtımı geri alma

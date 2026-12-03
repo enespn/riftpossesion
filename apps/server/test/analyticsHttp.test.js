@@ -97,11 +97,19 @@ describe('analytics hit + admin stats', () => {
   });
 
   it('rate limits failed admin attempts but not successful ones', async () => {
-    // Limit is 3 failures per window; 2 were used above, so the loop crosses it. A correct token is never blocked.
-    const statuses = [];
-    for (let i = 0; i < 3; i++) statuses.push((await req(base, 'GET', '/api/admin/ping')).status);
-    expect(statuses).toContain(429);
+    // Limit is 3 failures per window; 2 were used above (and the correct-token calls did not count).
+    expect((await req(base, 'GET', '/api/admin/ping')).status).toBe(401); // 3rd failure
+    const locked = await req(base, 'GET', '/api/admin/ping', undefined, bearer('wrong-token-wrong-token-xx'));
+    expect(locked.status).toBe(429); // 4th wrong attempt
+    expect(await locked.json()).toEqual({ error: 'RATE_LIMITED' });
+    // A correct token is never blocked, even while locked out.
     for (let i = 0; i < 6; i++) expect((await req(base, 'GET', '/api/admin/ping', undefined, bearer(ADMIN))).status).toBe(204);
+    expect((await req(base, 'GET', '/api/admin/stats', undefined, bearer(ADMIN))).status).toBe(200);
+  });
+
+  it('ships defaults of 3 failed admin attempts per 24 hours', () => {
+    const cfg = buildConfig({ CORS_ORIGIN: ALLOWED, SESSION_SECRET: SECRET, STORAGE: 'memory' });
+    expect(cfg.rateLimits.http.adminFail).toEqual({ windowMs: 24 * 60 * 60 * 1000, max: 3 });
   });
 
   it('rate limits hits per IP', async () => {
