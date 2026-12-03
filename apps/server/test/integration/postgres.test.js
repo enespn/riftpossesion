@@ -249,6 +249,44 @@ describe.skipIf(!DATABASE_URL)('postgres integration', () => {
     expect(await repo.getDailyRun(p.playerId, '2031-05-05')).toBeNull();
   });
 
+  it('site_sessions: upsert merges with LEAST/GREATEST, list and delete work', async () => {
+    const t = (iso) => new Date(iso);
+    const s1 = crypto.randomUUID();
+    const s2 = crypto.randomUUID();
+    const v1 = crypto.randomUUID();
+    const v2 = crypto.randomUUID();
+    const { rows: tbl } = await helperPool.query(
+      "SELECT count(*)::int AS n FROM information_schema.tables WHERE table_schema = $1 AND table_name = 'site_sessions'",
+      [SCHEMA],
+    );
+    expect(tbl[0].n).toBe(1);
+
+    await repo.upsertSiteSessions([]);
+    await repo.upsertSiteSessions([
+      { sessionId: s1, visitorId: v1, startedAt: t('2031-06-01T10:00:00Z'), lastSeenAt: t('2031-06-01T10:05:00Z') },
+      { sessionId: s2, visitorId: v2, startedAt: t('2031-01-01T10:00:00Z'), lastSeenAt: t('2031-01-01T10:01:00Z') },
+    ]);
+    // earlier start + later last seen widens; a later start / earlier last seen must not shrink it
+    await repo.upsertSiteSessions([
+      { sessionId: s1, visitorId: v1, startedAt: t('2031-06-01T09:50:00Z'), lastSeenAt: t('2031-06-01T10:20:00Z') },
+    ]);
+    await repo.upsertSiteSessions([
+      { sessionId: s1, visitorId: v1, startedAt: t('2031-06-01T10:30:00Z'), lastSeenAt: t('2031-06-01T10:10:00Z') },
+    ]);
+
+    const list = await repo.listSiteSessions(t('2031-01-01T00:00:00Z'));
+    expect(list).toHaveLength(2);
+    const a = list.find((r) => r.sessionId === s1);
+    expect(a.visitorId).toBe(v1);
+    expect(new Date(a.startedAt).toISOString()).toBe('2031-06-01T09:50:00.000Z');
+    expect(new Date(a.lastSeenAt).toISOString()).toBe('2031-06-01T10:20:00.000Z');
+
+    expect(await repo.listSiteSessions(t('2031-03-01T00:00:00Z'))).toHaveLength(1);
+    expect(await repo.deleteSiteSessionsBefore(t('2031-03-01T00:00:00Z'))).toBe(1);
+    const left = await repo.listSiteSessions(t('2030-01-01T00:00:00Z'));
+    expect(left.map((r) => r.sessionId)).toEqual([s1]);
+  });
+
   it('healthz reports the database as up', async () => {
     const res = await (await fetch(`${base}/healthz`)).json();
     expect(res).toEqual({ ok: true, db: 'up' });
