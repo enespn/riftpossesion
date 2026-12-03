@@ -2,7 +2,7 @@
 # the API + Socket.IO and still serves public/ as a fallback.
 #
 # Values to enter in the Render dashboard when the Blueprint asks (sync: false keys, never stored in git):
-#   CORS_ORIGIN    = https://riftpossession.pages.dev
+#   CORS_ORIGIN    = https://riftpossesion.pages.dev
 #   DATABASE_URL   = Neon POOLED connection string (host contains "-pooler", ends with sslmode=require)
 #   SESSION_SECRET = random hex, at least 32 chars:  node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
 # Service URL: https://riftpossession-server.onrender.com (Frankfurt, same area as Neon AWS eu-central-1).
@@ -31,7 +31,7 @@ services:
       # One Render proxy hop: without it every client shares one IP in REST rate limits.
       - key: TRUST_PROXY
         value: "1"
-      # Comma-separated browser origins allowed for REST + Socket.IO: https://riftpossession.pages.dev
+      # Comma-separated browser origins allowed for REST + Socket.IO: https://riftpossesion.pages.dev
       - key: CORS_ORIGIN
         sync: false
       # Neon pooler connection string (sslmode=require).

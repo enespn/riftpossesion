@@ -2,7 +2,7 @@
 
 Adlar sabit:
 
-- Site: https://riftpossession.pages.dev (Cloudflare Pages)
+- Site: https://riftpossesion.pages.dev (Cloudflare Pages)
 - Sunucu: https://riftpossession-server.onrender.com (Render, bölge Frankfurt)
 - Veritabanı: Neon (AWS eu-central-1), zaten oluşturulmuş olmalı
 
@@ -25,7 +25,7 @@ Yalnızca Render panelindeki ilgili kutuya yaz.
 1. https://render.com > `Get Started` > `GitHub ile giriş`. Kart istemez, `Free` planı seç.
 2. Sol üst `New +` > `Blueprint`. GitHub'ı bağla (`Connect GitHub`), repoya erişim ver, `rift-possession` reposunu seç > `Connect`.
 3. Render `render.yaml` dosyasını okur ve `riftpossession-server` servisini (Free, Frankfurt) gösterir. Senden 3 değer ister:
-   - `CORS_ORIGIN`: `https://riftpossession.pages.dev`
+   - `CORS_ORIGIN`: `https://riftpossesion.pages.dev`
    - `DATABASE_URL`: Neon'dan al. https://console.neon.tech > projen > `Dashboard` > `Connect` düğmesi. "Connection pooling" kutusunu AÇIK yap (adres içinde `-pooler` geçer). Gösterilen adresi (`postgresql://...sslmode=require`) kopyala, Render'daki kutuya yapıştır. Parola için "Show password" gerekebilir.
    - `SESSION_SECRET`: Terminalde `node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"` çalıştır, çıkan 64 karakteri kutuya yapıştır. Bir yere not etme, kaybolursa yenisini üretmen yeterli (herkes yeniden misafir olur).
 4. `Deploy Blueprint` / `Apply`. İlk kurulum birkaç dakika sürer. Loglarda `migrations` satırları ve "listening" görünmeli.
@@ -38,7 +38,7 @@ Not: Free planda sunucu 15 dk istek gelmezse uyur, ilk istekte ~30-60 sn'de uyan
 1. https://dash.cloudflare.com > giriş/kayıt (kart istemez). Sol menü `Workers & Pages` > `Create` > `Pages` sekmesi > `Connect to Git`.
 2. GitHub'ı bağla, `rift-possession` reposunu seç > `Begin setup`.
 3. Ayarlar:
-   - Project name: `riftpossession` (adres `riftpossession.pages.dev` olur)
+   - Project name: `riftpossesion` (adres `riftpossesion.pages.dev` olur)
    - Production branch: `main`
    - Framework preset: `None`
    - Build command: boş bırak
@@ -52,9 +52,9 @@ Tarayıcıda sırayla aç:
 
 1. https://riftpossession-server.onrender.com/ping  → `{"ok":true}` görmelisin (veritabanına dokunmaz).
 2. https://riftpossession-server.onrender.com/healthz  → `{"ok":true,"db":"up"}` görmelisin. `db` `down` ise DATABASE_URL yanlıştır (bölüm 6'daki gibi güncelle). `memory` yazıyorsa DATABASE_URL hiç girilmemiştir.
-3. https://riftpossession.pages.dev aç, `Solo` modunda bir oyun başlat, birkaç hamle yap, oyunu bitir. Skor ekranı gelmeli.
+3. https://riftpossesion.pages.dev aç, `Solo` modunda bir oyun başlat, birkaç hamle yap, oyunu bitir. Skor ekranı gelmeli.
 4. Günlük mod ve sıralama sayfasını aç; hata bandı çıkmamalı.
-5. Sorun varsa tarayıcıda F12 > Console'da kırmızı hatalara bak. "CORS" geçiyorsa Render'daki `CORS_ORIGIN` değerinin tam `https://riftpossession.pages.dev` (sonda `/` yok) olduğunu doğrula.
+5. Sorun varsa tarayıcıda F12 > Console'da kırmızı hatalara bak. "CORS" geçiyorsa Render'daki `CORS_ORIGIN` değerinin tam `https://riftpossesion.pages.dev` (sonda `/` yok) olduğunu doğrula.
 
 ## 5. UptimeRobot (sunucuyu uyanık tutma ve çökme uyarısı)
 
@@ -89,6 +89,6 @@ Render (sunucu):
 4. Not: Veritabanı değişiklikleri (migration) geri alınmaz. Bu yüzden şema değişen dağıtımlardan önce bana haber ver.
 
 Cloudflare Pages (site):
-1. Cloudflare > `Workers & Pages` > `riftpossession` > `Deployments`.
+1. Cloudflare > `Workers & Pages` > `riftpossesion` > `Deployments`.
 2. Eski, başarılı bir dağıtımın yanındaki `...` > `Rollback to this deployment` (ya da `Promote to production`). Site saniyeler içinde eski sürüme döner.
 3. Yine kalıcı çözüm için kötü commit'i `git revert` ile geri al ve push et.
