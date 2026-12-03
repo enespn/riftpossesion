@@ -84,6 +84,13 @@ function createApp(config, options = {}) {
   const payloads = createPayloads(engine);
   const membership = createMembership({ io, config, rooms, timer, lifecycle, daily, payloads, engine, logger });
 
+  // Liveness probe for the host health check / uptime monitors. Never touches the database (unlike /healthz),
+  // so frequent probes cannot keep a scale-to-zero Neon compute awake. Mounted before all other middleware.
+  app.get('/ping', (req, res) => {
+    res.set('Cache-Control', 'no-store');
+    res.json({ ok: true });
+  });
+
   // Strict CSP (no inline script/style, same-origin only). Cross-origin resource policy is relaxed
   // so a separately hosted frontend can load the assets; COEP stays off (nothing needs isolation).
   app.use(

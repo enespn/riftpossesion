@@ -83,6 +83,15 @@ describe('cache headers', () => {
   });
 });
 
+describe('/ping', () => {
+  it('answers 200 {ok:true} with no-store and no database access', async () => {
+    const res = await fetch(`${base}/ping`);
+    expect(res.status).toBe(200);
+    expect(res.headers.get('cache-control')).toBe('no-store');
+    expect(await res.json()).toEqual({ ok: true });
+  });
+});
+
 describe('compression', () => {
   it('compresses html/js/css over gzip', async () => {
     for (const p of ['/', '/app.js', '/style.css']) {

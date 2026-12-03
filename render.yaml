@@ -1,9 +1,16 @@
 # Render Blueprint (free plan). The web client is hosted separately (Cloudflare Pages); this service runs
 # the API + Socket.IO and still serves public/ as a fallback.
+#
+# Values to enter in the Render dashboard when the Blueprint asks (sync: false keys, never stored in git):
+#   CORS_ORIGIN    = https://riftpossession.pages.dev
+#   DATABASE_URL   = Neon POOLED connection string (host contains "-pooler", ends with sslmode=require)
+#   SESSION_SECRET = random hex, at least 32 chars:  node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+# Service URL: https://riftpossession-server.onrender.com (Frankfurt, same area as Neon AWS eu-central-1).
 services:
   - type: web
-    name: rift-possession
+    name: riftpossession-server
     runtime: node
+    region: frankfurt
     plan: free
     # Runtime needs no devDependencies (pino-pretty is dev-only and skipped when NODE_ENV=production).
     buildCommand: npm ci --omit=dev
@@ -12,22 +19,24 @@ services:
     # advisory lock, and the service runs a single instance. A failed migration stops the boot (exit 1)
     # and Render keeps the previous deploy serving.
     startCommand: npm run db:migrate && npm start
-    healthCheckPath: /healthz
+    # /ping does not touch the database (/healthz does), so probes never wake the Neon free-tier compute.
+    healthCheckPath: /ping
     autoDeploy: true
     envVars:
       - key: NODE_ENV
         value: production
+      # package.json engines require >=22.12 (require(esm) of game-core is unflagged from 22.12).
       - key: NODE_VERSION
         value: "22"
       # One Render proxy hop: without it every client shares one IP in REST rate limits.
       - key: TRUST_PROXY
         value: "1"
-      # Comma-separated browser origins allowed for REST + Socket.IO, e.g. https://<name>.pages.dev
+      # Comma-separated browser origins allowed for REST + Socket.IO: https://riftpossession.pages.dev
       - key: CORS_ORIGIN
         sync: false
       # Neon pooler connection string (sslmode=require).
       - key: DATABASE_URL
         sync: false
-      # Signs guest tokens (min 16 chars). Changing it invalidates every issued token.
+      # Signs guest tokens (min 16 chars; use 32+ hex). Changing it invalidates every issued token.
       - key: SESSION_SECRET
         sync: false
