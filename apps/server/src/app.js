@@ -181,7 +181,10 @@ function createApp(config, options = {}) {
   app.use((req, res, next) => {
     if (req.method !== 'GET' || req.path.startsWith('/api') || req.path.startsWith('/socket.io')) return next();
     res.setHeader('Cache-Control', CACHE_CONTROL_REVALIDATE);
-    res.sendFile(path.join(config.publicDir, 'index.html'));
+    // /admin (without extension) is the static admin stats page, like Cloudflare Pages' pretty URLs.
+    const isAdminPage = req.path === '/admin';
+    if (isAdminPage) res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+    res.sendFile(path.join(config.publicDir, isAdminPage ? 'admin.html' : 'index.html'));
   });
 
   // eslint-disable-next-line no-unused-vars -- Express identifies error handlers by their 4-argument signature

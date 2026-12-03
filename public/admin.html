@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#091428">
+  <title>Stats</title>
+  <link rel="icon" type="image/png" href="assets/icons/icon-192.png">
+  <link rel="stylesheet" href="admin.css">
+  <script src="config.js"></script>
+</head>
+<body>
+<main class="adm">
+  <h1 id="adm-title"></h1>
+
+  <section id="adm-login" class="adm-panel">
+    <label for="adm-token" id="adm-token-label"></label>
+    <input id="adm-token" type="password" autocomplete="off" spellcheck="false">
+    <button id="adm-login-btn" type="button"></button>
+  </section>
+
+  <section id="adm-dash" class="adm-hidden">
+    <div class="adm-bar">
+      <div class="adm-live"><span id="adm-live-label"></span> <strong id="adm-live-value">-</strong></div>
+      <div class="adm-actions">
+        <button id="adm-refresh" type="button"></button>
+        <button id="adm-logout" type="button" class="adm-secondary"></button>
+      </div>
+    </div>
+    <div class="adm-cards" id="adm-cards"></div>
+    <h2 id="adm-daily-title"></h2>
+    <div class="adm-table-wrap">
+      <table class="adm-table">
+        <thead><tr><th id="adm-th-date"></th><th id="adm-th-visitors"></th><th id="adm-th-sessions"></th><th id="adm-th-avg"></th></tr></thead>
+        <tbody id="adm-rows"></tbody>
+      </table>
+    </div>
+    <p id="adm-updated" class="adm-muted"></p>
+  </section>
+
+  <p id="adm-msg" class="adm-msg" role="alert"></p>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>
