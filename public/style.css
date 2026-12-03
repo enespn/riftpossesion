@@ -3791,3 +3791,102 @@ body.device-mobile .legal-links .footer-highlight-link { min-height: 44px; }
 
 /* Allow pinch-zoom (accessibility) but suppress double-tap zoom so rapid taps on the board and buttons never zoom the page */
 html, body { touch-action: manipulation; }
+
+/* ==========================================================================
+   Mobile performance: no heavy animations, blur or SVG filters on phones.
+   Desktop rules above are untouched; everything here is scoped to small/touch screens.
+   ========================================================================== */
+@media (max-width: 768px), (hover: none) and (pointer: coarse) {
+  /* Cosmic background: keep as static decoration */
+  .lol-cosmic-nebula { filter: none; animation: none; }
+  .lol-magic-mist,
+  .lol-hex-constellation,
+  .lol-star-runes-grid,
+  .lol-runic-compass,
+  .lol-runic-circle::before,
+  .lol-runic-circle::after { animation: none; }
+  .lol-hex-constellation { filter: none; }
+
+  /* Backdrop blur off, backgrounds slightly more opaque to compensate */
+  #game-header {
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.97) 0%, rgba(10, 15, 29, 0.95) 100%);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .lobby-card {
+    background: rgba(11, 18, 33, 0.96);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .start-screen-footer.hextech-footer {
+    background: radial-gradient(ellipse at top, rgba(15, 23, 42, 0.94) 0%, rgba(5, 10, 20, 0.97) 100%);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  #action-panel {
+    background: linear-gradient(0deg, rgba(10, 15, 29, 0.98) 0%, rgba(15, 23, 42, 0.96) 100%);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .modal-overlay {
+    background: rgba(3, 7, 18, 0.94);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .lang-selector-corner {
+    background: rgba(15, 23, 42, 0.96);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  /* Board SVG: drop heavy filters */
+  svg#hex-grid,
+  .hex-skin-tag,
+  .hex-region-crest,
+  .hex-icon-img,
+  .hex-icon-group,
+  .hex-claimed-champ,
+  .hex-claimed-img,
+  .hex-claimed-border,
+  .hex-tile.owner-1.solo-tier-1 .hex-polygon,
+  .hex-tile.owner-1.solo-tier-2 .hex-polygon,
+  .hex-tile.owner-1.solo-tier-3 .hex-polygon,
+  .hex-tile.owner-1.solo-tier-4 .hex-polygon,
+  .hex-tile.owner-1.solo-tier-5 .hex-polygon,
+  .hex-tile.selected .hex-polygon { filter: none; }
+
+  /* Capture pop: transform only (no filter animation) */
+  @keyframes capturePop {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.22); }
+    100% { transform: scale(1); }
+  }
+  @keyframes champFlashFade {
+    0% { opacity: 0; transform: scale(0.7) translateY(4px); }
+    20% { opacity: 1; transform: scale(1.15) translateY(0); }
+    30% { opacity: 1; transform: scale(1) translateY(0); }
+    75% { opacity: 1; transform: scale(1) translateY(0); }
+    100% { opacity: 0; transform: scale(0.9) translateY(-6px); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lol-cosmic-nebula,
+  .lol-magic-mist,
+  .lol-hex-constellation,
+  .lol-star-runes-grid,
+  .lol-runic-compass,
+  .lol-runic-circle::before,
+  .lol-runic-circle::after,
+  .status-indicator-live .dot,
+  .menu-restart-notification .pulse-dot,
+  .header-mini-btn.endgame-btn,
+  .timer-numeric-pill.danger,
+  .pulse-ring { animation: none; }
+  [class*="pulse"] { animation: none; }
+  .hex-inner,
+  .hex-polygon,
+  .hex-tile:not(.owner-0) .hex-region-crest,
+  .hex-tile:not(.owner-0) .hex-icon-group,
+  .lang-selector-corner { transition: none; }
+}
