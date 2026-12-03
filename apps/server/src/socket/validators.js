@@ -51,6 +51,13 @@ const socketEvents = {
 const rest = {
   playerCreate: z.object({ nickname: nickname.optional() }),
   playerRename: z.object({ nickname }),
+  analyticsHit: z
+    .object({
+      visitorId: z.string().uuid(),
+      sessionId: z.string().uuid(),
+      type: z.enum(['start', 'beat', 'end']),
+    })
+    .strict(),
   leaderboardQuery: z.object({
     date: z
       .string()

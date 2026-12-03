@@ -181,6 +181,45 @@ function createPgRepository({ databaseUrl, schema = null, logger = console }) {
       return rows[0].n;
     },
 
+    // Site analytics. Batched upsert (one statement per chunk); an existing row keeps the earliest start / latest beat.
+    async upsertSiteSessions(rows) {
+      for (let i = 0; i < rows.length; i += 1000) {
+        const chunk = rows.slice(i, i + 1000);
+        await pool.query(
+          `INSERT INTO ${t('site_sessions')} (session_id, visitor_id, started_at, last_seen_at)
+           SELECT * FROM unnest($1::uuid[], $2::uuid[], $3::timestamptz[], $4::timestamptz[])
+           ON CONFLICT (session_id) DO UPDATE SET
+             started_at = LEAST(${t('site_sessions')}.started_at, EXCLUDED.started_at),
+             last_seen_at = GREATEST(${t('site_sessions')}.last_seen_at, EXCLUDED.last_seen_at)`,
+          [
+            chunk.map((r) => r.sessionId),
+            chunk.map((r) => r.visitorId),
+            chunk.map((r) => r.startedAt),
+            chunk.map((r) => r.lastSeenAt),
+          ],
+        );
+      }
+    },
+
+    async listSiteSessions(since) {
+      const { rows } = await pool.query(
+        `SELECT session_id, visitor_id, started_at, last_seen_at FROM ${t('site_sessions')}
+         WHERE started_at >= $1 LIMIT 500000`,
+        [since],
+      );
+      return rows.map((r) => ({
+        sessionId: r.session_id,
+        visitorId: r.visitor_id,
+        startedAt: r.started_at,
+        lastSeenAt: r.last_seen_at,
+      }));
+    },
+
+    async deleteSiteSessionsBefore(cutoff) {
+      const { rowCount } = await pool.query(`DELETE FROM ${t('site_sessions')} WHERE started_at < $1`, [cutoff]);
+      return rowCount;
+    },
+
     async recordMatch(m) {
       await pool.query(
         `INSERT INTO ${t('matches')}

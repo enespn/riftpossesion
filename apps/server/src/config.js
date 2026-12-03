@@ -33,6 +33,8 @@ const DEFAULTS = {
       createPlayer: { windowMs: 60000, max: 5 },
       write: { windowMs: 60000, max: 20 },
       read: { windowMs: 60000, max: 120 },
+      analyticsHit: { windowMs: 60000, max: 30 },
+      adminFail: { windowMs: 15 * 60 * 1000, max: 10 }, // failed admin auth attempts per IP
     },
   },
 };
@@ -134,6 +136,8 @@ function buildConfig(env = process.env, overrides = {}) {
     host: '0.0.0.0',
     corsOrigins: parseOrigins(env.CORS_ORIGIN, port),
     trustProxy: parseTrustProxy(env.TRUST_PROXY),
+    // Admin stats API token. Shorter than 24 chars (or unset) = feature off. Never logged.
+    adminToken: (env.ADMIN_TOKEN || '').trim(),
     publicDir: path.join(ROOT_DIR, 'public'),
     ...DEFAULTS,
     reconnectGraceSeconds: parseGraceSeconds(env.RECONNECT_GRACE_SECONDS),

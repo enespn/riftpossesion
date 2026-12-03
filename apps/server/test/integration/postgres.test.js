@@ -30,7 +30,7 @@ describe.skipIf(!DATABASE_URL)('postgres integration', () => {
     ({ pool: helperPool } = createPool(DATABASE_URL, { logger: quiet, max: 2 }));
 
     const applied = await migrate.runMigrations(helperPool, { schema: SCHEMA, logger: quiet });
-    expect(applied).toEqual(['001_init.sql', '002_answer_reports.sql', '003_drop_answer_reports.sql']);
+    expect(applied).toEqual(['001_init.sql', '002_answer_reports.sql', '003_drop_answer_reports.sql', '004_analytics.sql']);
 
     const config = buildConfig({ SESSION_SECRET: SECRET, DATABASE_URL }, { dbSchema: SCHEMA, ...RELAXED_LIMITS });
     instance = createApp(config, { logger: quiet });

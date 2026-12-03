@@ -80,6 +80,14 @@ Parola sızdı sanıyorsan ya da düzenli yenilemek istersen:
 
 SESSION_SECRET değiştirmek istersen aynı yerde değiştir; tüm misafir token'ları geçersiz olur (oyuncular yeniden misafir olur, günlük mod kayıtları DB'de kalır).
 
+## 6b. Yönetici istatistik paneli (ADMIN_TOKEN)
+
+Anonim ziyaret/süre istatistiklerini yalnızca sen görürsün. Render > `riftpossession-server` > `Environment` > `Add Environment Variable`:
+- `ADMIN_TOKEN`: Terminalde `node -e "console.log(require('crypto').randomBytes(24).toString('hex'))"` ile 48 karakterlik değer üret, kutuya yapıştır. En az 24 karakter olmalı; boş/kısa ise yönetici adresleri 404 verir (özellik kapalı).
+- Bu değer panelde giriş şifrendir. Bir parola yöneticisine kaydet, sohbete/GitHub'a yapıştırma. Değiştirmek için aynı yerde yenisini yaz.
+- Veri 5 dakikada bir toplu olarak Neon'a yazılır (veritabanını sürekli uyanık tutmaz), 90 günden eski kayıtlar silinir. IP, çerez veya tarayıcı bilgisi saklanmaz.
+- İlk dağıtımda `004_analytics.sql` migration'ı açılışta otomatik çalışır.
+
 ## 7. Kötü bir dağıtımı geri alma
 
 Render (sunucu):

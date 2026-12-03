@@ -40,3 +40,6 @@ services:
       # Signs guest tokens (min 16 chars; use 32+ hex). Changing it invalidates every issued token.
       - key: SESSION_SECRET
         sync: false
+      # Admin stats panel token (min 24 chars, 48+ hex recommended). Unset = admin API off (404).
+      - key: ADMIN_TOKEN
+        sync: false

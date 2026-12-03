@@ -19,6 +19,8 @@ const { createPlayerService } = require('./services/playerService');
 const { createLeaderboardService } = require('./services/leaderboardService');
 const { createDailyService } = require('./services/dailyService');
 const { createGameRecorder } = require('./services/gameRecorder');
+const { createAnalyticsService } = require('./services/analyticsService');
+const { analyticsRouter, adminRouter, createAdminAuth } = require('./http/routes/analytics');
 const { createLifecycle } = require('./rooms/lifecycle');
 const { createOriginCheck } = require('./http/origin');
 const { cspOptions } = require('./http/csp');
@@ -73,6 +75,8 @@ function createApp(config, options = {}) {
     staleAfterSeconds: DAILY_SECONDS + config.reconnectGraceSeconds + config.daily.staleExtraSeconds,
   });
   const recorder = createGameRecorder({ repo, daily, logger });
+  const analytics = createAnalyticsService({ repo, logger });
+  const adminAuth = createAdminAuth(config.adminToken);
   const requireAuth = createRequireAuth({ tokens, players });
   const optionalAuth = createOptionalAuth({ tokens });
 
@@ -145,6 +149,31 @@ function createApp(config, options = {}) {
     }),
   );
 
+  app.use(
+    '/api/analytics',
+    analyticsRouter({
+      analytics,
+      adminAuth,
+      hitLimiter: restLimiter(config.rateLimits.http.analyticsHit),
+    }),
+  );
+  app.use(
+    '/api/admin',
+    adminRouter({
+      analytics,
+      adminAuth,
+      failLimiter: rateLimit({
+        windowMs: config.rateLimits.http.adminFail.windowMs,
+        limit: config.rateLimits.http.adminFail.max,
+        skipSuccessfulRequests: true, // only failed (401) attempts count
+        skip: (req) => adminAuth.isAdmin(req), // a correct token is never blocked (e.g. admin behind a shared IP)
+        standardHeaders: 'draft-8',
+        legacyHeaders: false,
+        message: { error: 'RATE_LIMITED' },
+      }),
+    }),
+  );
+
   // Unknown API routes answer JSON (not Express' default HTML page).
   app.use('/api', (req, res) => res.status(404).json({ error: 'NOT_FOUND' }));
 
@@ -189,6 +218,7 @@ function createApp(config, options = {}) {
     daily.cleanupStale();
     maintenanceTimer = setInterval(() => daily.cleanupStale(), config.daily.staleCleanupIntervalMs);
     if (maintenanceTimer.unref) maintenanceTimer.unref();
+    analytics.start();
   }
 
   function close() {
@@ -203,7 +233,7 @@ function createApp(config, options = {}) {
   async function shutdown() {
     for (const room of rooms.rooms.values()) if (room.dailyRun) daily.finishRoom(room);
     close();
-    await Promise.allSettled([daily.drain(), recorder.drain()]);
+    await Promise.allSettled([daily.drain(), recorder.drain(), analytics.stop()]);
     await repo.close();
   }
 
@@ -222,6 +252,7 @@ function createApp(config, options = {}) {
     leaderboard,
     daily,
     recorder,
+    analytics,
     logger,
     startBackgroundJobs,
     close,

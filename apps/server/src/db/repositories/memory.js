@@ -7,6 +7,7 @@ function createMemoryRepository() {
   const players = new Map(); // id -> { id, nickname, createdAt, lastSeenAt }
   const dailyRuns = new Map(); // `${playerId}|${date}` -> run
   const matches = [];
+  const siteSessions = new Map(); // sessionId -> { sessionId, visitorId, startedAt, lastSeenAt }
   let finishSeq = 0;
 
   const key = (playerId, date) => `${playerId}|${date}`;
@@ -151,6 +152,35 @@ function createMemoryRepository() {
 
     async recordMatch(match) {
       matches.push({ ...match, id: matches.length + 1 });
+    },
+
+    // Site analytics (see services/analyticsService.js). rows: [{ sessionId, visitorId, startedAt: Date, lastSeenAt: Date }]
+    async upsertSiteSessions(rows) {
+      for (const r of rows) {
+        const cur = siteSessions.get(r.sessionId);
+        siteSessions.set(r.sessionId, {
+          sessionId: r.sessionId,
+          visitorId: cur ? cur.visitorId : r.visitorId,
+          startedAt: cur && cur.startedAt < r.startedAt ? cur.startedAt : r.startedAt,
+          lastSeenAt: cur && cur.lastSeenAt > r.lastSeenAt ? cur.lastSeenAt : r.lastSeenAt,
+        });
+      }
+    },
+
+    async listSiteSessions(since) {
+      return [...siteSessions.values()].filter((s) => s.startedAt >= since).map((s) => ({ ...s }));
+    },
+
+    // Returns the number of deleted rows.
+    async deleteSiteSessionsBefore(cutoff) {
+      let n = 0;
+      for (const [id, s] of siteSessions) {
+        if (s.startedAt < cutoff) {
+          siteSessions.delete(id);
+          n++;
+        }
+      }
+      return n;
     },
 
     // Test helpers.
