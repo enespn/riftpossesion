@@ -1,0 +1,86 @@
+{
+  "machine": {
+    "cpuModel": "AMD Ryzen 5 3500U with Radeon Vega Mobile Gfx",
+    "logicalCpus": 8,
+    "totalMemGB": 6.9,
+    "node": "v26.14.0",
+    "platform": "win32 10.0.22631"
+  },
+  "loads": 200,
+  "scenarios": {
+    "lobby (html+css+js+socket.io+3 icons)": {
+      "filesPerLoad": 8,
+      "bytesPerLoad": 182559,
+      "loads": 200,
+      "wallSec": 2.6,
+      "serverCpuMsPer100Loads": 484.5
+    },
+    "lobby + 1 game (37 board icons + 25 champion portraits)": {
+      "filesPerLoad": 70,
+      "bytesPerLoad": 1470363,
+      "loads": 200,
+      "wallSec": 8.8,
+      "serverCpuMsPer100Loads": 2492.5
+    }
+  },
+  "compression": {
+    "index.html": {
+      "raw": 44367,
+      "gzip": 10749,
+      "brotli": 8670
+    },
+    "app.js": {
+      "raw": 216967,
+      "gzip": 54122,
+      "brotli": 43343
+    },
+    "style.css": {
+      "raw": 83439,
+      "gzip": 15894,
+      "brotli": 13018
+    },
+    "socket.io.js": {
+      "raw": 153519,
+      "gzip": 37501,
+      "brotli": 31451
+    }
+  },
+  "headers": {
+    "/": {
+      "encoding": "br",
+      "cacheControl": "no-cache",
+      "bytes": 10754
+    },
+    "/app.js": {
+      "encoding": "br",
+      "cacheControl": "no-cache",
+      "bytes": 53461
+    },
+    "/style.css": {
+      "encoding": "br",
+      "cacheControl": "no-cache",
+      "bytes": 16865
+    },
+    "/socket.io/socket.io.js": {
+      "encoding": "gzip",
+      "cacheControl": "public, max-age=0",
+      "bytes": 37501
+    },
+    "/assets/champions/aatrox.png": {
+      "encoding": "none",
+      "cacheControl": "public, max-age=604800",
+      "bytes": 25644
+    }
+  },
+  "assetTotals": {
+    "championPngCount": 173,
+    "championPngBytes": 4804889,
+    "boardAssetCount": 82,
+    "boardAssetBytes": 1144298
+  },
+  "socketHandshake": {
+    "sockets": 100,
+    "serverCpuMsPer100": 32
+  },
+  "idleCpuMsPerSec": 0
+}

@@ -1,0 +1,39 @@
+{
+  "name": "rift-possession",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local standalone Rift Possession server",
+  "main": "apps/server/src/index.js",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node apps/server/src/index.js",
+    "dev": "node --watch apps/server/src/index.js",
+    "golden:write": "node scripts/golden.js --write && node scripts/golden-sessions.js --write",
+    "golden:check": "node scripts/golden.js --check && node scripts/golden-sessions.js --check",
+    "vendor:socketio": "node scripts/vendor_socketio.js",
+    "i18n:check": "node scripts/check_i18n.js",
+    "lint": "eslint .",
+    "format:check": "prettier --check .",
+    "test": "npm test --workspaces --if-present",
+    "test:integration": "npm run test:integration -w @rift/server",
+    "db:migrate": "node apps/server/src/db/cli-migrate.js",
+    "data:sync": "node scripts/data/sync.js",
+    "data:check": "node scripts/data/check.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.1",
+    "socket.io-client": "^4.8.4"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ]
+}

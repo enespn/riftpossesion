@@ -1,0 +1,4 @@
+# Cloudflare Pages SPA routes (query strings are preserved). Static files (assets, privacy.html, terms.html) are untouched.
+/lobby  /index.html  200
+/room   /index.html  200
+/game   /index.html  200

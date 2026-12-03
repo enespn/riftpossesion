@@ -1,0 +1,35 @@
+{
+    "name":  "Rift Possession - LoL Grid Strategy",
+    "short_name":  "Rift Possession",
+    "description":  "Claim hex criteria with League of Legends champions in a strategic territory battle.",
+    "start_url":  "/",
+    "display":  "standalone",
+    "background_color":  "#060913",
+    "theme_color":  "#091428",
+    "orientation":  "any",
+    "icons":  [
+                  {
+                      "src":  "assets/icons/icon-192.png",
+                      "sizes":  "192x192",
+                      "type":  "image/png",
+                      "purpose":  "any"
+                  },
+                  {
+                      "src":  "assets/icons/icon-512.png",
+                      "sizes":  "512x512",
+                      "type":  "image/png",
+                      "purpose":  "any"
+                  },
+                  {
+                      "src":  "assets/icons/icon-maskable-512.png",
+                      "sizes":  "512x512",
+                      "type":  "image/png",
+                      "purpose":  "maskable"
+                  },
+                  {
+                      "src":  "assets/icons/rp-crest.svg",
+                      "sizes":  "any",
+                      "type":  "image/svg+xml"
+                  }
+              ]
+}

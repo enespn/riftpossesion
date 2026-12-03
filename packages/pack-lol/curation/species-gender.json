@@ -1,0 +1,1768 @@
+{
+  "Jayce": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Jayce",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/jayce/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Nidalee": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Nidalee",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/nidalee/index.json"
+    ],
+    "evidence": "Wiki species: \"Human ((Vastayan Ancestry))\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Elise": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Elise",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/elise/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Gnar": {
+    "species": ["Yordle"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Gnar",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/gnar/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Kayle": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Kayle",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/kayle/index.json"
+    ],
+    "evidence": "Wiki species: \"Human ((Aspect Host Candidate))\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Samira": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Samira",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/samira/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Aatrox": {
+    "species": ["Darkin"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Aatrox",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/aatrox/index.json"
+    ],
+    "evidence": "Wiki species: \"Darkin\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Ahri": {
+    "species": ["Vastaya"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Ahri",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/ahri/index.json"
+    ],
+    "evidence": "Wiki species: \"Vesani\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Akali": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Akali",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/akali/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Akshan": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Akshan",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/akshan/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Alistar": {
+    "species": ["Monster/Beast"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Alistar",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/alistar/index.json"
+    ],
+    "evidence": "Wiki species: \"Minotaur\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Ambessa": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Ambessa",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/ambessa/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Amumu": {
+    "species": ["Yordle"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Amumu",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/amumu/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Anivia": {
+    "species": ["Undead/Spirit"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Anivia",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/anivia/index.json"
+    ],
+    "evidence": "Wiki species: \"Spirit God\"; pronoun: \"She/Her\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Annie": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Annie",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/annie/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Aphelios": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Aphelios",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/aphelios/index.json"
+    ],
+    "evidence": "Wiki species: \"Human ((Aphelios)) ; Human ((Alune))\"; pronoun: \"He/Him ((Aphelios)) ; She/Her ((Alune))\"",
+    "confidence": "low",
+    "note": "pronouns not a single binary value or conflicts with biography text"
+  },
+  "Ashe": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Ashe",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/ashe/index.json"
+    ],
+    "evidence": "Wiki species: \"Human ((Iceborn))\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Aurelion Sol": {
+    "species": ["Aspect/Celestial"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Aurelion_Sol",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/aurelionsol/index.json"
+    ],
+    "evidence": "Wiki species: \"Celestial Dragon\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Aurora": {
+    "species": ["Vastaya"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Aurora",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/aurora/index.json"
+    ],
+    "evidence": "Wiki species: \"Bryni\"; pronoun: \"(none)\"; Universe biography pronoun count she/her 49 vs he/him 18",
+    "confidence": "low",
+    "note": "pronouns not a single binary value or conflicts with biography text"
+  },
+  "Azir": {
+    "species": ["Aspect/Celestial"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Azir",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/azir/index.json"
+    ],
+    "evidence": "Wiki species: \"Ascended\"; pronoun: \"He/Him\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Bard": {
+    "species": ["Aspect/Celestial"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Bard",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/bard/index.json"
+    ],
+    "evidence": "Wiki species: \"Celestial\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Bel'Veth": {
+    "species": ["Monster/Beast"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Bel'Veth",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/belveth/index.json"
+    ],
+    "evidence": "Wiki species: \"Voidborn\"; pronoun: \"She/Her\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Blitzcrank": {
+    "species": ["Golem/Construct"],
+    "gender": "Indeterminate",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Blitzcrank",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/blitzcrank/index.json"
+    ],
+    "evidence": "Wiki species: \"Techmaturgical Golem\"; pronoun: \"They/Them\"",
+    "confidence": "high"
+  },
+  "Brand": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Brand",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/brand/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Braum": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Braum",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/braum/index.json"
+    ],
+    "evidence": "Wiki species: \"Human ((Iceborn))\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Briar": {
+    "species": ["Golem/Construct"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Briar",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/briar/index.json"
+    ],
+    "evidence": "Wiki species: \"Blood Golem\"; pronoun: \"She/Her\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Caitlyn": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Caitlyn",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/caitlyn/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Camille": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Camille",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/camille/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Cassiopeia": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Cassiopeia",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/cassiopeia/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Cho'Gath": {
+    "species": ["Monster/Beast"],
+    "gender": "Indeterminate",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Cho'Gath",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/chogath/index.json"
+    ],
+    "evidence": "Wiki species: \"Voidborn ((Unknown Sub-species))\"; pronoun: \"It/Its\"",
+    "confidence": "high"
+  },
+  "Corki": {
+    "species": ["Yordle"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Corki",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/corki/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Darius": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Darius",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/darius/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Diana": {
+    "species": ["Aspect/Celestial"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Diana",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/diana/index.json"
+    ],
+    "evidence": "Wiki species: \"Aspect Host ((formerly Human))\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Dr. Mundo": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Dr._Mundo",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/drmundo/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Draven": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Draven",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/draven/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Ekko": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Ekko",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/ekko/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Evelynn": {
+    "species": ["Undead/Spirit"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Evelynn",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/evelynn/index.json"
+    ],
+    "evidence": "Wiki species: \"Demon\"; pronoun: \"She/Her, formerly It/Its\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Ezreal": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Ezreal",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/ezreal/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Fiddlesticks": {
+    "species": ["Undead/Spirit"],
+    "gender": "Indeterminate",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Fiddlesticks",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/fiddlesticks/index.json"
+    ],
+    "evidence": "Wiki species: \"Demon\"; pronoun: \"It\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Fiora": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Fiora",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/fiora/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Fizz": {
+    "species": ["Yordle"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Fizz",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/fizz/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Galio": {
+    "species": ["Golem/Construct"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Galio",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/galio/index.json"
+    ],
+    "evidence": "Wiki species: \"Petricite Golem\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Gangplank": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Gangplank",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/gangplank/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Garen": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Garen",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/garen/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Gragas": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Gragas",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/gragas/index.json"
+    ],
+    "evidence": "Wiki species: \"Human ((Iceborn))\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Graves": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Graves",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/graves/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Gwen": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Gwen",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/gwen/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Hecarim": {
+    "species": ["Undead/Spirit"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Hecarim",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/hecarim/index.json"
+    ],
+    "evidence": "Wiki species: \"Wraith\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Heimerdinger": {
+    "species": ["Yordle"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Heimerdinger",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/heimerdinger/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Hwei": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Hwei",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/hwei/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Illaoi": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Illaoi",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/illaoi/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Irelia": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Irelia",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/irelia/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Ivern": {
+    "species": ["Undead/Spirit"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Ivern",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/ivern/index.json"
+    ],
+    "evidence": "Wiki species: \"Spirit Tree\"; pronoun: \"He/Him\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Janna": {
+    "species": ["Undead/Spirit"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Janna",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/janna/index.json"
+    ],
+    "evidence": "Wiki species: \"Spirit God\"; pronoun: \"She/Her\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Jarvan IV": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Jarvan_IV",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/jarvaniv/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Jax": {
+    "species": [],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Jax",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/jax/index.json"
+    ],
+    "evidence": "Wiki species: \"Unknown ((Possibly Sand-Troll))\"; pronoun: \"He/Him\"",
+    "confidence": "high",
+    "note": "species is \"Unknown\" in Riot lore; user decision 2026-12-02: matches no species criterion (species: [])"
+  },
+  "Jhin": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Jhin",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/jhin/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Jinx": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Jinx",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/jinx/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"(none)\"; Universe biography pronoun count she/her 27 vs he/him 0",
+    "confidence": "low",
+    "note": "pronouns not a single binary value or conflicts with biography text"
+  },
+  "K'Sante": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:K'Sante",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/ksante/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Kai'Sa": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Kai'Sa",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/kaisa/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Kalista": {
+    "species": ["Undead/Spirit"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Kalista",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/kalista/index.json"
+    ],
+    "evidence": "Wiki species: \"Wraith\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Karma": {
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Karma",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/karma/index.json"
+    ],
+    "evidence": "Wiki species: \"Human ((Darha)) Reincarnated Spirit (({{cbi|Karma}}))\"; pronoun: \"She/Her\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Karthus": {
+    "species": ["Undead/Spirit"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Karthus",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/karthus/index.json"
+    ],
+    "evidence": "Wiki species: \"Wraith\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Kassadin": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Kassadin",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/kassadin/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Katarina": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Katarina",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/katarina/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Kayn": {
+    "species": ["Human", "Darkin"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Kayn",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/kayn/index.json"
+    ],
+    "evidence": "Wiki species: \"Human ((Kayn)) ; Darkin ((Rhaast))\"; pronoun: \"He/Him\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Kennen": {
+    "species": ["Yordle"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Kennen",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/kennen/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Kha'Zix": {
+    "species": ["Monster/Beast"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Kha'Zix",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/khazix/index.json"
+    ],
+    "evidence": "Wiki species: \"Voidborn ((Unknown Sub-species))\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Kindred": {
+    "species": ["Undead/Spirit"],
+    "gender": "Indeterminate",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Kindred",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/kindred/index.json"
+    ],
+    "evidence": "Wiki species: \"Spirit Gods\"; pronoun: \"She/Her ((Lamb)) He/Him ((Wolf)) ; They/Them ((Kindred))\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md); pronouns not a single binary value or conflicts with biography text"
+  },
+  "Kled": {
+    "species": ["Yordle"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Kled",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/kled/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle ((Kled)) Drakalops ((Skaarl))\"; pronoun: \"He/Him ((Kled)) ; He/She/It ((Skaarl))\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Kog'Maw": {
+    "species": ["Monster/Beast"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Kog'Maw",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/kogmaw/index.json"
+    ],
+    "evidence": "Wiki species: \"Voidborn ((Unknown Sub-species))\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "LeBlanc": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:LeBlanc",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/leblanc/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Lee Sin": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Lee_Sin",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/leesin/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Leona": {
+    "species": ["Aspect/Celestial"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Leona",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/leona/index.json"
+    ],
+    "evidence": "Wiki species: \"Aspect Host ((formerly Human))\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Lillia": {
+    "species": ["Monster/Beast"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Lillia",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/lillia/index.json"
+    ],
+    "evidence": "Wiki species: \"Fae Fawn\"; pronoun: \"She/Her\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Lissandra": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Lissandra",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/lissandra/index.json"
+    ],
+    "evidence": "Wiki species: \"Human ((Iceborn))\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Locke": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Locke",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/locke/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Lucian": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Lucian",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/lucian/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Lulu": {
+    "species": ["Yordle"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Lulu",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/lulu/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Lux": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Lux",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/lux/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Malphite": {
+    "species": ["Golem/Construct"],
+    "gender": "Indeterminate",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Malphite",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/malphite/index.json"
+    ],
+    "evidence": "Wiki species: \"Elemental Golem\"; pronoun: \"It/Its ((Masculine))\"",
+    "confidence": "low",
+    "note": "pronouns not a single binary value or conflicts with biography text"
+  },
+  "Malzahar": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Malzahar",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/malzahar/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Maokai": {
+    "species": ["Monster/Beast"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Maokai",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/maokai/index.json"
+    ],
+    "evidence": "Wiki species: \"Treant\"; pronoun: \"He/Him\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Master Yi": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Master_Yi",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/masteryi/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Mel": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Mel",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/mel/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Milio": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Milio",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/milio/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Miss Fortune": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Miss_Fortune",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/missfortune/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Mordekaiser": {
+    "species": ["Undead/Spirit"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Mordekaiser",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/mordekaiser/index.json"
+    ],
+    "evidence": "Wiki species: \"Revenant\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Morgana": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Morgana",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/morgana/index.json"
+    ],
+    "evidence": "Wiki species: \"Human ((Aspect Host Candidate))\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Naafiri": {
+    "species": ["Darkin"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Naafiri",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/naafiri/index.json"
+    ],
+    "evidence": "Wiki species: \"Darkin ((Naafiri)) Dune Hounds ((Naafiri’s hosts)) ((Naafiri)) ((Naafiri))\"; pronoun: \"She/Her\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Nami": {
+    "species": ["Vastaya"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Nami",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/nami/index.json"
+    ],
+    "evidence": "Wiki species: \"Marai\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Nasus": {
+    "species": ["Aspect/Celestial"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Nasus",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/nasus/index.json"
+    ],
+    "evidence": "Wiki species: \"God-Warrior\"; pronoun: \"He/Him\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Nautilus": {
+    "species": ["Undead/Spirit"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Nautilus",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/nautilus/index.json"
+    ],
+    "evidence": "Wiki species: \"Revenant\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Neeko": {
+    "species": ["Vastaya"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Neeko",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/neeko/index.json"
+    ],
+    "evidence": "Wiki species: \"Oovi-Kat\"; pronoun: \"She/Her ((Female Glamour ; Base)) He/Him ((Male Glamour)) ; \"",
+    "confidence": "low",
+    "note": "pronouns not a single binary value or conflicts with biography text"
+  },
+  "Nilah": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Nilah",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/nilah/index.json"
+    ],
+    "evidence": "Wiki species: \"Human Demon ((Ashlesh))\"; pronoun: \"She/Her\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Nocturne": {
+    "species": ["Undead/Spirit"],
+    "gender": "Indeterminate",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Nocturne",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/nocturne/index.json"
+    ],
+    "evidence": "Wiki species: \"Demon\"; pronoun: \"It\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Nunu & Willump": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Nunu_%26_Willump",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/nunu/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"(none)\"; Universe biography pronoun count she/her 4 vs he/him 63",
+    "confidence": "low",
+    "note": "pronouns not a single binary value or conflicts with biography text"
+  },
+  "Olaf": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Olaf",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/olaf/index.json"
+    ],
+    "evidence": "Wiki species: \"Human ((Iceborn))\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Orianna": {
+    "species": ["Golem/Construct"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Orianna",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/orianna/index.json"
+    ],
+    "evidence": "Wiki species: \"Techmaturgical Golem\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Ornn": {
+    "species": ["Undead/Spirit"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Ornn",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/ornn/index.json"
+    ],
+    "evidence": "Wiki species: \"Spirit God\"; pronoun: \"He/Him\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Pantheon": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Pantheon",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/pantheon/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Poppy": {
+    "species": ["Yordle"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Poppy",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/poppy/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Pyke": {
+    "species": ["Undead/Spirit"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Pyke",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/pyke/index.json"
+    ],
+    "evidence": "Wiki species: \"Revenant\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Qiyana": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Qiyana",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/qiyana/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Quinn": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Quinn",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/quinn/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Rakan": {
+    "species": ["Vastaya"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Rakan",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/rakan/index.json"
+    ],
+    "evidence": "Wiki species: \"Lhotlan\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Rammus": {
+    "species": [],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Rammus",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/rammus/index.json"
+    ],
+    "evidence": "Wiki species: \"Unknown ((Possibly Baccai))\"; pronoun: \"He/Him\"",
+    "confidence": "high",
+    "note": "species is \"Unknown\" in Riot lore; user decision 2026-12-02: matches no species criterion (species: [])"
+  },
+  "Rek'Sai": {
+    "species": ["Monster/Beast"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Rek'Sai",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/reksai/index.json"
+    ],
+    "evidence": "Wiki species: \"Xer'Sai\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Rell": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Rell",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/rell/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Renata Glasc": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Renata_Glasc",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/renataglasc/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Renekton": {
+    "species": ["Aspect/Celestial"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Renekton",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/renekton/index.json"
+    ],
+    "evidence": "Wiki species: \"God-Warrior\"; pronoun: \"He/Him\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Rengar": {
+    "species": ["Vastaya"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Rengar",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/rengar/index.json"
+    ],
+    "evidence": "Wiki species: \"Kiilash\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Riven": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Riven",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/riven/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Rumble": {
+    "species": ["Yordle"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Rumble",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/rumble/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Ryze": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Ryze",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/ryze/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Sejuani": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Sejuani",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/sejuani/index.json"
+    ],
+    "evidence": "Wiki species: \"Human ((Iceborn))\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Senna": {
+    "species": ["Undead/Spirit"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Senna",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/senna/index.json"
+    ],
+    "evidence": "Wiki species: \"Wraith\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Seraphine": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Seraphine",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/seraphine/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Sett": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Sett",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/sett/index.json"
+    ],
+    "evidence": "Wiki species: \"Human ((Vastayan Ancestry))\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Shaco": {
+    "species": [],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Shaco",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/shaco/index.json"
+    ],
+    "evidence": "Wiki species: \"Unknown\"; pronoun: \"He/Him\"",
+    "confidence": "high",
+    "note": "species is \"Unknown\" in Riot lore; user decision 2026-12-02: matches no species criterion (species: [])"
+  },
+  "Shen": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Shen",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/shen/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Shyvana": {
+    "species": ["Monster/Beast"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Shyvana",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/shyvana/index.json"
+    ],
+    "evidence": "Wiki species: \"Terrestrial Dragon\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Singed": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Singed",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/singed/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Sion": {
+    "species": ["Undead/Spirit"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Sion",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/sion/index.json"
+    ],
+    "evidence": "Wiki species: \"Revenant\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Sivir": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Sivir",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/sivir/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Skarner": {
+    "species": ["Monster/Beast"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Skarner",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/skarner/index.json"
+    ],
+    "evidence": "Wiki species: \"Brackern\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Smolder": {
+    "species": ["Monster/Beast"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Smolder",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/smolder/index.json"
+    ],
+    "evidence": "Wiki species: \"Terrestrial Dragon\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Sona": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Sona",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/sona/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Soraka": {
+    "species": ["Aspect/Celestial"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Soraka",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/soraka/index.json"
+    ],
+    "evidence": "Wiki species: \"Celestial ((Fallen))\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Swain": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Swain",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/swain/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Sylas": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Sylas",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/sylas/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Syndra": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Syndra",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/syndra/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Tahm Kench": {
+    "species": ["Undead/Spirit"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Tahm_Kench",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/tahmkench/index.json"
+    ],
+    "evidence": "Wiki species: \"Demon\"; pronoun: \"He/They\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md); pronouns not a single binary value or conflicts with biography text"
+  },
+  "Taliyah": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Taliyah",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/taliyah/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Talon": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Talon",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/talon/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Taric": {
+    "species": ["Aspect/Celestial"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Taric",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/taric/index.json"
+    ],
+    "evidence": "Wiki species: \"Aspect Host ((formerly Human))\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Teemo": {
+    "species": ["Yordle"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Teemo",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/teemo/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Thresh": {
+    "species": ["Undead/Spirit"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Thresh",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/thresh/index.json"
+    ],
+    "evidence": "Wiki species: \"Wraith\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Tristana": {
+    "species": ["Yordle"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Tristana",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/tristana/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Trundle": {
+    "species": ["Monster/Beast"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Trundle",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/trundle/index.json"
+    ],
+    "evidence": "Wiki species: \"Troll ((Frost ; Iceborn))\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Tryndamere": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Tryndamere",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/tryndamere/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Twisted Fate": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Twisted_Fate",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/twistedfate/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Twitch": {
+    "species": ["Monster/Beast"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Twitch",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/twitch/index.json"
+    ],
+    "evidence": "Wiki species: \"Plague Rat\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Udyr": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Udyr",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/udyr/index.json"
+    ],
+    "evidence": "Wiki species: \"Human ((Vastayan Ancestry))\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Urgot": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Urgot",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/urgot/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Varus": {
+    "species": ["Darkin", "Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Varus",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/varus/index.json"
+    ],
+    "evidence": "Wiki species: \"Darkin ((Varus)) Human ((Kai, Valmar)) ((Varus)) ((Varus))\"; pronoun: \"He/Him ((Kai, Valmar, Varus)) ; They/Them ((Collectively))\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Vayne": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Vayne",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/vayne/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Veigar": {
+    "species": ["Yordle"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Veigar",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/veigar/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Vel'Koz": {
+    "species": ["Monster/Beast"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Vel'Koz",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/velkoz/index.json"
+    ],
+    "evidence": "Wiki species: \"Voidborn ((Unknown Sub-species))\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Vex": {
+    "species": ["Yordle"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Vex",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/vex/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Vi": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Vi",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/vi/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Viego": {
+    "species": ["Undead/Spirit"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Viego",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/viego/index.json"
+    ],
+    "evidence": "Wiki species: \"Wraith\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Viktor": {
+    "species": ["Golem/Construct"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Viktor",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/viktor/index.json"
+    ],
+    "evidence": "Wiki species: \"Evolved being\"; pronoun: \"He/Him\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Vladimir": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Vladimir",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/vladimir/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Volibear": {
+    "species": ["Undead/Spirit"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Volibear",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/volibear/index.json"
+    ],
+    "evidence": "Wiki species: \"Spirit God\"; pronoun: \"He/Him\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Warwick": {
+    "species": ["Monster/Beast"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Warwick",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/warwick/index.json"
+    ],
+    "evidence": "Wiki species: \"Chemical beast\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Wukong": {
+    "species": ["Vastaya"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Wukong",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/monkeyking/index.json"
+    ],
+    "evidence": "Wiki species: \"Shimon\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Xayah": {
+    "species": ["Vastaya"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Xayah",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/xayah/index.json"
+    ],
+    "evidence": "Wiki species: \"Lhotlan\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Xerath": {
+    "species": ["Aspect/Celestial"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Xerath",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/xerath/index.json"
+    ],
+    "evidence": "Wiki species: \"Baccai ((formerly Human))\"; pronoun: \"He/Him\"",
+    "confidence": "low",
+    "note": "species class mapping is a judgement call (see species-gender-diff.md)"
+  },
+  "Xin Zhao": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Xin_Zhao",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/xinzhao/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Yasuo": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Yasuo",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/yasuo/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Yone": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Yone",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/yone/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Yorick": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Yorick",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/yorick/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Yunara": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Yunara",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/yunara/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "low",
+    "note": "pronouns not a single binary value or conflicts with biography text"
+  },
+  "Yuumi": {
+    "species": ["Monster/Beast"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Yuumi",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/yuumi/index.json"
+    ],
+    "evidence": "Wiki species: \"Cat\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Zaahen": {
+    "species": ["Darkin"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Zaahen",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/zaahen/index.json"
+    ],
+    "evidence": "Wiki species: \"Darkin\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Zac": {
+    "species": ["Golem/Construct"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Zac",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/zac/index.json"
+    ],
+    "evidence": "Wiki species: \"Ooze Golem\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Zed": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Zed",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/zed/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Zeri": {
+    "species": ["Human"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Zeri",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/zeri/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Ziggs": {
+    "species": ["Yordle"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Ziggs",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/ziggs/index.json"
+    ],
+    "evidence": "Wiki species: \"Yordle\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Zilean": {
+    "species": ["Human"],
+    "gender": "Male",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Zilean",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/zilean/index.json"
+    ],
+    "evidence": "Wiki species: \"Human\"; pronoun: \"He/Him\"",
+    "confidence": "high"
+  },
+  "Zoe": {
+    "species": ["Aspect/Celestial"],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Zoe",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/zoe/index.json"
+    ],
+    "evidence": "Wiki species: \"Aspect Host\"; pronoun: \"She/Her\"",
+    "confidence": "high"
+  },
+  "Zyra": {
+    "species": [],
+    "gender": "Female",
+    "source": [
+      "https://wiki.leagueoflegends.com/en-us/Universe:Zyra",
+      "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/zyra/index.json"
+    ],
+    "evidence": "Wiki species: \"Unknown ((Possibly a new Species))\"; pronoun: \"She/It\"",
+    "confidence": "high",
+    "note": "species is \"Unknown\" in Riot lore; user decision 2026-12-02: matches no species criterion (species: [])"
+  }
+}

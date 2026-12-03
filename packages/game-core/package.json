@@ -1,0 +1,20 @@
+{
+  "name": "@rift/game-core",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pure, IO-free, data-pack-independent game engine for Rift Possession",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}

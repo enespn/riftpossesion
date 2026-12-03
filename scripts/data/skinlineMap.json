@@ -1,0 +1,172 @@
+{
+  "_comment": "Maps our SKIN criteria to CommunityDragon skinline ids (skinlines.json). USER RULE (2026-12-02): a criterion covers ALL sub-series/variants of the same parent series (e.g. K/DA includes K/DA ALL OUT; Star Guardian includes every season). Clearly different series with similar names stay separate and are listed under boundary. status: decided = covered by the rule; verify = mapped by skin names, not by line name.",
+  "criteria": {
+    "Spirit Blossom": {
+      "lines": [171, 218],
+      "status": "decided",
+      "note": "171 Spirit Blossom + 218 Spirit Blossom Springs (separate CDragon line, same theme). Drop 218 if Springs should not count."
+    },
+    "PROJECT": {
+      "lines": [18],
+      "status": "decided",
+      "note": "18 PROJECT"
+    },
+    "High Noon": {
+      "lines": [39],
+      "status": "decided",
+      "note": "39 High Noon"
+    },
+    "Star Guardian": {
+      "lines": [19, 20, 119, 161],
+      "status": "decided",
+      "note": "CDragon splits by season: 19 S1, 20 S2, 119 S3, 161 S4. All four proposed; no later Star Guardian line exists in skinlines.json."
+    },
+    "Blood Moon": {
+      "lines": [12],
+      "status": "decided",
+      "note": "12 Blood Moon"
+    },
+    "Pool Party": {
+      "lines": [15],
+      "status": "decided",
+      "note": "15 Pool Party"
+    },
+    "Dark Star": {
+      "lines": [44],
+      "status": "decided",
+      "note": "44 Dark Star"
+    },
+    "Coven": {
+      "lines": [92],
+      "status": "decided",
+      "note": "92 Coven"
+    },
+    "Battle Academia": {
+      "lines": [113],
+      "status": "decided",
+      "note": "113 Battle Academia"
+    },
+    "HEARTSTEEL": {
+      "lines": [199],
+      "status": "decided",
+      "note": "199 HEARTSTEEL"
+    },
+    "K/DA": {
+      "lines": [91],
+      "status": "decided",
+      "note": "91 K/DA. CDragon already includes K/DA ALL OUT, FIRESTARTER and Hitmaker skins in this single line."
+    },
+    "True Damage": {
+      "lines": [120],
+      "status": "decided",
+      "note": "120 True Damage"
+    },
+    "Arcana": {
+      "lines": [146],
+      "status": "decided",
+      "note": "146 Arcana"
+    },
+    "Anima Squad": {
+      "lines": [156],
+      "status": "decided",
+      "note": "156 Anima Squad"
+    },
+    "Empyrean": {
+      "lines": [186],
+      "status": "decided",
+      "note": "186 Empyrean"
+    },
+    "Elderwood": {
+      "lines": [58],
+      "status": "decided",
+      "note": "58 Elderwood"
+    },
+    "Winterblessed": {
+      "lines": [187],
+      "status": "decided",
+      "note": "187 Winterblessed. Zeri has no skin in this line (her winter skin is Winter Wonder, line 47)."
+    },
+    "Arcade": {
+      "lines": [10, 11],
+      "status": "decided",
+      "note": "10 Arcade: Heroes + 11 Arcade: Battle Bosses (e.g. Battle Boss Blitzcrank). Drop 11 if only the Heroes line should count."
+    },
+    "Porcelain": {
+      "lines": [154],
+      "status": "decided",
+      "note": "154 Porcelain"
+    },
+    "Sentinel / Ruined": {
+      "lines": [147, 138],
+      "status": "decided",
+      "note": "147 Sentinels of Light (skin names 'Sentinel X') + 138 Ruined (skin names 'Ruined X'). Line 164 Ruination (King Viego only) is not included."
+    },
+    "Battlecast": {
+      "lines": [25],
+      "status": "decided",
+      "note": "25 Battlecast"
+    },
+    "Dragonslayer": {
+      "lines": [13],
+      "status": "verify",
+      "note": "No CDragon line is named Dragonslayer. Line 13 (CDragon name 'Dragon World') contains the skins named 'Dragonslayer <champ>'. Mapped by skin names, so a human should confirm."
+    },
+    "Fright Night": {
+      "lines": [170],
+      "status": "decided",
+      "note": "170 Fright Night"
+    },
+    "Astronaut": {
+      "lines": [94],
+      "status": "decided",
+      "note": "94 Astronauts (skin names 'Astronaut X')"
+    },
+    "Debonair": {
+      "lines": [23],
+      "status": "decided",
+      "note": "23 Debonair"
+    },
+    "Cafe Cuties": {
+      "lines": [153],
+      "status": "decided",
+      "note": "153 Cafe Cuties"
+    },
+    "Inkshadow": {
+      "lines": [192],
+      "status": "decided",
+      "note": "192 Inkshadow"
+    }
+  },
+  "boundary": [
+    {
+      "criterion": "Winterblessed",
+      "line": 47,
+      "name": "Winter Wonder",
+      "reason": "Different series (Zeri has Winter Wonder, not Winterblessed). Kept separate."
+    },
+    {
+      "criterion": "Spirit Blossom",
+      "line": 163,
+      "name": "Spirit Guard",
+      "reason": "Only Spirit Guard Udyr; separate series despite similar name. Not included."
+    },
+    {
+      "criterion": "Sentinel / Ruined",
+      "line": 164,
+      "name": "Ruination",
+      "reason": "Only King Viego; event series, not Ruined/Sentinel. Not included."
+    },
+    {
+      "criterion": "PROJECT",
+      "line": 17,
+      "name": "Program",
+      "reason": "Different series (Program skins). Not included."
+    },
+    {
+      "criterion": "Dragonslayer",
+      "line": 13,
+      "name": "Dragon World",
+      "reason": "Line name differs from criterion; mapped through skin names (Dragonslayer X). Please verify."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "ddragon": {
+    "url": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/championFull.json",
+    "version": "16.23.1",
+    "fetchedAt": "2026-12-02T19:35:21.880Z",
+    "fromCache": true,
+    "license": "Riot Games API / Data Dragon (official, free)"
+  },
+  "communitydragon": {
+    "url": [
+      "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/skinlines.json",
+      "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/skins.json"
+    ],
+    "version": "16.23.8418428+branch.releases-16-23.content.release",
+    "fetchedAt": "2026-12-02T19:35:21.880Z",
+    "fromCache": true,
+    "license": "CommunityDragon (data extracted from the game client; Riot IP)"
+  },
+  "communitydragon_tr_tr": {
+    "url": [
+      "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/tr_tr/v1/skinlines.json",
+      "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/tr_tr/v1/skins.json"
+    ],
+    "version": "16.23.8418428+branch.releases-16-23.content.release",
+    "fetchedAt": "2026-12-02T19:35:21.880Z",
+    "fromCache": true,
+    "license": "CommunityDragon (data extracted from the game client; Riot IP)"
+  },
+  "communitydragon_ko_kr": {
+    "url": [
+      "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/skinlines.json",
+      "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/skins.json"
+    ],
+    "version": "16.23.8418428+branch.releases-16-23.content.release",
+    "fetchedAt": "2026-12-02T19:35:21.880Z",
+    "fromCache": true,
+    "license": "CommunityDragon (data extracted from the game client; Riot IP)"
+  },
+  "universe": {
+    "url": "https://universe-meeps.leagueoflegends.com/v1/en_us/champion-browse/index.json",
+    "version": "snapshot 2026-12-02",
+    "fetchedAt": "2026-12-02T19:35:21.880Z",
+    "fromCache": true,
+    "license": "Riot Universe public JSON (official, undocumented)"
+  },
+  "wiki": {
+    "url": "https://wiki.leagueoflegends.com/en-us/Module:ChampionData/data?action=raw",
+    "version": "snapshot 2026-12-02",
+    "fetchedAt": "2026-12-02T19:35:21.880Z",
+    "fromCache": true,
+    "license": "CC BY-SA 3.0 (attribution required if used in the game)"
+  }
+}

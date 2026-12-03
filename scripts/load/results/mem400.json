@@ -1,0 +1,73 @@
+{
+  "name": "mem400",
+  "when": "2026-12-02T18:38:32.030Z",
+  "machine": {
+    "cpuModel": "AMD Ryzen 5 3500U with Radeon Vega Mobile Gfx",
+    "logicalCpus": 8,
+    "totalMemGB": 6.9,
+    "node": "v26.14.0",
+    "platform": "win32 10.0.22631"
+  },
+  "serverArgs": [
+    "--max-old-space-size=400"
+  ],
+  "holdSec": 60,
+  "workers": 4,
+  "stoppedBecause": null,
+  "steps": [
+    {
+      "players": 3000,
+      "mix": {
+        "pairs": 750,
+        "solo": 900,
+        "idle": 600
+      },
+      "connectedEnd": 3000,
+      "windowSec": 50,
+      "server": {
+        "cpuAvgPct": 10.3,
+        "cpuMaxPct": 19.9,
+        "rssAvgMB": 259,
+        "rssMaxMB": 267.9,
+        "heapUsedMaxMB": 145.7,
+        "heapTotalMaxMB": 204.9,
+        "lagP99AvgMs": 48.7,
+        "lagMeanAvgMs": 6.8,
+        "lagMaxMs": 165.1,
+        "samples": 10,
+        "rampCpuAvgPct": 57.5,
+        "rampCpuMaxPct": 67.1,
+        "rampLagMaxMs": 347.6
+      },
+      "rampSec": 120,
+      "moveLatencyMs": {
+        "n": 14409,
+        "p50": 1.5,
+        "p95": 22.8,
+        "p99": 83.4,
+        "max": 175.5
+      },
+      "movesPerSec": 288,
+      "movesSent": 33125,
+      "movesOk": 23176,
+      "movesWrong": 9948,
+      "gamesStarted": 2461,
+      "gamesOver": 70,
+      "connectErrors": 0,
+      "unexpectedDisconnects": 0,
+      "disconnectReasons": {},
+      "serverErrors": {},
+      "turnTimerLatenessMs": {
+        "n": 116,
+        "p50": 3,
+        "p95": 25,
+        "max": 108
+      },
+      "generator": {
+        "cpuPctOfOneCore": 3.3,
+        "workerLagP99AvgMs": 26.9,
+        "workerLagMaxMs": 82.9
+      }
+    }
+  ]
+}

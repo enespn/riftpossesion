@@ -1,0 +1,48 @@
+{
+  "generateBoard": {
+    "n": 300,
+    "meanMs": 39.777,
+    "p95Ms": 57.456,
+    "maxMs": 96.136
+  },
+  "generateBoardSeeded": {
+    "n": 100,
+    "meanMs": 37.333,
+    "p95Ms": 56.191,
+    "maxMs": 61.847
+  },
+  "calculateOptimalChampions_chainOn": {
+    "n": 100,
+    "meanMs": 4.365,
+    "p95Ms": 7.331,
+    "maxMs": 8.501
+  },
+  "calculateOptimalChampions_chainOff": {
+    "n": 100,
+    "meanMs": 3.55,
+    "p95Ms": 5.769,
+    "maxMs": 7.911
+  },
+  "validatePlusApplyMove": {
+    "n": 300,
+    "meanMs": 0.092,
+    "p95Ms": 0.167,
+    "maxMs": 1.182
+  },
+  "payloadKB": {
+    "initSession_friend": 6.14,
+    "initSession_solo": 6.12,
+    "championPoolOnly": 1.54,
+    "boardOnly": 4.28,
+    "gameStart": 0.21,
+    "turnTimer": 0.15,
+    "moveSuccess_versus": 0.15,
+    "resumeSession": 6.69,
+    "gameOver_withOptimal": 33.78
+  },
+  "optimalChampionsSample": {
+    "entries": 173
+  },
+  "jsonStringify_initSession_ms": 0.029,
+  "memoryAfterBenchMB": 161.7
+}

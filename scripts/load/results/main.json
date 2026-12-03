@@ -1,0 +1,395 @@
+{
+  "name": "main",
+  "when": "2026-12-02T18:35:12.224Z",
+  "machine": {
+    "cpuModel": "AMD Ryzen 5 3500U with Radeon Vega Mobile Gfx",
+    "logicalCpus": 8,
+    "totalMemGB": 6.9,
+    "node": "v26.14.0",
+    "platform": "win32 10.0.22631"
+  },
+  "serverArgs": [],
+  "holdSec": 60,
+  "workers": 4,
+  "stoppedBecause": null,
+  "steps": [
+    {
+      "players": 50,
+      "mix": {
+        "pairs": 12,
+        "solo": 15,
+        "idle": 11
+      },
+      "connectedEnd": 50,
+      "windowSec": 50,
+      "server": {
+        "cpuAvgPct": 0.3,
+        "cpuMaxPct": 1,
+        "rssAvgMB": 83.7,
+        "rssMaxMB": 111.1,
+        "heapUsedMaxMB": 26.3,
+        "heapTotalMaxMB": 30.3,
+        "lagP99AvgMs": 8,
+        "lagMeanAvgMs": 5.7,
+        "lagMaxMs": 14.4,
+        "samples": 10,
+        "rampCpuAvgPct": 34.6,
+        "rampCpuMaxPct": 34.6,
+        "rampLagMaxMs": 340
+      },
+      "rampSec": 5,
+      "moveLatencyMs": {
+        "n": 252,
+        "p50": 1.3,
+        "p95": 1.7,
+        "p99": 2.2,
+        "max": 2.8
+      },
+      "movesPerSec": 5,
+      "movesSent": 295,
+      "movesOk": 210,
+      "movesWrong": 85,
+      "gamesStarted": 39,
+      "gamesOver": 0,
+      "connectErrors": 0,
+      "unexpectedDisconnects": 0,
+      "disconnectReasons": {},
+      "serverErrors": {},
+      "turnTimerLatenessMs": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "generator": {
+        "cpuPctOfOneCore": 1,
+        "workerLagP99AvgMs": 8.3,
+        "workerLagMaxMs": 14.4
+      }
+    },
+    {
+      "players": 100,
+      "mix": {
+        "pairs": 25,
+        "solo": 30,
+        "idle": 20
+      },
+      "connectedEnd": 100,
+      "windowSec": 50,
+      "server": {
+        "cpuAvgPct": 0.3,
+        "cpuMaxPct": 1,
+        "rssAvgMB": 98.5,
+        "rssMaxMB": 105.2,
+        "heapUsedMaxMB": 30.9,
+        "heapTotalMaxMB": 54.3,
+        "lagP99AvgMs": 8.6,
+        "lagMeanAvgMs": 5.7,
+        "lagMaxMs": 21,
+        "samples": 10,
+        "rampCpuAvgPct": 17.5,
+        "rampCpuMaxPct": 17.5,
+        "rampLagMaxMs": 310.9
+      },
+      "rampSec": 5,
+      "moveLatencyMs": {
+        "n": 514,
+        "p50": 1.1,
+        "p95": 1.6,
+        "p99": 2.1,
+        "max": 2.7
+      },
+      "movesPerSec": 10.3,
+      "movesSent": 628,
+      "movesOk": 429,
+      "movesWrong": 199,
+      "gamesStarted": 41,
+      "gamesOver": 0,
+      "connectErrors": 0,
+      "unexpectedDisconnects": 0,
+      "disconnectReasons": {},
+      "serverErrors": {},
+      "turnTimerLatenessMs": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "generator": {
+        "cpuPctOfOneCore": 1.1,
+        "workerLagP99AvgMs": 8.6,
+        "workerLagMaxMs": 20.8
+      }
+    },
+    {
+      "players": 200,
+      "mix": {
+        "pairs": 50,
+        "solo": 60,
+        "idle": 40
+      },
+      "connectedEnd": 200,
+      "windowSec": 50,
+      "server": {
+        "cpuAvgPct": 1.3,
+        "cpuMaxPct": 2.5,
+        "rssAvgMB": 84.5,
+        "rssMaxMB": 90.3,
+        "heapUsedMaxMB": 27.6,
+        "heapTotalMaxMB": 37,
+        "lagP99AvgMs": 9.8,
+        "lagMeanAvgMs": 5.9,
+        "lagMaxMs": 100.3,
+        "samples": 10,
+        "rampCpuAvgPct": 36.2,
+        "rampCpuMaxPct": 36.2,
+        "rampLagMaxMs": 172.5
+      },
+      "rampSec": 5,
+      "moveLatencyMs": {
+        "n": 959,
+        "p50": 1,
+        "p95": 2,
+        "p99": 30.2,
+        "max": 56.2
+      },
+      "movesPerSec": 19.2,
+      "movesSent": 1202,
+      "movesOk": 855,
+      "movesWrong": 347,
+      "gamesStarted": 102,
+      "gamesOver": 22,
+      "connectErrors": 0,
+      "unexpectedDisconnects": 0,
+      "disconnectReasons": {},
+      "serverErrors": {},
+      "turnTimerLatenessMs": {
+        "n": 2,
+        "p50": 0,
+        "p95": 12,
+        "max": 12
+      },
+      "generator": {
+        "cpuPctOfOneCore": 1.4,
+        "workerLagP99AvgMs": 8.6,
+        "workerLagMaxMs": 15.2
+      }
+    },
+    {
+      "players": 400,
+      "mix": {
+        "pairs": 100,
+        "solo": 120,
+        "idle": 80
+      },
+      "connectedEnd": 400,
+      "windowSec": 50,
+      "server": {
+        "cpuAvgPct": 2.8,
+        "cpuMaxPct": 5.6,
+        "rssAvgMB": 103.6,
+        "rssMaxMB": 118.6,
+        "heapUsedMaxMB": 38.5,
+        "heapTotalMaxMB": 64.3,
+        "lagP99AvgMs": 17.7,
+        "lagMeanAvgMs": 6.1,
+        "lagMaxMs": 116.4,
+        "samples": 10,
+        "rampCpuAvgPct": 39.1,
+        "rampCpuMaxPct": 41.3,
+        "rampLagMaxMs": 200.6
+      },
+      "rampSec": 10,
+      "moveLatencyMs": {
+        "n": 1973,
+        "p50": 0.9,
+        "p95": 2.4,
+        "p99": 49.4,
+        "max": 126
+      },
+      "movesPerSec": 39.5,
+      "movesSent": 2568,
+      "movesOk": 1793,
+      "movesWrong": 774,
+      "gamesStarted": 198,
+      "gamesOver": 39,
+      "connectErrors": 0,
+      "unexpectedDisconnects": 0,
+      "disconnectReasons": {},
+      "serverErrors": {},
+      "turnTimerLatenessMs": {
+        "n": 4,
+        "p50": 13,
+        "p95": 15,
+        "max": 15
+      },
+      "generator": {
+        "cpuPctOfOneCore": 2,
+        "workerLagP99AvgMs": 9.2,
+        "workerLagMaxMs": 31.5
+      }
+    },
+    {
+      "players": 800,
+      "mix": {
+        "pairs": 200,
+        "solo": 240,
+        "idle": 160
+      },
+      "connectedEnd": 800,
+      "windowSec": 50,
+      "server": {
+        "cpuAvgPct": 5.6,
+        "cpuMaxPct": 11.2,
+        "rssAvgMB": 129,
+        "rssMaxMB": 161,
+        "heapUsedMaxMB": 57.9,
+        "heapTotalMaxMB": 104,
+        "lagP99AvgMs": 35.8,
+        "lagMeanAvgMs": 6.5,
+        "lagMaxMs": 108.2,
+        "samples": 10,
+        "rampCpuAvgPct": 41.4,
+        "rampCpuMaxPct": 43.8,
+        "rampLagMaxMs": 253.5
+      },
+      "rampSec": 20,
+      "moveLatencyMs": {
+        "n": 3910,
+        "p50": 1,
+        "p95": 10.1,
+        "p99": 63.3,
+        "max": 137.6
+      },
+      "movesPerSec": 78.2,
+      "movesSent": 5698,
+      "movesOk": 4011,
+      "movesWrong": 1688,
+      "gamesStarted": 397,
+      "gamesOver": 82,
+      "connectErrors": 0,
+      "unexpectedDisconnects": 0,
+      "disconnectReasons": {},
+      "serverErrors": {},
+      "turnTimerLatenessMs": {
+        "n": 17,
+        "p50": 23,
+        "p95": 30,
+        "max": 30
+      },
+      "generator": {
+        "cpuPctOfOneCore": 2.8,
+        "workerLagP99AvgMs": 14.4,
+        "workerLagMaxMs": 49.5
+      }
+    },
+    {
+      "players": 1500,
+      "mix": {
+        "pairs": 375,
+        "solo": 450,
+        "idle": 300
+      },
+      "connectedEnd": 1500,
+      "windowSec": 50,
+      "server": {
+        "cpuAvgPct": 10.7,
+        "cpuMaxPct": 14.4,
+        "rssAvgMB": 212.5,
+        "rssMaxMB": 218.8,
+        "heapUsedMaxMB": 95.8,
+        "heapTotalMaxMB": 155.8,
+        "lagP99AvgMs": 51.2,
+        "lagMeanAvgMs": 7.3,
+        "lagMaxMs": 85.3,
+        "samples": 10,
+        "rampCpuAvgPct": 49.4,
+        "rampCpuMaxPct": 53.5,
+        "rampLagMaxMs": 290.4
+      },
+      "rampSec": 35,
+      "moveLatencyMs": {
+        "n": 7284,
+        "p50": 1.2,
+        "p95": 36.4,
+        "p99": 61.6,
+        "max": 86.7
+      },
+      "movesPerSec": 145.7,
+      "movesSent": 12505,
+      "movesOk": 8751,
+      "movesWrong": 3751,
+      "gamesStarted": 798,
+      "gamesOver": 238,
+      "connectErrors": 0,
+      "unexpectedDisconnects": 0,
+      "disconnectReasons": {},
+      "serverErrors": {},
+      "turnTimerLatenessMs": {
+        "n": 37,
+        "p50": 11,
+        "p95": 38,
+        "max": 44
+      },
+      "generator": {
+        "cpuPctOfOneCore": 2.2,
+        "workerLagP99AvgMs": 17.2,
+        "workerLagMaxMs": 55.4
+      }
+    },
+    {
+      "players": 3000,
+      "mix": {
+        "pairs": 750,
+        "solo": 900,
+        "idle": 600
+      },
+      "connectedEnd": 3000,
+      "windowSec": 50,
+      "server": {
+        "cpuAvgPct": 26.5,
+        "cpuMaxPct": 37.2,
+        "rssAvgMB": 268.1,
+        "rssMaxMB": 290.4,
+        "heapUsedMaxMB": 164.2,
+        "heapTotalMaxMB": 221.4,
+        "lagP99AvgMs": 67.9,
+        "lagMeanAvgMs": 10.2,
+        "lagMaxMs": 136.7,
+        "samples": 10,
+        "rampCpuAvgPct": 57.9,
+        "rampCpuMaxPct": 65.8,
+        "rampLagMaxMs": 327.1
+      },
+      "rampSec": 75,
+      "moveLatencyMs": {
+        "n": 14277,
+        "p50": 1.9,
+        "p95": 64.1,
+        "p99": 96.3,
+        "max": 162
+      },
+      "movesPerSec": 285.4,
+      "movesSent": 32609,
+      "movesOk": 22889,
+      "movesWrong": 9721,
+      "gamesStarted": 2007,
+      "gamesOver": 836,
+      "connectErrors": 0,
+      "unexpectedDisconnects": 0,
+      "disconnectReasons": {},
+      "serverErrors": {},
+      "turnTimerLatenessMs": {
+        "n": 95,
+        "p50": 9,
+        "p95": 47,
+        "max": 74
+      },
+      "generator": {
+        "cpuPctOfOneCore": 4.7,
+        "workerLagP99AvgMs": 23,
+        "workerLagMaxMs": 75.8
+      }
+    }
+  ]
+}

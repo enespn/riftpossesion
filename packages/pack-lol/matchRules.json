@@ -1,0 +1,33 @@
+{
+  "Released 2009-2013": [
+    {
+      "field": "year",
+      "op": "between",
+      "min": 2009,
+      "max": 2013
+    }
+  ],
+  "Released 2014-2018": [
+    {
+      "field": "year",
+      "op": "between",
+      "min": 2014,
+      "max": 2018
+    }
+  ],
+  "Released 2019-2023": [
+    {
+      "field": "year",
+      "op": "between",
+      "min": 2019,
+      "max": 2023
+    }
+  ],
+  "Released 2024+": [
+    {
+      "field": "year",
+      "op": "gt",
+      "value": 2023
+    }
+  ]
+}

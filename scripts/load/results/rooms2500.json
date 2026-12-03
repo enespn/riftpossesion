@@ -1,0 +1,56 @@
+{
+  "name": "rooms2500",
+  "when": "2026-12-03T19:30:18.291Z",
+  "machine": {
+    "cpuModel": "AMD Ryzen 5 3500U with Radeon Vega Mobile Gfx",
+    "logicalCpus": 8,
+    "totalMemGB": 6.9,
+    "node": "v26.14.0",
+    "platform": "win32 10.0.22631"
+  },
+  "serverArgs": [],
+  "cap": 2500,
+  "rate": 15,
+  "holdSec": 30,
+  "fill": {
+    "sec": 182,
+    "outcomes": {
+      "OK": 2500
+    }
+  },
+  "baseline": null,
+  "duringFill": {
+    "samples": 90,
+    "rssMaxMB": 342.2,
+    "heapUsedMaxMB": 227.4,
+    "lagP99MaxMs": 274.2
+  },
+  "atCap": {
+    "samples": 15,
+    "rssAvgMB": 210.5,
+    "rssMaxMB": 300.8,
+    "heapUsedMaxMB": 199.6,
+    "heapTotalMaxMB": 242,
+    "lagP99AvgMs": 13.4,
+    "lagP99MaxMs": 59.1,
+    "lagMaxMs": 64.5,
+    "cpuAvgPct": 5.2
+  },
+  "droppedSockets": 0,
+  "overCap": {
+    "solo": "SERVER_BUSY",
+    "friend": "SERVER_BUSY",
+    "healthzStatus": 200
+  },
+  "afterFree": {
+    "freed": 100,
+    "newRoomsAccepted": 100,
+    "nextRoom": "SERVER_BUSY"
+  },
+  "verdict": {
+    "reachedCap": true,
+    "busyAtCapPlus1": true,
+    "capacityFreed": true,
+    "rssUnder450": true
+  }
+}

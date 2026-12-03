@@ -1,0 +1,488 @@
+[
+  {
+    "name": "Ionia",
+    "cat": "REGION",
+    "color": "#38bdf8",
+    "weight": 22
+  },
+  {
+    "name": "Noxus",
+    "cat": "REGION",
+    "color": "#38bdf8",
+    "weight": 18
+  },
+  {
+    "name": "Piltover",
+    "cat": "REGION",
+    "color": "#38bdf8",
+    "weight": 14
+  },
+  {
+    "name": "Zaun",
+    "cat": "REGION",
+    "color": "#38bdf8",
+    "weight": 16
+  },
+  {
+    "name": "Demacia",
+    "cat": "REGION",
+    "color": "#38bdf8",
+    "weight": 16
+  },
+  {
+    "name": "Freljord",
+    "cat": "REGION",
+    "color": "#38bdf8",
+    "weight": 15
+  },
+  {
+    "name": "Shurima",
+    "cat": "REGION",
+    "color": "#38bdf8",
+    "weight": 16
+  },
+  {
+    "name": "Shadow Isles",
+    "cat": "REGION",
+    "color": "#38bdf8",
+    "weight": 12
+  },
+  {
+    "name": "Bilgewater",
+    "cat": "REGION",
+    "color": "#38bdf8",
+    "weight": 13
+  },
+  {
+    "name": "Bandle City",
+    "cat": "REGION",
+    "color": "#38bdf8",
+    "weight": 12
+  },
+  {
+    "name": "Targon",
+    "cat": "REGION",
+    "color": "#38bdf8",
+    "weight": 9
+  },
+  {
+    "name": "Void",
+    "cat": "REGION",
+    "color": "#38bdf8",
+    "weight": 9
+  },
+  {
+    "name": "Ixtal",
+    "cat": "REGION",
+    "color": "#38bdf8",
+    "weight": 8
+  },
+  {
+    "name": "Spirit Blossom",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 22
+  },
+  {
+    "name": "PROJECT",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 20
+  },
+  {
+    "name": "High Noon",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 20
+  },
+  {
+    "name": "Star Guardian",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 19
+  },
+  {
+    "name": "Blood Moon",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 18
+  },
+  {
+    "name": "Pool Party",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 17
+  },
+  {
+    "name": "Dark Star",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 16
+  },
+  {
+    "name": "Coven",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 15
+  },
+  {
+    "name": "Battle Academia",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 14
+  },
+  {
+    "name": "HEARTSTEEL",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 13
+  },
+  {
+    "name": "K/DA",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 13
+  },
+  {
+    "name": "True Damage",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 12
+  },
+  {
+    "name": "Arcana",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 12
+  },
+  {
+    "name": "Anima Squad",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 12
+  },
+  {
+    "name": "Empyrean",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 12
+  },
+  {
+    "name": "Elderwood",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 11
+  },
+  {
+    "name": "Winterblessed",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 11
+  },
+  {
+    "name": "Arcade",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 11
+  },
+  {
+    "name": "Porcelain",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 10
+  },
+  {
+    "name": "Sentinel / Ruined",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 10
+  },
+  {
+    "name": "Battlecast",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 10
+  },
+  {
+    "name": "Dragonslayer",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 9
+  },
+  {
+    "name": "Fright Night",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 9
+  },
+  {
+    "name": "Astronaut",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 9
+  },
+  {
+    "name": "Debonair",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 8
+  },
+  {
+    "name": "Cafe Cuties",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 8
+  },
+  {
+    "name": "Inkshadow",
+    "cat": "SKIN",
+    "color": "#ec4899",
+    "weight": 8
+  },
+  {
+    "name": "Human",
+    "cat": "SPECIES",
+    "color": "#a855f7",
+    "weight": 30
+  },
+  {
+    "name": "Monster/Beast",
+    "cat": "SPECIES",
+    "color": "#a855f7",
+    "weight": 18
+  },
+  {
+    "name": "Aspect/Celestial",
+    "cat": "SPECIES",
+    "color": "#a855f7",
+    "weight": 14
+  },
+  {
+    "name": "Undead/Spirit",
+    "cat": "SPECIES",
+    "color": "#a855f7",
+    "weight": 14
+  },
+  {
+    "name": "Yordle",
+    "cat": "SPECIES",
+    "color": "#a855f7",
+    "weight": 12
+  },
+  {
+    "name": "Vastaya",
+    "cat": "SPECIES",
+    "color": "#a855f7",
+    "weight": 10
+  },
+  {
+    "name": "Golem/Construct",
+    "cat": "SPECIES",
+    "color": "#a855f7",
+    "weight": 7
+  },
+  {
+    "name": "Darkin",
+    "cat": "SPECIES",
+    "color": "#a855f7",
+    "weight": 5
+  },
+  {
+    "name": "Male",
+    "cat": "GENDER",
+    "color": "#ec4899",
+    "weight": 25
+  },
+  {
+    "name": "Female",
+    "cat": "GENDER",
+    "color": "#ec4899",
+    "weight": 25
+  },
+  {
+    "name": "Indeterminate",
+    "cat": "GENDER",
+    "color": "#ec4899",
+    "weight": 10
+  },
+  {
+    "name": "Released 2009-2013",
+    "cat": "YEAR",
+    "color": "#facc15",
+    "weight": 35
+  },
+  {
+    "name": "Released 2014-2018",
+    "cat": "YEAR",
+    "color": "#facc15",
+    "weight": 25
+  },
+  {
+    "name": "Released 2019-2023",
+    "cat": "YEAR",
+    "color": "#facc15",
+    "weight": 25
+  },
+  {
+    "name": "Released 2024+",
+    "cat": "YEAR",
+    "color": "#facc15",
+    "weight": 10
+  },
+  {
+    "name": "Fighter",
+    "cat": "ROLE",
+    "color": "#f97316",
+    "weight": 20
+  },
+  {
+    "name": "Mage",
+    "cat": "ROLE",
+    "color": "#f97316",
+    "weight": 20
+  },
+  {
+    "name": "Tank",
+    "cat": "ROLE",
+    "color": "#f97316",
+    "weight": 18
+  },
+  {
+    "name": "Marksman",
+    "cat": "ROLE",
+    "color": "#f97316",
+    "weight": 18
+  },
+  {
+    "name": "Assassin",
+    "cat": "ROLE",
+    "color": "#f97316",
+    "weight": 18
+  },
+  {
+    "name": "Support",
+    "cat": "ROLE",
+    "color": "#f97316",
+    "weight": 18
+  },
+  {
+    "name": "Mana",
+    "cat": "RESOURCE",
+    "color": "#4ade80",
+    "weight": 30
+  },
+  {
+    "name": "Manaless",
+    "cat": "RESOURCE",
+    "color": "#4ade80",
+    "weight": 20
+  },
+  {
+    "name": "Energy",
+    "cat": "RESOURCE",
+    "color": "#4ade80",
+    "weight": 12
+  },
+  {
+    "name": "Melee",
+    "cat": "RANGE",
+    "color": "#e2e8f0",
+    "weight": 20
+  },
+  {
+    "name": "Ranged",
+    "cat": "RANGE",
+    "color": "#e2e8f0",
+    "weight": 20
+  },
+  {
+    "name": "Knockup",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 20
+  },
+  {
+    "name": "Stun",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 20
+  },
+  {
+    "name": "Shield",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 20
+  },
+  {
+    "name": "Dash",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 20
+  },
+  {
+    "name": "Root",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 18
+  },
+  {
+    "name": "True Damage",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 16
+  },
+  {
+    "name": "Stealth",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 14
+  },
+  {
+    "name": "Global Ult",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 12
+  },
+  {
+    "name": "Fear",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 14
+  },
+  {
+    "name": "Silence",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 12
+  },
+  {
+    "name": "Charm",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 10
+  },
+  {
+    "name": "Suppression",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 10
+  },
+  {
+    "name": "Taunt",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 9
+  },
+  {
+    "name": "Blind",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 9
+  },
+  {
+    "name": "Revive",
+    "cat": "MECH",
+    "color": "#c084fc",
+    "weight": 8
+  }
+]

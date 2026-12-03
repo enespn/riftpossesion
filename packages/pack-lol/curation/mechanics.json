@@ -1,0 +1,2945 @@
+{
+  "Jayce": {
+    "Knockup": {
+      "ability": "E — Thundering Blow / Acceleration Gate",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jayce.json",
+      "evidence": "Hammer Form: Jayce swings his hammer, Knocking Back his target and dealing ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — To the Skies! / Shock Blast",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jayce.json",
+      "evidence": "Mercury Hammer: Jayce leaps to an enemy, dealing ...",
+      "confidence": "high"
+    }
+  },
+  "Nidalee": {
+    "Dash": {
+      "ability": "W — Bushwhack / Pounce",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nidalee.json",
+      "evidence": "As a cougar, she jumps in a direction, dealing damage in an area where she lands.",
+      "confidence": "high"
+    }
+  },
+  "Elise": {
+    "Stun": {
+      "ability": "E — Cocoon / Rappel",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Elise.json",
+      "evidence": "Human Form: Elise fires a cocoon, Stunning and revealing the first enemy hit for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Neurotoxin / Venomous Bite",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Elise.json",
+      "evidence": "Spider Form: Lunges at an enemy and deals damage based upon how low their Health is.",
+      "confidence": "high"
+    }
+  },
+  "Gnar": {
+    "Knockup": {
+      "ability": "R — GNAR!",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gnar.json",
+      "evidence": "Mega Gnar: Gnar tosses nearby enemies, dealing ...",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "W — Hyper / Wallop",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gnar.json",
+      "evidence": "hyper and instead can rear up on his hind legs and smash down on the area in front of him, stunning enemies in an area.",
+      "confidence": "high",
+      "alsoIn": ["R — GNAR!"]
+    },
+    "Dash": {
+      "ability": "E — Hop / Crunch",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gnar.json",
+      "evidence": "Mini Gnar: Gnar leaps, gaining ...% Attack Speed for ...",
+      "confidence": "high"
+    }
+  },
+  "Kayle": {},
+  "Samira": {
+    "Dash": {
+      "ability": "E — Wild Rush",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Samira.json",
+      "evidence": "Samira dashes through an enemy (including structures), slashing enemies she passes through dealing ...",
+      "confidence": "high",
+      "alsoIn": ["P — Daredevil Impulse"]
+    }
+  },
+  "Aatrox": {
+    "Knockup": {
+      "ability": "Q — The Darkin Blade",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Aatrox.json",
+      "evidence": "If they are hit on the edge, they are briefly Knocked Up and they take ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Umbral Dash",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Aatrox.json",
+      "evidence": "Active: Aatrox dashes.",
+      "confidence": "high"
+    }
+  },
+  "Ahri": {
+    "Dash": {
+      "ability": "R — Spirit Rush",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ahri.json",
+      "evidence": "Ahri nimbly dashes, firing ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "Q — Orb of Deception",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ahri.json",
+      "evidence": "true damage on the way back.",
+      "confidence": "high"
+    },
+    "Charm": {
+      "ability": "E — Charm",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ahri.json",
+      "evidence": "Ahri blows a kiss that Charms the first enemy hit for ...",
+      "confidence": "high"
+    }
+  },
+  "Akali": {
+    "Dash": {
+      "ability": "E — Shuriken Flip",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Akali.json",
+      "evidence": "Akali flips backwards as she throws a shuriken, dealing ...",
+      "confidence": "high",
+      "alsoIn": ["R — Perfect Execution"]
+    },
+    "Stealth": {
+      "ability": "W — Twilight Shroud",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Akali.json",
+      "evidence": "While inside the smoke, Akali is Invisible.",
+      "confidence": "high"
+    }
+  },
+  "Akshan": {
+    "Shield": {
+      "ability": "P — Dirty Fighting",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Akshan.json",
+      "evidence": "Every three hits from Akshan's Attacks and Abilities deals bonus damage and grants him a Shield if the target was a champion.",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Heroic Swing",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Akshan.json",
+      "evidence": "He can jump off early or gets knocked off when colliding with champions or terrain.",
+      "confidence": "low"
+    },
+    "Stealth": {
+      "ability": "W — Going Rogue",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Akshan.json",
+      "evidence": "When activated, Akshan enters camouflage and gains Move Speed and Mana Regen while moving towards Scoundrels.",
+      "confidence": "high"
+    },
+    "Revive": {
+      "ability": "W — Going Rogue",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Akshan.json",
+      "evidence": "If Akshan kills a Scoundrel, he resurrects the allies they killed, gains bonus gold, and clears all marks.",
+      "confidence": "low"
+    }
+  },
+  "Alistar": {
+    "Knockup": {
+      "ability": "Q — Pulverize",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Alistar.json",
+      "evidence": "Alistar smashes the ground, Knocking Up enemies for ...",
+      "confidence": "high",
+      "alsoIn": ["W — Headbutt", "P — Triumphant Roar"]
+    },
+    "Stun": {
+      "ability": "E — Trample",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Alistar.json",
+      "evidence": "stacks, Alistar's next Attack against champions Stuns for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "W — Headbutt",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Alistar.json",
+      "evidence": "Alistar rams into an enemy, Knocking them Back and dealing ...",
+      "confidence": "low"
+    }
+  },
+  "Ambessa": {
+    "Stun": {
+      "ability": "R — Public Execution",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ambessa.json",
+      "evidence": "physical damage and Stunning them for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Repudiation",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ambessa.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Lacerate",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ambessa.json",
+      "evidence": "Initiating Drakehound's Step from this ability causes her to strike a second time at the end of its dash.",
+      "confidence": "high",
+      "alsoIn": ["P — Drakehound's Step"]
+    },
+    "Suppression": {
+      "ability": "R — Public Execution",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ambessa.json",
+      "evidence": "Active: Ambessa becomes Unstoppable and blinks to the farthest enemy champion in a line, Suppressing the target for ...",
+      "confidence": "high"
+    }
+  },
+  "Amumu": {
+    "Stun": {
+      "ability": "Q — Bandage Toss",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Amumu.json",
+      "evidence": "Amumu launches a bandage, pulling himself to the first enemy hit, Stunning them for ...",
+      "confidence": "high",
+      "alsoIn": ["R — Curse of the Sad Mummy"]
+    },
+    "Dash": {
+      "ability": "Q — Bandage Toss",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Amumu.json",
+      "evidence": "Amumu launches a bandage, pulling himself to the first enemy hit, Stunning them for ...",
+      "confidence": "low"
+    },
+    "True Damage": {
+      "ability": "P — Cursed Touch",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Amumu.json",
+      "evidence": "Amumu's basic attacks Curse his enemies, causing them to take bonus true damage from incoming magic damage.",
+      "confidence": "high"
+    }
+  },
+  "Anivia": {
+    "Stun": {
+      "ability": "Q — Flash Frost",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Anivia.json",
+      "evidence": "At the end of its range, the ice detonates, Stunning enemies for ...",
+      "confidence": "high"
+    },
+    "Revive": {
+      "ability": "P — Rebirth",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Anivia.json",
+      "evidence": "Upon taking fatal damage, Anivia reverts to an egg and is reborn with full health.",
+      "confidence": "high"
+    }
+  },
+  "Annie": {
+    "Stun": {
+      "ability": "P — Pyromania",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Annie.json",
+      "evidence": "After casting 4 spells, Annie's next offensive spell will stun the target.",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "E — Molten Shield",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Annie.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    }
+  },
+  "Aphelios": {
+    "Root": {
+      "ability": "Q — Weapon Abilites",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Aphelios.json",
+      "evidence": "Gravitum (Cannon): Root all enemies slowed by this weapon.",
+      "confidence": "low"
+    }
+  },
+  "Ashe": {
+    "Stun": {
+      "ability": "R — Enchanted Crystal Arrow",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ashe.json",
+      "evidence": "Ashe launches a crystal arrow of ice that Stuns the first champion hit and deals ...",
+      "confidence": "high"
+    },
+    "Global Ult": {
+      "ability": "R — Enchanted Crystal Arrow",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ashe.json",
+      "evidence": "Data Dragon R range = 25000 (global missile); no map-wide wording in text",
+      "confidence": "low"
+    }
+  },
+  "Aurelion Sol": {
+    "Knockup": {
+      "ability": "E — Singularity",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/AurelionSol.json",
+      "evidence": "Aurelion Sol summons a black hole, damaging enemies and slowly pulling them toward its center.",
+      "confidence": "high",
+      "alsoIn": ["R — Falling Star / The Skies Descend"]
+    },
+    "Stun": {
+      "ability": "R — Falling Star / The Skies Descend",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/AurelionSol.json",
+      "evidence": "magic damage, Stunning enemies ...",
+      "confidence": "high"
+    }
+  },
+  "Aurora": {
+    "Dash": {
+      "ability": "W — Across the Veil",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Aurora.json",
+      "evidence": "Hop in a direction.",
+      "confidence": "high",
+      "alsoIn": ["E — The Weirding", "R — Between Worlds"]
+    },
+    "Stealth": {
+      "ability": "W — Across the Veil",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Aurora.json",
+      "evidence": "Upon landing, enter the spirit realm, becoming Invisible for ...",
+      "confidence": "high"
+    }
+  },
+  "Azir": {
+    "Knockup": {
+      "ability": "R — Emperor's Divide",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Azir.json",
+      "evidence": "Azir summons a wall of armored soldiers that charges forward, Knocking Back enemies and dealing ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "E — Shifting Sands",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Azir.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Shifting Sands",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Azir.json",
+      "evidence": "seconds and dashes to one of his Sand Soldiers, dealing ...",
+      "confidence": "high"
+    }
+  },
+  "Bard": {
+    "Stun": {
+      "ability": "Q — Cosmic Binding",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Bard.json",
+      "evidence": "If the bolt hits a second enemy or a wall, any enemies hit are Stunned for Xs.",
+      "confidence": "high"
+    }
+  },
+  "Bel'Veth": {
+    "Knockup": {
+      "ability": "W — Above and Below",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Belveth.json",
+      "evidence": "magic damage, Knocking Up foes for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Void Surge",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Belveth.json",
+      "evidence": "Bel'Veth dashes, dealing ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "R — Endless Banquet",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Belveth.json",
+      "evidence": "true damage, stacking infinitely.",
+      "confidence": "high"
+    }
+  },
+  "Blitzcrank": {
+    "Knockup": {
+      "ability": "Q — Rocket Grab",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Blitzcrank.json",
+      "evidence": "Blitzcrank fires their right hand, Pulling the first enemy hit towards them and dealing ...",
+      "confidence": "high",
+      "alsoIn": ["E — Power Fist"]
+    },
+    "Shield": {
+      "ability": "P — Mana Barrier",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Blitzcrank.json",
+      "evidence": "Blitzcrank gains a shield based on their mana when dropping to low health.",
+      "confidence": "high"
+    },
+    "Silence": {
+      "ability": "R — Static Field",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Blitzcrank.json",
+      "evidence": "magic damage and Silencing nearby enemies for ...",
+      "confidence": "high"
+    }
+  },
+  "Brand": {
+    "Stun": {
+      "ability": "Q — Sear",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Brand.json",
+      "evidence": "If the target is Ablaze, they will be Stunned for ...",
+      "confidence": "high"
+    }
+  },
+  "Braum": {
+    "Knockup": {
+      "ability": "R — Glacial Fissure",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Braum.json",
+      "evidence": "Braum slams the ground sending forth a fissure that Knocks Up enemies in its path and nearby Braum, and deals ...",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "P — Concussive Blows",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Braum.json",
+      "evidence": "Upon reaching 4 stacks, the target is stunned and takes magic damage.",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "W — Stand Behind Me",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Braum.json",
+      "evidence": "Braum leaps to an allied champion or minion.",
+      "confidence": "high"
+    }
+  },
+  "Briar": {
+    "Knockup": {
+      "ability": "E — Chilling Scream",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Briar.json",
+      "evidence": "When fully charged, the scream Knocks Back enemies, dealing ...",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "Q — Head Rush",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Briar.json",
+      "evidence": "Briar leaps to a target, Stunning it for ...",
+      "confidence": "high",
+      "alsoIn": ["E — Chilling Scream"]
+    },
+    "Dash": {
+      "ability": "Q — Head Rush",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Briar.json",
+      "evidence": "Briar leaps to a target, Stunning it for ...",
+      "confidence": "high",
+      "alsoIn": ["W — Blood Frenzy / Snack Attack"]
+    },
+    "Fear": {
+      "ability": "R — Certain Death",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Briar.json",
+      "evidence": "magic damage to everything nearby and causes enemies who are not her prey to Flee for ...",
+      "confidence": "high"
+    }
+  },
+  "Caitlyn": {
+    "Dash": {
+      "ability": "E — 90 Caliber Net",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Caitlyn.json",
+      "evidence": "Caitlyn fires a net, pushing her backwards.",
+      "confidence": "low"
+    },
+    "Root": {
+      "ability": "W — Yordle Snap Trap",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Caitlyn.json",
+      "evidence": "Caitlyn sets a trap that Roots the first champion that steps on it for ...",
+      "confidence": "high"
+    }
+  },
+  "Camille": {
+    "Knockup": {
+      "ability": "E — Hookshot",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Camille.json",
+      "evidence": "Camille fires a hookshot that attaches to terrain, pulling her to it for 1 second and allowing this Ability to be Recast.",
+      "confidence": "high",
+      "alsoIn": ["R — The Hextech Ultimatum"]
+    },
+    "Stun": {
+      "ability": "E — Hookshot",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Camille.json",
+      "evidence": "physical damage to nearby enemies, and Stuns enemy champions for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "P — Adaptive Defenses",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Camille.json",
+      "evidence": "Basic attacks on champions grant a shield equal to a percentage of Camille's maximum health against their damage type (Physical or Magic) for a brief",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Hookshot",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Camille.json",
+      "evidence": "Recast: Camille dashes from the wall, colliding with the first enemy champion hit.",
+      "confidence": "high",
+      "alsoIn": ["R — The Hextech Ultimatum"]
+    },
+    "True Damage": {
+      "ability": "Q — Precision Protocol",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Camille.json",
+      "evidence": "of the Attack's damage is converted into true damage.",
+      "confidence": "high"
+    }
+  },
+  "Cassiopeia": {
+    "Stun": {
+      "ability": "R — Petrifying Gaze",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Cassiopeia.json",
+      "evidence": "magic damage and Stunning enemies facing her for ...",
+      "confidence": "high"
+    }
+  },
+  "Cho'Gath": {
+    "Knockup": {
+      "ability": "Q — Rupture",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Chogath.json",
+      "evidence": "Cho'Gath ruptures the ground, Knocking Up enemies for ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "R — Feast",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Chogath.json",
+      "evidence": "true damage to champions or ...",
+      "confidence": "high"
+    },
+    "Silence": {
+      "ability": "W — Feral Scream",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Chogath.json",
+      "evidence": "Cho'Gath roars, Silencing enemies for ...",
+      "confidence": "high"
+    }
+  },
+  "Corki": {
+    "Dash": {
+      "ability": "W — Valkyrie",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Corki.json",
+      "evidence": "Corki flies over and scorches a path, burning it for ...",
+      "confidence": "low"
+    },
+    "True Damage": {
+      "ability": "P — Hextech Munitions",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Corki.json",
+      "evidence": "A percentage of Corki's basic attack damage is dealt as bonus true damage.",
+      "confidence": "high"
+    }
+  },
+  "Darius": {
+    "Knockup": {
+      "ability": "E — Apprehend",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Darius.json",
+      "evidence": "Active: Darius hooks with his axe, Pulling, and Knocking Up and Slowing by ...% for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "R — Noxian Guillotine",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Darius.json",
+      "evidence": "Darius leaps to an enemy and strikes a lethal blow, dealing ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "R — Noxian Guillotine",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Darius.json",
+      "evidence": "true damage.",
+      "confidence": "high"
+    }
+  },
+  "Diana": {
+    "Knockup": {
+      "ability": "R — Moonfall",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Diana.json",
+      "evidence": "Diana Pulls In, Slows by ...%, and reveals nearby enemies for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Pale Cascade",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Diana.json",
+      "evidence": "Shield for the same duration.",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Lunar Rush",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Diana.json",
+      "evidence": "Diana becomes as the vengeful moon, dashing to an enemy and dealing ...",
+      "confidence": "high"
+    }
+  },
+  "Dr. Mundo": {},
+  "Draven": {
+    "Knockup": {
+      "ability": "E — Stand Aside",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Draven.json",
+      "evidence": "physical damage, Knocks Back, and Slows by ...% for ...",
+      "confidence": "high"
+    },
+    "Global Ult": {
+      "ability": "R — Whirling Death",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Draven.json",
+      "evidence": "Data Dragon R range = 20000 (global missile); no map-wide wording in text",
+      "confidence": "low"
+    }
+  },
+  "Ekko": {
+    "Stun": {
+      "ability": "W — Parallel Convergence",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ekko.json",
+      "evidence": "If Ekko enters the sphere, he detonates it, Stunning for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Parallel Convergence",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ekko.json",
+      "evidence": "Shield.",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Phase Dive",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ekko.json",
+      "evidence": "Ekko dashes and empowers his next Attack to have bonus range, teleport him to his target, and deal an additional ...",
+      "confidence": "high"
+    }
+  },
+  "Evelynn": {
+    "Dash": {
+      "ability": "E — Whiplash",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Evelynn.json",
+      "evidence": "When this Ability is empowered, Evelynn dashes to the target and deals ...",
+      "confidence": "high"
+    },
+    "Stealth": {
+      "ability": "P — Demon Shade",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Evelynn.json",
+      "evidence": "Demon Shade heals Evelynn when she is low on health and grants Camouflage after level 6.",
+      "confidence": "high"
+    },
+    "Charm": {
+      "ability": "W — Allure",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Evelynn.json",
+      "evidence": "If the mark lasts at least 2.5 seconds, expunging it has extra effects:Against champions: Charms them for ...",
+      "confidence": "high"
+    }
+  },
+  "Ezreal": {
+    "Dash": {
+      "ability": "E — Arcane Shift",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ezreal.json",
+      "evidence": "Ezreal teleports then fires a bolt at the nearest enemy, dealing ...",
+      "confidence": "high"
+    },
+    "Global Ult": {
+      "ability": "R — Trueshot Barrage",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ezreal.json",
+      "evidence": "Data Dragon R range = 25000 (global missile); no map-wide wording in text",
+      "confidence": "low"
+    }
+  },
+  "Fiddlesticks": {
+    "Dash": {
+      "ability": "R — Crowstorm",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fiddlesticks.json",
+      "evidence": "seconds, then teleports and unleashes a murder of crows, dealing ...",
+      "confidence": "low"
+    },
+    "Fear": {
+      "ability": "Q — Terrify",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fiddlesticks.json",
+      "evidence": "Passive: While unseen and out of combat or impersonating an Effigy, damaging an enemy with an ability Fears them for ...",
+      "confidence": "high"
+    },
+    "Silence": {
+      "ability": "E — Reap",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fiddlesticks.json",
+      "evidence": "Enemies in the center are also Silenced for the duration.",
+      "confidence": "high"
+    }
+  },
+  "Fiora": {
+    "Stun": {
+      "ability": "W — Riposte",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fiora.json",
+      "evidence": "If Fiora parries an Immobilizing effect, the stabbed enemy is Stunned rather than Slowed.",
+      "confidence": "low"
+    },
+    "Dash": {
+      "ability": "Q — Lunge",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fiora.json",
+      "evidence": "Fiora lunges in a direction and stabs the closest enemy, ward, or structure, dealing ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "R — Grand Challenge",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fiora.json",
+      "evidence": "max Health true damage and gains Duelist's Dance's Move Speed bonus while near the target.",
+      "confidence": "high"
+    }
+  },
+  "Fizz": {
+    "Knockup": {
+      "ability": "R — Chum the Waters",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fizz.json",
+      "evidence": "seconds a shark erupts on the target, Knocking Up the target with the fish for 1 second, Knocking Back everything else, and dealing between ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Urchin Strike",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Fizz.json",
+      "evidence": "Fizz dashes through an enemy, dealing ...",
+      "confidence": "high",
+      "alsoIn": ["E — Playful / Trickster"]
+    }
+  },
+  "Galio": {
+    "Knockup": {
+      "ability": "E — Justice Punch",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Galio.json",
+      "evidence": "Galio lunges forward with a mighty blow, Knocking Up for ...",
+      "confidence": "high",
+      "alsoIn": ["R — Hero's Entrance"]
+    },
+    "Shield": {
+      "ability": "W — Shield of Durand",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Galio.json",
+      "evidence": "Magic Shield after not taking damage for ...",
+      "confidence": "high",
+      "alsoIn": ["R — Hero's Entrance"]
+    },
+    "Dash": {
+      "ability": "E — Justice Punch",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Galio.json",
+      "evidence": "Galio lunges forward with a mighty blow, Knocking Up for ...",
+      "confidence": "high"
+    },
+    "Taunt": {
+      "ability": "W — Shield of Durand",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Galio.json",
+      "evidence": "Release: Galio Taunts enemy champions for between ...",
+      "confidence": "high"
+    }
+  },
+  "Gangplank": {
+    "True Damage": {
+      "ability": "R — Cannon Barrage",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gangplank.json",
+      "evidence": "true damage and Slows by ...% for ...",
+      "confidence": "high"
+    },
+    "Global Ult": {
+      "ability": "R — Cannon Barrage",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gangplank.json",
+      "evidence": "waves of cannonballs anywhere on the map over ...",
+      "confidence": "high"
+    }
+  },
+  "Garen": {
+    "Shield": {
+      "ability": "W — Courage",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Garen.json",
+      "evidence": "Shield and ...% Tenacity for ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "R — Demacian Justice",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Garen.json",
+      "evidence": "plus ...% missing Health true damage.",
+      "confidence": "high"
+    },
+    "Silence": {
+      "ability": "Q — Decisive Strike",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Garen.json",
+      "evidence": "His next Attack Silences for ...",
+      "confidence": "high"
+    }
+  },
+  "Gragas": {
+    "Knockup": {
+      "ability": "E — Body Slam",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gragas.json",
+      "evidence": "Gragas charges forward, colliding with the first enemy, Knocking Up nearby enemies for ...",
+      "confidence": "high",
+      "alsoIn": ["R — Explosive Cask"]
+    },
+    "Dash": {
+      "ability": "E — Body Slam",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gragas.json",
+      "evidence": "Gragas charges forward, colliding with the first enemy, Knocking Up nearby enemies for ...",
+      "confidence": "high"
+    }
+  },
+  "Graves": {
+    "Dash": {
+      "ability": "E — Quickdraw",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Graves.json",
+      "evidence": "Graves dashes and reloads one Shell into his shotgun.",
+      "confidence": "high"
+    },
+    "Blind": {
+      "ability": "W — Smoke Screen",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Graves.json",
+      "evidence": "Graves fires a smoke canister at the target area creating a cloud of smoke that reduces sight range.",
+      "confidence": "high"
+    }
+  },
+  "Gwen": {
+    "Dash": {
+      "ability": "E — Skip 'n Slash",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gwen.json",
+      "evidence": "Gwen dashes and empowers her Attacks for ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "Q — Snip Snip!",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Gwen.json",
+      "evidence": "The center of each strikes converts ...% of the damage into true damage instead and applies A Thousand Cuts to enemies hit.",
+      "confidence": "high"
+    }
+  },
+  "Hecarim": {
+    "Knockup": {
+      "ability": "E — Devastating Charge",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Hecarim.json",
+      "evidence": "His next Attack Knocks Back and deals between ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "R — Onslaught of Shadows",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Hecarim.json",
+      "evidence": "Hecarim summons spectral riders and charges forward, dealing ...",
+      "confidence": "high"
+    },
+    "Fear": {
+      "ability": "R — Onslaught of Shadows",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Hecarim.json",
+      "evidence": "Hecarim unleashes a shockwave at the end of the charge that Fears for between ...",
+      "confidence": "high"
+    }
+  },
+  "Heimerdinger": {
+    "Stun": {
+      "ability": "E — CH-2 Electron Storm Grenade",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Heimerdinger.json",
+      "evidence": "Enemies in the center are also Stunned for ...",
+      "confidence": "high",
+      "alsoIn": ["R — UPGRADE!!!"]
+    }
+  },
+  "Hwei": {
+    "Shield": {
+      "ability": "W — Subject: Serenity",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Hwei.json",
+      "evidence": "Shields over time to allied champions inside reduced by ...% for allies.",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "E — Subject: Torment",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Hwei.json",
+      "evidence": "lingers and provides vision locking onto the first enemy champion that enters and launching a homing missile that Roots the first enemy hit for ...",
+      "confidence": "high"
+    },
+    "Fear": {
+      "ability": "E — Subject: Torment",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Hwei.json",
+      "evidence": "Grim Visage Hwei launches a terrifying face that causes the first enemy hit to Flee for ...",
+      "confidence": "low"
+    }
+  },
+  "Illaoi": {
+    "Dash": {
+      "ability": "W — Harsh Lesson",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Illaoi.json",
+      "evidence": "Illaoi's next Attack causes her to leap at the target, dealing an additional ...",
+      "confidence": "high"
+    }
+  },
+  "Irelia": {
+    "Stun": {
+      "ability": "E — Flawless Duet",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Irelia.json",
+      "evidence": "Recast: Irelia throws a second blade, then they fly towards each other Stunning for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Bladesurge",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Irelia.json",
+      "evidence": "Irelia dashes to an enemy, dealing ...",
+      "confidence": "high"
+    }
+  },
+  "Ivern": {
+    "Knockup": {
+      "ability": "R — Daisy!",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ivern.json",
+      "evidence": "magic damage to all enemies hit as well as Knocking Up for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "E — Triggerseed",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ivern.json",
+      "evidence": "Shield to an ally champion or Daisy.",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "Q — Rootcaller",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ivern.json",
+      "evidence": "magic damage and Rooting the first enemy hit for ...",
+      "confidence": "high"
+    }
+  },
+  "Janna": {
+    "Knockup": {
+      "ability": "Q — Howling Gale",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Janna.json",
+      "evidence": "magic damage and Knocks Up for ...",
+      "confidence": "high",
+      "alsoIn": ["R — Monsoon"]
+    },
+    "Shield": {
+      "ability": "E — Eye Of The Storm",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Janna.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    }
+  },
+  "Jarvan IV": {
+    "Knockup": {
+      "ability": "Q — Dragon Strike",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/JarvanIV.json",
+      "evidence": "If the lance connects with Demacian Standard, Jarvan will pull himself to it, Knocking Up those in his path for 0.75 seconds.",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Golden Aegis",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/JarvanIV.json",
+      "evidence": "Shield, increased by ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Dragon Strike",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/JarvanIV.json",
+      "evidence": "If the lance connects with Demacian Standard, Jarvan will pull himself to it, Knocking Up those in his path for 0.75 seconds.",
+      "confidence": "high",
+      "alsoIn": ["R — Cataclysm"]
+    }
+  },
+  "Jax": {
+    "Stun": {
+      "ability": "E — Counter Strike",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jax.json",
+      "evidence": "+ ...% max Health magic damage and Stuns nearby enemies for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Leap Strike",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jax.json",
+      "evidence": "Jax leaps to a friendly or enemy unit or ward, dealing ...",
+      "confidence": "high",
+      "alsoIn": ["W — Empower"]
+    }
+  },
+  "Jhin": {
+    "Root": {
+      "ability": "W — Deadly Flourish",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jhin.json",
+      "evidence": "seconds, it will Root them for ...",
+      "confidence": "high"
+    }
+  },
+  "Jinx": {
+    "Root": {
+      "ability": "E — Flame Chompers!",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jinx.json",
+      "evidence": "They explode on contact with enemy champions, Rooting them for ...",
+      "confidence": "high"
+    },
+    "Global Ult": {
+      "ability": "R — Super Mega Death Rocket!",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Jinx.json",
+      "evidence": " Jinx fires a super rocket across the map that gains damage as it travels.",
+      "confidence": "high"
+    }
+  },
+  "K'Sante": {
+    "Knockup": {
+      "ability": "Q — Ntofo Strikes",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/KSante.json",
+      "evidence": "At 2 stacks, he instead fires a shockwave that Stuns and Pulls enemies for ...",
+      "confidence": "high",
+      "alsoIn": ["W — Path Maker", "R — All Out"]
+    },
+    "Stun": {
+      "ability": "Q — Ntofo Strikes",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/KSante.json",
+      "evidence": "At 2 stacks, he instead fires a shockwave that Stuns and Pulls enemies for ...",
+      "confidence": "high",
+      "alsoIn": ["W — Path Maker"]
+    },
+    "Shield": {
+      "ability": "E — Footwork",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/KSante.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "W — Path Maker",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/KSante.json",
+      "evidence": "as true damage (based on charge time), damage reduction is increased to ...% and dash speed is increased, but no longer Knocks Back or Stuns.",
+      "confidence": "high",
+      "alsoIn": ["E — Footwork", "R — All Out"]
+    },
+    "True Damage": {
+      "ability": "W — Path Maker",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/KSante.json",
+      "evidence": "Deals an additional ...-...% damage as true damage (based on charge time), damage reduction is increased to ...% and dash speed is increased, but no",
+      "confidence": "high"
+    }
+  },
+  "Kai'Sa": {
+    "Shield": {
+      "ability": "R — Killer Instinct",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kaisa.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "R — Killer Instinct",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kaisa.json",
+      "evidence": "Kai'Sa warps near an enemy champion affected by Plasma and gains ...",
+      "confidence": "low"
+    },
+    "Stealth": {
+      "ability": "E — Supercharge",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kaisa.json",
+      "evidence": "Evolved: Kai'Sa also becomes Invisible for ...",
+      "confidence": "high"
+    }
+  },
+  "Kalista": {
+    "Knockup": {
+      "ability": "R — Fate's Call",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kalista.json",
+      "evidence": "The Oathsworn can click to launch themselves, stopping at the first champion hit and Knocking Back all nearby enemies.",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Pierce",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kalista.json",
+      "evidence": "Kalista can dash after using this Ability using Martial Poise.",
+      "confidence": "high",
+      "alsoIn": ["R — Fate's Call", "P — Martial Poise"]
+    }
+  },
+  "Karma": {
+    "Shield": {
+      "ability": "E — Inspire",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Karma.json",
+      "evidence": "Shield for Xs and ...% Move Speed for Xs.",
+      "confidence": "high",
+      "alsoIn": ["R — Mantra"]
+    },
+    "Root": {
+      "ability": "W — Focused Resolve",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Karma.json",
+      "evidence": "magic damage again and is Rooted for Xs.",
+      "confidence": "high",
+      "alsoIn": ["R — Mantra"]
+    }
+  },
+  "Karthus": {
+    "Global Ult": {
+      "ability": "R — Requiem",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Karthus.json",
+      "evidence": " After channeling for 3 seconds, Karthus deals damage to all enemy champions.",
+      "confidence": "high"
+    }
+  },
+  "Kassadin": {
+    "Shield": {
+      "ability": "Q — Null Sphere",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kassadin.json",
+      "evidence": "Magic Shield for 1.5 seconds.",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "R — Riftwalk",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kassadin.json",
+      "evidence": "Kassadin teleports to a nearby location, dealing ...",
+      "confidence": "high"
+    }
+  },
+  "Katarina": {
+    "Dash": {
+      "ability": "E — Shunpo",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Katarina.json",
+      "evidence": "Katarina blinks in the wink of an eye to the target ally, enemy, or Dagger.",
+      "confidence": "high"
+    }
+  },
+  "Kayn": {
+    "Knockup": {
+      "ability": "W — Blade's Reach",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kayn.json",
+      "evidence": "Darkin Slayer: Additionally Knocks Up enemies hit for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Reaping Slash",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kayn.json",
+      "evidence": "Kayn dashes then spins his scythe, dealing ...",
+      "confidence": "high"
+    }
+  },
+  "Kennen": {
+    "Stun": {
+      "ability": "P — Mark of the Storm",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kennen.json",
+      "evidence": "Kennen stuns enemies he hits 3 times with his abilities.",
+      "confidence": "high"
+    }
+  },
+  "Kha'Zix": {
+    "Dash": {
+      "ability": "E — Leap",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Khazix.json",
+      "evidence": "Kha'Zix leaps, dealing ...",
+      "confidence": "high",
+      "alsoIn": ["R — Void Assault"]
+    },
+    "Stealth": {
+      "ability": "R — Void Assault",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Khazix.json",
+      "evidence": "Active: Kha'Zix becomes Invisible for ...",
+      "confidence": "high"
+    }
+  },
+  "Kindred": {
+    "Dash": {
+      "ability": "Q — Dance of Arrows",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kindred.json",
+      "evidence": "Kindred vaults, firing an arrow at up to 3 enemies, dealing ...",
+      "confidence": "high",
+      "alsoIn": ["E — Mounting Dread"]
+    }
+  },
+  "Kled": {
+    "Knockup": {
+      "ability": "Q — Bear Trap on a Rope",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kled.json",
+      "evidence": "physical damage, Pulling them, and Slowing by ...% for ...",
+      "confidence": "high",
+      "alsoIn": ["R — Chaaaaaaaarge!!!"]
+    },
+    "Shield": {
+      "ability": "R — Chaaaaaaaarge!!!",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kled.json",
+      "evidence": "Shield.",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Jousting",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Kled.json",
+      "evidence": "Kled dashes, dealing ...",
+      "confidence": "high",
+      "alsoIn": ["R — Chaaaaaaaarge!!!"]
+    }
+  },
+  "Kog'Maw": {
+    "True Damage": {
+      "ability": "P — Icathian Surprise",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/KogMaw.json",
+      "evidence": "4 seconds after dying, Kogmaw explodes, dealing true damage to surrounding enemies.",
+      "confidence": "high"
+    }
+  },
+  "LeBlanc": {
+    "Dash": {
+      "ability": "W — Distortion",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Leblanc.json",
+      "evidence": "LeBlanc dashes then deals ...",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "E — Ethereal Chains",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Leblanc.json",
+      "evidence": "seconds, LeBlanc Roots them for ...",
+      "confidence": "high",
+      "alsoIn": ["R — Mimic"]
+    },
+    "Stealth": {
+      "ability": "P — Mirror Image",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Leblanc.json",
+      "evidence": "When LeBlanc drops below 40% Health, she becomes invisible for 1 second and creates a Mirror Image that deals no damage and lasts for up",
+      "confidence": "high"
+    }
+  },
+  "Lee Sin": {
+    "Knockup": {
+      "ability": "R — Dragon's Rage",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/LeeSin.json",
+      "evidence": "Lee Sin performs a powerful roundhouse kick Knocking Back an enemy champion and dealing ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Safeguard / Iron Will",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/LeeSin.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Sonic Wave / Resonating Strike",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/LeeSin.json",
+      "evidence": "Recast: Lee Sin dashes to the enemy hit by the sound wave, dealing between ...",
+      "confidence": "high",
+      "alsoIn": ["W — Safeguard / Iron Will"]
+    }
+  },
+  "Leona": {
+    "Stun": {
+      "ability": "Q — Shield of Daybreak",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Leona.json",
+      "evidence": "Leona's next Attack Stuns for ...",
+      "confidence": "high",
+      "alsoIn": ["R — Solar Flare"]
+    },
+    "Dash": {
+      "ability": "E — Zenith Blade",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Leona.json",
+      "evidence": "seconds and Leona will dash to them.",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "E — Zenith Blade",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Leona.json",
+      "evidence": "The last champion struck will be Rooted for ...",
+      "confidence": "high"
+    }
+  },
+  "Lillia": {
+    "True Damage": {
+      "ability": "Q — Blooming Blows",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lillia.json",
+      "evidence": "true damage at the outer edge.",
+      "confidence": "high"
+    }
+  },
+  "Lissandra": {
+    "Stun": {
+      "ability": "R — Frozen Tomb",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lissandra.json",
+      "evidence": "Enemies are Stunned for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Glacial Path",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lissandra.json",
+      "evidence": "Lissandra can Recast while the claw travels to teleport to its location.",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "W — Ring of Frost",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lissandra.json",
+      "evidence": "Lissandra creates an ice field, Rooting nearby enemies for ...",
+      "confidence": "high"
+    }
+  },
+  "Locke": {
+    "Dash": {
+      "ability": "E — Ashen Pursuit",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Locke.json",
+      "evidence": "On his next Attack, he dashes to his target, dealing ...",
+      "confidence": "low"
+    }
+  },
+  "Lucian": {
+    "Dash": {
+      "ability": "E — Relentless Pursuit",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lucian.json",
+      "evidence": "Lucian dashes.",
+      "confidence": "high"
+    }
+  },
+  "Lulu": {
+    "Knockup": {
+      "ability": "R — Wild Growth",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lulu.json",
+      "evidence": "Lulu enlarges an ally, Knocking Up surrounding enemies for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "E — Help, Pix!",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lulu.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    }
+  },
+  "Lux": {
+    "Shield": {
+      "ability": "W — Prismatic Barrier",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lux.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "Q — Light Binding",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Lux.json",
+      "evidence": "Lux fires a ball of light, Rooting the first two enemies for ...",
+      "confidence": "high"
+    }
+  },
+  "Malphite": {
+    "Knockup": {
+      "ability": "R — Unstoppable Force",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Malphite.json",
+      "evidence": "At the end of the dash, Malphite Knocks Up for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Thunderclap",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Malphite.json",
+      "evidence": "This effect is increased to ...% (...) while Granite Shield is active.",
+      "confidence": "high",
+      "alsoIn": ["P — Granite Shield"]
+    },
+    "Dash": {
+      "ability": "R — Unstoppable Force",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Malphite.json",
+      "evidence": "Malphite charges with the force of a landslide, dashing Unstoppably.",
+      "confidence": "high"
+    }
+  },
+  "Malzahar": {
+    "Silence": {
+      "ability": "Q — Call of the Void",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Malzahar.json",
+      "evidence": "magic damage and Silencing for ...",
+      "confidence": "high"
+    },
+    "Suppression": {
+      "ability": "R — Nether Grasp",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Malzahar.json",
+      "evidence": "Malzahar Suppresses an enemy champion and deals ...",
+      "confidence": "high"
+    }
+  },
+  "Maokai": {
+    "Knockup": {
+      "ability": "Q — Bramble Smash",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Maokai.json",
+      "evidence": "Nearby enemies are also Knocked Back.",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "W — Twisted Advance",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Maokai.json",
+      "evidence": "Maokai transforms into a moving mass of roots, becoming Untargetable and dashing to an enemy.",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "W — Twisted Advance",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Maokai.json",
+      "evidence": "Maokai transforms into a moving mass of roots, becoming Untargetable and dashing to an enemy.",
+      "confidence": "high",
+      "alsoIn": ["R — Nature's Grasp"]
+    }
+  },
+  "Master Yi": {
+    "Dash": {
+      "ability": "Q — Alpha Strike",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/MasterYi.json",
+      "evidence": "Master Yi becomes Untargetable and teleports to rapidly strike enemies near his target, dealing ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "E — Wuju Style",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/MasterYi.json",
+      "evidence": "true damage for ...",
+      "confidence": "high"
+    }
+  },
+  "Mel": {
+    "Shield": {
+      "ability": "W — Rebuttal",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Mel.json",
+      "evidence": "Shield and ...",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "E — Solar Snare",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Mel.json",
+      "evidence": "Mel fires a radiating orb, Rooting enemies at its center for ...",
+      "confidence": "high"
+    },
+    "Global Ult": {
+      "ability": "R — Golden Eclipse",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Mel.json",
+      "evidence": " Mel strikes all enemies marked with Overwhelm regardless of their distance from her, dealing additional damage for each stack of Overwhelm.",
+      "confidence": "high"
+    }
+  },
+  "Milio": {
+    "Knockup": {
+      "ability": "Q — Ultra Mega Fire Kick",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Milio.json",
+      "evidence": "Milio kicks a fireball, Knocking Back the first enemy hit.",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "E — Warm Hugs",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Milio.json",
+      "evidence": "Shield and ...% Move Speed for ...",
+      "confidence": "high"
+    }
+  },
+  "Miss Fortune": {},
+  "Mordekaiser": {
+    "Knockup": {
+      "ability": "E — Death's Grasp",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Mordekaiser.json",
+      "evidence": "Active: Pulls enemies in his direction, dealing ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Indestructible",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Mordekaiser.json",
+      "evidence": "Active: Mordekaiser gains the stored damage as Shield.",
+      "confidence": "high"
+    }
+  },
+  "Morgana": {
+    "Stun": {
+      "ability": "R — Soul Shackles",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Morgana.json",
+      "evidence": "magic damage and are Stunned for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "E — Black Shield",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Morgana.json",
+      "evidence": "Magic Shield for ...",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "Q — Dark Binding",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Morgana.json",
+      "evidence": "Morgana hurls a blast of starfire that Roots the first enemy hit for ...",
+      "confidence": "high"
+    }
+  },
+  "Naafiri": {
+    "Shield": {
+      "ability": "R — Hounds' Pursuit",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Naafiri.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Darkin Daggers",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Naafiri.json",
+      "evidence": "Packmates will leap at the first champion or monster hit and attack them for ...",
+      "confidence": "high",
+      "alsoIn": ["E — Eviscerate", "R — Hounds' Pursuit"]
+    }
+  },
+  "Nami": {
+    "Knockup": {
+      "ability": "R — Tidal Wave",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nami.json",
+      "evidence": "Nami summons a tidal wave, Knocking Up for 0.5 seconds, Slowing by ...%, and dealing ...",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "Q — Aqua Prison",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nami.json",
+      "evidence": "Nami hurls a bubble, Stunning for ...",
+      "confidence": "high"
+    }
+  },
+  "Nasus": {},
+  "Nautilus": {
+    "Knockup": {
+      "ability": "Q — Dredge Line",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nautilus.json",
+      "evidence": "Colliding with an enemy pulls them and Nautilus together, dealing magic damage.",
+      "confidence": "high",
+      "alsoIn": ["R — Depth Charge"]
+    },
+    "Stun": {
+      "ability": "Q — Dredge Line",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nautilus.json",
+      "evidence": "magic damage and Stunning them briefly.",
+      "confidence": "high",
+      "alsoIn": ["R — Depth Charge"]
+    },
+    "Shield": {
+      "ability": "W — Titan's Wrath",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nautilus.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Dredge Line",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nautilus.json",
+      "evidence": "Nautilus hurls his anchor forward.",
+      "confidence": "low"
+    },
+    "Root": {
+      "ability": "P — Staggering Blow",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nautilus.json",
+      "evidence": "Nautilus' first Attack against a target deals increased physical damage and roots them briefly.",
+      "confidence": "high"
+    }
+  },
+  "Neeko": {
+    "Knockup": {
+      "ability": "R — Pop Blossom",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Neeko.json",
+      "evidence": "After a delay Neeko leaps into the air, Knocking Up all nearby enemies for ...",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "R — Pop Blossom",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Neeko.json",
+      "evidence": "magic damage to all nearby enemies and Stunning them for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "R — Pop Blossom",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Neeko.json",
+      "evidence": "After a delay Neeko leaps into the air, Knocking Up all nearby enemies for ...",
+      "confidence": "low"
+    },
+    "Root": {
+      "ability": "E — Tangle-Barbs",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Neeko.json",
+      "evidence": "magic damage and Roots for ...",
+      "confidence": "high"
+    },
+    "Stealth": {
+      "ability": "W — Shapesplitter",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Neeko.json",
+      "evidence": "Active: Neeko becomes invisible for ...",
+      "confidence": "high"
+    }
+  },
+  "Nilah": {
+    "Knockup": {
+      "ability": "R — Apotheosis",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nilah.json",
+      "evidence": "physical damage that also Pulls nearby enemies toward her.",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "Q — Formless Blade",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nilah.json",
+      "evidence": "Overhealing from this is converted into a Shield for ...",
+      "confidence": "low"
+    },
+    "Dash": {
+      "ability": "E — Slipstream",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nilah.json",
+      "evidence": "Nilah dashes through a unit, dealing ...",
+      "confidence": "high"
+    }
+  },
+  "Nocturne": {
+    "Dash": {
+      "ability": "R — Paranoia",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nocturne.json",
+      "evidence": "Nocturne can Recast this Ability during the duration to launch himself at an enemy champion dealing ...",
+      "confidence": "high"
+    },
+    "Global Ult": {
+      "ability": "R — Paranoia",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nocturne.json",
+      "evidence": "Nocturne darkens the map, reducing the sight radius of all enemy champions and removing their vision of allies for ...",
+      "confidence": "low"
+    },
+    "Fear": {
+      "ability": "E — Unspeakable Horror",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nocturne.json",
+      "evidence": "Passive: Nocturne gains ...% Move Speed toward Feared enemies.",
+      "confidence": "high"
+    },
+    "Blind": {
+      "ability": "R — Paranoia",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nocturne.json",
+      "evidence": "Nocturne darkens the map, reducing the sight radius of all enemy champions and removing their vision of allies for ...",
+      "confidence": "high"
+    }
+  },
+  "Nunu & Willump": {
+    "Knockup": {
+      "ability": "W — Biggest Snowball Ever!",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nunu.json",
+      "evidence": "magic damage, and Knocks Up for between ...",
+      "confidence": "low"
+    },
+    "Shield": {
+      "ability": "R — Absolute Zero",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nunu.json",
+      "evidence": "Shield for the duration before decaying over ...",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "E — Snowball Barrage",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nunu.json",
+      "evidence": "seconds, Nunu Roots all nearby enemies that had been Slowed by the snowballs for ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "Q — Consume",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Nunu.json",
+      "evidence": "true damage and restoring ...",
+      "confidence": "high"
+    }
+  },
+  "Olaf": {
+    "Shield": {
+      "ability": "W — Tough It Out",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Olaf.json",
+      "evidence": "plus ...% missing Health Shield (up to a maximum of ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "E — Reckless Swing",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Olaf.json",
+      "evidence": "true damage.",
+      "confidence": "high"
+    }
+  },
+  "Orianna": {
+    "Knockup": {
+      "ability": "R — Command: Shockwave",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Orianna.json",
+      "evidence": "magic damage to nearby enemies and Knocking them in the direction of the Ball.",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "E — Command: Protect",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Orianna.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    }
+  },
+  "Ornn": {
+    "Knockup": {
+      "ability": "W — Bellows Breath",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ornn.json",
+      "evidence": "Ornn's Attacks against Brittle targets Knock them Back, dealing the additional damage.",
+      "confidence": "high",
+      "alsoIn": ["E — Searing Charge", "R — Call of the Forge God"]
+    },
+    "Dash": {
+      "ability": "R — Call of the Forge God",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ornn.json",
+      "evidence": "Ornn can Recast to dash with a headbutt.",
+      "confidence": "high"
+    }
+  },
+  "Pantheon": {
+    "Stun": {
+      "ability": "W — Shield Vault",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Pantheon.json",
+      "evidence": "Pantheon leaps on his target, Stunning for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "W — Shield Vault",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Pantheon.json",
+      "evidence": "Pantheon leaps on his target, Stunning for ...",
+      "confidence": "high",
+      "alsoIn": ["R — Grand Starfall"]
+    }
+  },
+  "Poppy": {
+    "Knockup": {
+      "ability": "R — Keeper's Verdict",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Poppy.json",
+      "evidence": "physical damage to the first champion hit and surrounding enemies, Knocks them Back towards their Nexus, and makes them Untargetable while they fly.",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "E — Heroic Charge",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Poppy.json",
+      "evidence": "If Poppy tackles them into terrain, the enemy is Stunned for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "P — Iron Ambassador",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Poppy.json",
+      "evidence": "Poppy can pick it up to gain a temporary shield.",
+      "confidence": "low"
+    },
+    "Dash": {
+      "ability": "E — Heroic Charge",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Poppy.json",
+      "evidence": "Poppy dashes to the target and pushes it back.",
+      "confidence": "high"
+    }
+  },
+  "Pyke": {
+    "Knockup": {
+      "ability": "Q — Bone Skewer",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Pyke.json",
+      "evidence": "physical damage to the first enemy hit and Pulling them towards him.",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "E — Phantom Undertow",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Pyke.json",
+      "evidence": "The phantom Stuns for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Phantom Undertow",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Pyke.json",
+      "evidence": "Pyke dashes, leaving a drowned phantom behind him that returns to him shortly.",
+      "confidence": "high"
+    },
+    "Stealth": {
+      "ability": "W — Ghostwater Dive",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Pyke.json",
+      "evidence": "Pyke gains Camouflage and ...% Move Speed decaying over ...",
+      "confidence": "high"
+    }
+  },
+  "Qiyana": {
+    "Knockup": {
+      "ability": "R — Supreme Display of Talent",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Qiyana.json",
+      "evidence": "Qiyana launches a shockwave that Knocks Back enemies and detonates when it hits terrain.",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "R — Supreme Display of Talent",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Qiyana.json",
+      "evidence": "The explosion follows the entire edge of the terrain, Stunning for between 0.5 and ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "W — Terrashape",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Qiyana.json",
+      "evidence": "Active: Qiyana dashes towards a nearby brush, terrain, or river and Enchants her weapon with that particular terrain type.",
+      "confidence": "high",
+      "alsoIn": ["E — Audacity"]
+    },
+    "Root": {
+      "ability": "Q — Elemental Wrath / Edge of Ixtal",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Qiyana.json",
+      "evidence": "does, this Ability gains extra range and an additional effect based on the type of Enchantment:Ice Enchantment: Briefly Roots, then Slows by ...% for ...",
+      "confidence": "high"
+    },
+    "Stealth": {
+      "ability": "Q — Elemental Wrath / Edge of Ixtal",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Qiyana.json",
+      "evidence": "physical damage to units below ...% Health.Wild Enchantment: Leaves a trail that turns Qiyana Invisible and grants ...% Move Speed.",
+      "confidence": "high"
+    }
+  },
+  "Quinn": {
+    "Knockup": {
+      "ability": "E — Vault",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Quinn.json",
+      "evidence": "Quinn then leaps backwards from the target, slightly Knocking them Back and Slowing them by ...%, decaying over ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Vault",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Quinn.json",
+      "evidence": "Quinn dashes to an enemy, dealing ...",
+      "confidence": "high",
+      "alsoIn": ["R — Behind Enemy Lines"]
+    },
+    "Blind": {
+      "ability": "Q — Blinding Assault",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Quinn.json",
+      "evidence": "Quinn orders Valor to dive, making the first enemy hit with Harrier, reducing their vision radius for ...",
+      "confidence": "high"
+    }
+  },
+  "Rakan": {
+    "Knockup": {
+      "ability": "W — Grand Entrance",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rakan.json",
+      "evidence": "Rakan dashes, then spirals into the air, Knocking Up for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "E — Battle Dance",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rakan.json",
+      "evidence": "Shield for ...",
+      "confidence": "high",
+      "alsoIn": ["P — Fey Feathers"]
+    },
+    "Dash": {
+      "ability": "W — Grand Entrance",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rakan.json",
+      "evidence": "Rakan dashes, then spirals into the air, Knocking Up for ...",
+      "confidence": "high",
+      "alsoIn": ["E — Battle Dance"]
+    },
+    "Charm": {
+      "ability": "R — The Quickness",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rakan.json",
+      "evidence": "magic damage and Charms enemies for ...",
+      "confidence": "high"
+    }
+  },
+  "Rammus": {
+    "Knockup": {
+      "ability": "Q — Powerball",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rammus.json",
+      "evidence": "magic damage, Knocking Back, and Slowing nearby enemies by ...% for ...",
+      "confidence": "low",
+      "alsoIn": ["R — Soaring Slam"]
+    },
+    "Dash": {
+      "ability": "R — Soaring Slam",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rammus.json",
+      "evidence": "Rammus hops into the air and slams down in an area, dealing ...",
+      "confidence": "high"
+    },
+    "Taunt": {
+      "ability": "E — Frenzying Taunt",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rammus.json",
+      "evidence": "Rammus Taunts an enemy champion or monster for ...",
+      "confidence": "high"
+    }
+  },
+  "Rek'Sai": {
+    "Knockup": {
+      "ability": "W — Burrow / Un-burrow",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/RekSai.json",
+      "evidence": "While Burrowed, Rek'Sai may cast Unburrow to knock up and damage nearby enemies.",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "R — Void Rush",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/RekSai.json",
+      "evidence": "Moments later, she leaps unstoppably at her target, dealing ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "E — Furious Bite / Tunnel",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/RekSai.json",
+      "evidence": "true damage instead.",
+      "confidence": "high"
+    }
+  },
+  "Rell": {
+    "Knockup": {
+      "ability": "W — Ferromancy: Crash Down",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rell.json",
+      "evidence": "Active - Ferromancy: Crash Down: Rell leaps off her mount, Knocking Up enemies and dealing ...",
+      "confidence": "high",
+      "alsoIn": ["R — Magnet Storm"]
+    },
+    "Stun": {
+      "ability": "Q — Shattering Strike",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rell.json",
+      "evidence": "Rell thrusts her lance, Stunning targets for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Ferromancy: Crash Down",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rell.json",
+      "evidence": "Shield, which lasts until she remounts.",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "W — Ferromancy: Crash Down",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rell.json",
+      "evidence": "Active - Ferromancy: Crash Down: Rell leaps off her mount, Knocking Up enemies and dealing ...",
+      "confidence": "high"
+    }
+  },
+  "Renata Glasc": {
+    "Knockup": {
+      "ability": "Q — Handshake",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Renata.json",
+      "evidence": "Recast: Renata Pulls the enemy in a direction, dealing ...",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "Q — Handshake",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Renata.json",
+      "evidence": "magic damage to enemies they are thrown into and Stunning for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "E — Loyalty Program",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Renata.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "Q — Handshake",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Renata.json",
+      "evidence": "Renata sends out a missile from her arm, Rooting the first enemy hit for ...",
+      "confidence": "high"
+    }
+  },
+  "Renekton": {
+    "Stun": {
+      "ability": "W — Ruthless Predator",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Renekton.json",
+      "evidence": "Renekton's next Attack strikes twice, Stunning for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Slice and Dice",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Renekton.json",
+      "evidence": "Renekton dashes, dealing ...",
+      "confidence": "high"
+    }
+  },
+  "Rengar": {
+    "Dash": {
+      "ability": "R — Thrill of the Hunt",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rengar.json",
+      "evidence": "Passive: Rengar will also leap Attack when Camouflaged.",
+      "confidence": "high",
+      "alsoIn": ["P — Unseen Predator"]
+    },
+    "Root": {
+      "ability": "E — Bola Strike",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rengar.json",
+      "evidence": "physical damage and Roots for ...",
+      "confidence": "high"
+    },
+    "Stealth": {
+      "ability": "R — Thrill of the Hunt",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rengar.json",
+      "evidence": "Passive: Rengar will also leap Attack when Camouflaged.",
+      "confidence": "high"
+    }
+  },
+  "Riven": {
+    "Knockup": {
+      "ability": "Q — Broken Wings",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Riven.json",
+      "evidence": "physical damage and Knocks Up nearby enemies for 0.75 seconds.",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "W — Ki Burst",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Riven.json",
+      "evidence": "physical damage and Stunning for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "E — Valor",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Riven.json",
+      "evidence": "Shield for 1.5 seconds.",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Broken Wings",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Riven.json",
+      "evidence": "Riven dashes forward, dealing ...",
+      "confidence": "high",
+      "alsoIn": ["E — Valor", "P — Runic Blade"]
+    }
+  },
+  "Rumble": {
+    "Shield": {
+      "ability": "W — Scrap Shield",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Rumble.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    }
+  },
+  "Ryze": {
+    "Root": {
+      "ability": "W — Rune Prison",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ryze.json",
+      "evidence": "If the target has Flux, it is consumed and this Ability Roots instead of Slowing.",
+      "confidence": "high"
+    }
+  },
+  "Sejuani": {
+    "Knockup": {
+      "ability": "Q — Arctic Assault",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sejuani.json",
+      "evidence": "magic damage to enemies and Knocking them Up for ...",
+      "confidence": "high",
+      "alsoIn": ["W — Winter's Wrath"]
+    },
+    "Stun": {
+      "ability": "E — Permafrost",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sejuani.json",
+      "evidence": "magic damage to target enemy with 4 stacks and Stuns them for ...",
+      "confidence": "high",
+      "alsoIn": ["R — Glacial Prison"]
+    },
+    "Dash": {
+      "ability": "Q — Arctic Assault",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sejuani.json",
+      "evidence": "Sejuani charges forward, knocking enemies into the air.",
+      "confidence": "high"
+    }
+  },
+  "Senna": {
+    "Shield": {
+      "ability": "R — Dawning Shadow",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Senna.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "W — Last Embrace",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Senna.json",
+      "evidence": "second delay the target and other nearby enemies are Rooted for ...",
+      "confidence": "high"
+    },
+    "Stealth": {
+      "ability": "E — Curse of the Black Mist",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Senna.json",
+      "evidence": "Allied champions who enter the Mist are Camouflaged and become Wraiths when they leave.",
+      "confidence": "high"
+    },
+    "Global Ult": {
+      "ability": "R — Dawning Shadow",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Senna.json",
+      "evidence": "She then fires a global beam that shields allies from harm, while damaging enemies caught in the center.",
+      "confidence": "high"
+    }
+  },
+  "Seraphine": {
+    "Stun": {
+      "ability": "E — Beat Drop",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Seraphine.json",
+      "evidence": "Enemies that are already Slowed are Rooted instead, and Immobilized enemies are Stunned.",
+      "confidence": "low"
+    },
+    "Shield": {
+      "ability": "W — Surround Sound",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Seraphine.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "E — Beat Drop",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Seraphine.json",
+      "evidence": "Enemies that are already Slowed are Rooted instead, and Immobilized enemies are Stunned.",
+      "confidence": "high"
+    },
+    "Charm": {
+      "ability": "R — Encore",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Seraphine.json",
+      "evidence": "Seraphine takes the stage, projecting a captivating force that Charms for ...",
+      "confidence": "high"
+    }
+  },
+  "Sett": {
+    "Knockup": {
+      "ability": "E — Facebreaker",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sett.json",
+      "evidence": "Sett pulls in all enemies on opposite sides of him, dealing damage and stunning them.",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "E — Facebreaker",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sett.json",
+      "evidence": "If Sett grabbed at least one enemy on each side, all enemies are Stunned for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Haymaker",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sett.json",
+      "evidence": "Active: Sett consumes all Grit, gaining a ...% Grit consumed Shield decaying over ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "W — Haymaker",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sett.json",
+      "evidence": "Grit consumed true damage to enemies in the center (max ...",
+      "confidence": "high"
+    },
+    "Suppression": {
+      "ability": "R — The Show Stopper",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sett.json",
+      "evidence": "Sett grabs an enemy champion and Suppresses them as he carries them forward, then slams them into the ground, dealing ...",
+      "confidence": "high"
+    }
+  },
+  "Shaco": {
+    "Dash": {
+      "ability": "Q — Deceive",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shaco.json",
+      "evidence": "Shaco teleports and becomes Invisible for ...",
+      "confidence": "high"
+    },
+    "Stealth": {
+      "ability": "Q — Deceive",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shaco.json",
+      "evidence": "Shaco teleports and becomes Invisible for ...",
+      "confidence": "high"
+    },
+    "Fear": {
+      "ability": "W — Jack In The Box",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shaco.json",
+      "evidence": "It activates when an enemy comes near or when revealed, Fearing nearby enemy Champions for ...",
+      "confidence": "high",
+      "alsoIn": ["R — Hallucinate"]
+    }
+  },
+  "Shen": {
+    "Shield": {
+      "ability": "R — Stand United",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shen.json",
+      "evidence": "Shield based on their missing Health for ...",
+      "confidence": "high",
+      "alsoIn": ["P — Ki Barrier"]
+    },
+    "Dash": {
+      "ability": "E — Shadow Dash",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shen.json",
+      "evidence": "Active: Shen dashes, Taunting champions and jungle monsters for ...",
+      "confidence": "high"
+    },
+    "Global Ult": {
+      "ability": "R — Stand United",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shen.json",
+      "evidence": "Shen grants an allied champion anywhere on the map between ...",
+      "confidence": "high"
+    },
+    "Taunt": {
+      "ability": "E — Shadow Dash",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shen.json",
+      "evidence": "Active: Shen dashes, Taunting champions and jungle monsters for ...",
+      "confidence": "high"
+    }
+  },
+  "Shyvana": {
+    "Shield": {
+      "ability": "W — Inferno Aegis",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shyvana.json",
+      "evidence": "Shield, increased by ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "R — Dragon's Descent",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shyvana.json",
+      "evidence": "Shyvana transforms into a Dragon and leaps forward causing enemies along her path to flee.",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "Q — Emberstrike",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shyvana.json",
+      "evidence": "true damage.",
+      "confidence": "high"
+    },
+    "Fear": {
+      "ability": "R — Dragon's Descent",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Shyvana.json",
+      "evidence": "magic damage and causing them Flee for ...",
+      "confidence": "high"
+    }
+  },
+  "Singed": {
+    "Knockup": {
+      "ability": "E — Fling",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Singed.json",
+      "evidence": "Singed flings an enemy over his shoulder, dealing ...",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "E — Fling",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Singed.json",
+      "evidence": "If Singed flings a target into his Mega Adhesive, they are Rooted for ...",
+      "confidence": "high"
+    }
+  },
+  "Sion": {
+    "Knockup": {
+      "ability": "Q — Decimating Smash",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sion.json",
+      "evidence": "If Sion charged for at least 1 second, enemies are Knocked Up and Stunned for between ...",
+      "confidence": "high",
+      "alsoIn": ["E — Roar of the Slayer", "R — Unstoppable Onslaught"]
+    },
+    "Stun": {
+      "ability": "Q — Decimating Smash",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sion.json",
+      "evidence": "If Sion charged for at least 1 second, enemies are Knocked Up and Stunned for between ...",
+      "confidence": "high",
+      "alsoIn": ["R — Unstoppable Onslaught"]
+    },
+    "Shield": {
+      "ability": "W — Soul Furnace",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sion.json",
+      "evidence": "Shield for 6 seconds.",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "R — Unstoppable Onslaught",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sion.json",
+      "evidence": "Sion charges in a direction, ramping up speed over time.",
+      "confidence": "high"
+    },
+    "Revive": {
+      "ability": "P — Glory in Death",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sion.json",
+      "evidence": "After being killed, Sion will temporarily reanimate with rapidly decaying Health.",
+      "confidence": "high"
+    }
+  },
+  "Sivir": {},
+  "Skarner": {
+    "Stun": {
+      "ability": "E — Ixtal's Impact",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Skarner.json",
+      "evidence": "physical damage to the enemy and Stuns them for Xs.",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Seismic Bastion",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Skarner.json",
+      "evidence": "Shield for Xs and triggers an earthquake that deals ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Ixtal's Impact",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Skarner.json",
+      "evidence": "Skarner charges forward, steering toward the chosen direction and ignoring terrain.",
+      "confidence": "high"
+    },
+    "Suppression": {
+      "ability": "R — Impale",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Skarner.json",
+      "evidence": "magic damage and Suppressing the first 3 champions he hits for Xs.",
+      "confidence": "high"
+    }
+  },
+  "Smolder": {
+    "True Damage": {
+      "ability": "Q — Super Scorcher Breath",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Smolder.json",
+      "evidence": "max Health true damage over ...",
+      "confidence": "high"
+    }
+  },
+  "Sona": {
+    "Stun": {
+      "ability": "R — Crescendo",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sona.json",
+      "evidence": "Sona strikes an irresistible chord, Stunning enemy for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Aria of Perseverance",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sona.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    }
+  },
+  "Soraka": {
+    "Root": {
+      "ability": "E — Equinox",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Soraka.json",
+      "evidence": "When the zone disappears, champions inside the zone are Rooted for ...",
+      "confidence": "high"
+    },
+    "Global Ult": {
+      "ability": "R — Wish",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Soraka.json",
+      "evidence": "Health to all allied champions, regardless of distance.",
+      "confidence": "high"
+    },
+    "Silence": {
+      "ability": "E — Equinox",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Soraka.json",
+      "evidence": "seconds, Silencing enemies inside.",
+      "confidence": "high"
+    }
+  },
+  "Swain": {
+    "Knockup": {
+      "ability": "E — Nevermove",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Swain.json",
+      "evidence": "Rooting a champion allows Swain to reactivate this ability to pull all champions Rooted by Nevermove toward him, gaining a Soul Fragment for each.",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "E — Nevermove",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Swain.json",
+      "evidence": "magic damage and Root enemies in the area for ...",
+      "confidence": "high"
+    }
+  },
+  "Sylas": {
+    "Knockup": {
+      "ability": "E — Abscond / Abduct",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sylas.json",
+      "evidence": "magic damage, and Knocking Up for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "W — Kingslayer",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Sylas.json",
+      "evidence": "Sylas lunges at an enemy with magical force dealing ...",
+      "confidence": "high",
+      "alsoIn": ["E — Abscond / Abduct"]
+    }
+  },
+  "Syndra": {
+    "Knockup": {
+      "ability": "E — Scatter the Weak",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Syndra.json",
+      "evidence": "Syndra projects a wave of force, Knocking Back enemies and Dark Spheres and dealing ...",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "E — Scatter the Weak",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Syndra.json",
+      "evidence": "Dark Spheres that are pushed Stun enemies for ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "W — Force of Will",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Syndra.json",
+      "evidence": "true damage.",
+      "confidence": "high",
+      "alsoIn": ["P — Transcendent"]
+    }
+  },
+  "Tahm Kench": {
+    "Knockup": {
+      "ability": "W — Abyssal Dive",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/TahmKench.json",
+      "evidence": "magic damage and Knock Up all enemies in an area for ...",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "Q — Tongue Lash",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/TahmKench.json",
+      "evidence": "If that champion already had 3 stacks of An Acquired Taste, they will also be Stunned for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "E — Thick Skin",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/TahmKench.json",
+      "evidence": "Active: Convert all your stored Thick Skin into a Shield, lasting ...",
+      "confidence": "high",
+      "alsoIn": ["R — Devour"]
+    }
+  },
+  "Taliyah": {
+    "Knockup": {
+      "ability": "W — Seismic Shove",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Taliyah.json",
+      "evidence": "Taliyah causes an area of ground to erupt and throws enemies within it in a direction of her choosing.",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "E — Unraveled Earth",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Taliyah.json",
+      "evidence": "The stones detonate when enemies dash or are Knocked through them, Stunning for the remaining movement duration + ...",
+      "confidence": "low"
+    }
+  },
+  "Talon": {
+    "Dash": {
+      "ability": "Q — Noxian Diplomacy",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Talon.json",
+      "evidence": "Talon leaps to a target and deals ...",
+      "confidence": "high",
+      "alsoIn": ["E — Assassin's Path"]
+    },
+    "Stealth": {
+      "ability": "R — Shadow Assault",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Talon.json",
+      "evidence": "physical damage, gains ...% Move Speed, and becomes Invisible for ...",
+      "confidence": "high"
+    }
+  },
+  "Taric": {
+    "Stun": {
+      "ability": "E — Dazzle",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Taric.json",
+      "evidence": "magic damage and Stun enemies for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Bastion",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Taric.json",
+      "evidence": "Active: Taric binds to an ally champion, granting a ...% max Health Shield for ...",
+      "confidence": "high"
+    }
+  },
+  "Teemo": {
+    "Stealth": {
+      "ability": "P — Guerrilla Warfare",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Teemo.json",
+      "evidence": "If Teemo stands still and takes no actions for a short duration, he becomes Invisible indefinitely.",
+      "confidence": "high"
+    },
+    "Blind": {
+      "ability": "Q — Blinding Dart",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Teemo.json",
+      "evidence": "Teemo fires a dart, Blinding the target for ...",
+      "confidence": "high"
+    }
+  },
+  "Thresh": {
+    "Knockup": {
+      "ability": "Q — Death Sentence",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Thresh.json",
+      "evidence": "Thresh throws out his scythe, Stunning the first unit hit and Pulling them towards Thresh for ...",
+      "confidence": "high",
+      "alsoIn": ["E — Flay"]
+    },
+    "Stun": {
+      "ability": "Q — Death Sentence",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Thresh.json",
+      "evidence": "Thresh throws out his scythe, Stunning the first unit hit and Pulling them towards Thresh for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Dark Passage",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Thresh.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Death Sentence",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Thresh.json",
+      "evidence": "Thresh can Recast this Ability to pull himself to the enemy.",
+      "confidence": "low"
+    }
+  },
+  "Tristana": {
+    "Knockup": {
+      "ability": "R — Buster Shot",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Tristana.json",
+      "evidence": "magic damage to the target, Knocking Back and Stunning them and surrounding enemies for ...",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "R — Buster Shot",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Tristana.json",
+      "evidence": "magic damage to the target, Knocking Back and Stunning them and surrounding enemies for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "W — Rocket Jump",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Tristana.json",
+      "evidence": "Tristana launches herself, dealing ...",
+      "confidence": "high"
+    }
+  },
+  "Trundle": {
+    "Knockup": {
+      "ability": "E — Pillar of Ice",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Trundle.json",
+      "evidence": "seconds, briefly Knocking Back enemies directly over it and Slowing nearby enemies by ...%.",
+      "confidence": "high"
+    }
+  },
+  "Tryndamere": {
+    "Dash": {
+      "ability": "E — Spinning Slash",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Tryndamere.json",
+      "evidence": "Tryndamere spins through his enemies, dealing ...",
+      "confidence": "low"
+    }
+  },
+  "Twisted Fate": {
+    "Stun": {
+      "ability": "W — Pick a Card",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/TwistedFate.json",
+      "evidence": "and Stuns for ...",
+      "confidence": "high"
+    },
+    "Global Ult": {
+      "ability": "R — Destiny",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/TwistedFate.json",
+      "evidence": "Twisted Fate focuses on his cards, granting True Sight of all enemy champions on the map for ...",
+      "confidence": "low"
+    }
+  },
+  "Twitch": {
+    "True Damage": {
+      "ability": "P — Deadly Venom",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Twitch.json",
+      "evidence": "Twitch's basic attacks infect the target On-Hit, dealing true damage each second.",
+      "confidence": "high"
+    },
+    "Stealth": {
+      "ability": "Q — Ambush",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Twitch.json",
+      "evidence": "Twitch Camouflages and gains ...% Move Speed for ...",
+      "confidence": "high"
+    }
+  },
+  "Udyr": {
+    "Stun": {
+      "ability": "E — Blazing Stampede",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Udyr.json",
+      "evidence": "Additionally, Udyr's Attacks dash him to the target and Stun for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Iron Mantle",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Udyr.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Blazing Stampede",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Udyr.json",
+      "evidence": "Additionally, Udyr's Attacks dash him to the target and Stun for ...",
+      "confidence": "high"
+    }
+  },
+  "Urgot": {
+    "Knockup": {
+      "ability": "E — Disdain",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Urgot.json",
+      "evidence": "seconds and thrown behind Urgot.",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "E — Disdain",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Urgot.json",
+      "evidence": "The first champion hit is Stunned for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "E — Disdain",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Urgot.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "E — Disdain",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Urgot.json",
+      "evidence": "Urgot charges forward, gaining ...",
+      "confidence": "high"
+    },
+    "Fear": {
+      "ability": "R — Fear Beyond Death",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Urgot.json",
+      "evidence": "On reaching Urgot, they are killed and nearby enemies are Feared for ...",
+      "confidence": "high"
+    },
+    "Suppression": {
+      "ability": "R — Fear Beyond Death",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Urgot.json",
+      "evidence": "If the impaled victim falls below ...% Health, Urgot can Recast this Ability, Suppressing the victim and dragging them to himself.",
+      "confidence": "high"
+    }
+  },
+  "Varus": {
+    "Root": {
+      "ability": "R — Chain of Corruption",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Varus.json",
+      "evidence": "Varus flings out a tendril of corruption, Rooting the first champion hit for ...",
+      "confidence": "high"
+    }
+  },
+  "Vayne": {
+    "Knockup": {
+      "ability": "E — Condemn",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vayne.json",
+      "evidence": "Vayne fires a bolt that Knocks Back and deals ...",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "E — Condemn",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vayne.json",
+      "evidence": "bonus physical damage and become Stunned for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Tumble",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vayne.json",
+      "evidence": "Vayne rolls a short distance, and deals an additional ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "W — Silver Bolts",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vayne.json",
+      "evidence": "max Health true damage.",
+      "confidence": "high"
+    },
+    "Stealth": {
+      "ability": "R — Final Hour",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vayne.json",
+      "evidence": "Move Speed.The Cooldown of Tumble is reduced by ...%, and grants Invisibility for ...",
+      "confidence": "high"
+    }
+  },
+  "Veigar": {
+    "Stun": {
+      "ability": "E — Event Horizon",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Veigar.json",
+      "evidence": "Veigar twists the edges of space, creating a cage that Stuns enemies that pass through for ...",
+      "confidence": "high"
+    }
+  },
+  "Vel'Koz": {
+    "Knockup": {
+      "ability": "E — Tectonic Disruption",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Velkoz.json",
+      "evidence": "Vel'Koz disrupts a nearby area, causing it to explode, Knocking Up for ...",
+      "confidence": "high"
+    },
+    "True Damage": {
+      "ability": "R — Life Form Disintegration Ray",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Velkoz.json",
+      "evidence": "Deals true damage instead to enemies recently damaged by Organic Deconstruction.",
+      "confidence": "high",
+      "alsoIn": ["P — Organic Deconstruction"]
+    }
+  },
+  "Vex": {
+    "Shield": {
+      "ability": "W — Personal Space",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vex.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "R — Shadow Surge",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vex.json",
+      "evidence": "Shadow excitedly surges forward, dealing ...",
+      "confidence": "high"
+    },
+    "Fear": {
+      "ability": "P — Doom 'n Gloom",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vex.json",
+      "evidence": "Vex periodically becomes empowered, causing her next basic Ability to fear enemies and interrupt dashes.",
+      "confidence": "low"
+    }
+  },
+  "Vi": {
+    "Knockup": {
+      "ability": "Q — Vault Breaker",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vi.json",
+      "evidence": "Vi stops upon colliding with an enemy champion, and Knocks them Back.",
+      "confidence": "high",
+      "alsoIn": ["R — Cease and Desist"]
+    },
+    "Stun": {
+      "ability": "R — Cease and Desist",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vi.json",
+      "evidence": "Any other enemies Vi collides with are dealt damage, knocked aside, and Stunned for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "W — Denting Blows",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vi.json",
+      "evidence": "It also reduces the remaining Cooldown of Blast Shield by ...",
+      "confidence": "high",
+      "alsoIn": ["P — Blast Shield"]
+    },
+    "Dash": {
+      "ability": "Q — Vault Breaker",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Vi.json",
+      "evidence": "Release: Vi dashes forward dealing between ...",
+      "confidence": "high",
+      "alsoIn": ["R — Cease and Desist"]
+    }
+  },
+  "Viego": {
+    "Knockup": {
+      "ability": "R — Heartbreaker",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Viego.json",
+      "evidence": "Other nearby enemies are Knocked Back and take ...",
+      "confidence": "high"
+    },
+    "Stun": {
+      "ability": "W — Spectral Maw",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Viego.json",
+      "evidence": "magic damage and Stuns the first enemy hit for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "W — Spectral Maw",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Viego.json",
+      "evidence": "Release: Viego dashes forward and hurls the gathered Mist.",
+      "confidence": "high"
+    },
+    "Stealth": {
+      "ability": "E — Harrowed Path",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Viego.json",
+      "evidence": "Viego gains Camouflage, ...",
+      "confidence": "high"
+    }
+  },
+  "Viktor": {
+    "Stun": {
+      "ability": "W — Gravity Field",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Viktor.json",
+      "evidence": "Enemies who remain within its radius for 1.25 seconds are Stunned for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "Q — Siphon Power",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Viktor.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    }
+  },
+  "Vladimir": {},
+  "Volibear": {
+    "Stun": {
+      "ability": "Q — Thundering Smash",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Volibear.json",
+      "evidence": "physical damage and Stuns the target for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "E — Sky Splitter",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Volibear.json",
+      "evidence": "plus ...% max Health Shield for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "R — Stormbringer",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Volibear.json",
+      "evidence": "Volibear transforms and leaps, gaining ...",
+      "confidence": "high"
+    }
+  },
+  "Warwick": {
+    "Dash": {
+      "ability": "Q — Jaws of the Beast",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Warwick.json",
+      "evidence": "Tap: Warwick lunges forward and bites, dealing ...",
+      "confidence": "high",
+      "alsoIn": ["R — Infinite Duress"]
+    },
+    "Fear": {
+      "ability": "E — Primal Howl",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Warwick.json",
+      "evidence": "After it ends, Warwick howls, Fearing nearby enemies for ...",
+      "confidence": "high"
+    },
+    "Suppression": {
+      "ability": "R — Infinite Duress",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Warwick.json",
+      "evidence": "Warwick leaps a huge distance that scales with his Move Speed, Suppressing the first champion he collides with while he channels for ...",
+      "confidence": "high"
+    }
+  },
+  "Wukong": {
+    "Knockup": {
+      "ability": "R — Cyclone",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/MonkeyKing.json",
+      "evidence": "Wukong gains ...% Move Speed and spins his staff, Knocking Up nearby enemies for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "W — Warrior Trickster",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/MonkeyKing.json",
+      "evidence": "Wukong dashes and becomes Invisible for ...",
+      "confidence": "high",
+      "alsoIn": ["E — Nimbus Strike"]
+    },
+    "Stealth": {
+      "ability": "W — Warrior Trickster",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/MonkeyKing.json",
+      "evidence": "Wukong dashes and becomes Invisible for ...",
+      "confidence": "high"
+    }
+  },
+  "Xayah": {
+    "Dash": {
+      "ability": "R — Featherstorm",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Xayah.json",
+      "evidence": "Xayah leaps into the air becoming Untargetable and Ghosted for 1.5 seconds before raining down daggers that deal ...",
+      "confidence": "low"
+    },
+    "Root": {
+      "ability": "E — Bladecaller",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Xayah.json",
+      "evidence": "or more Feathers hit an enemy, they are Rooted for ...",
+      "confidence": "high"
+    }
+  },
+  "Xerath": {
+    "Stun": {
+      "ability": "E — Shocking Orb",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Xerath.json",
+      "evidence": "Xerath fires an orb of raw magic, Stunning the first enemy hit for up to ...",
+      "confidence": "high"
+    }
+  },
+  "Xin Zhao": {
+    "Knockup": {
+      "ability": "Q — Three Talon Strike",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/XinZhao.json",
+      "evidence": "The third Attack also Knocks Up for ...",
+      "confidence": "high",
+      "alsoIn": ["R — Crescent Guard"]
+    },
+    "Dash": {
+      "ability": "E — Audacious Charge",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/XinZhao.json",
+      "evidence": "Xin Zhao charges to an enemy, gaining increased Attack Speed and dealing damage to all enemies in the area, slowing them briefly.",
+      "confidence": "high"
+    }
+  },
+  "Yasuo": {
+    "Knockup": {
+      "ability": "Q — Steel Tempest",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yasuo.json",
+      "evidence": "While he has 2 stacks, his next use of this Ability fires a whirlwind from range, dealing the same damage and Knocking Up for ...",
+      "confidence": "high"
+    },
+    "Shield": {
+      "ability": "P — Way of the Wanderer",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yasuo.json",
+      "evidence": "Additionally, Yasuo builds toward a shield whenever he is moving.",
+      "confidence": "low"
+    },
+    "Dash": {
+      "ability": "Q — Steel Tempest",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yasuo.json",
+      "evidence": "If used while dashing, this Ability strikes in a circle rather than a stab.",
+      "confidence": "high",
+      "alsoIn": ["E — Sweeping Blade"]
+    }
+  },
+  "Yone": {
+    "Knockup": {
+      "ability": "Q — Mortal Steel",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yone.json",
+      "evidence": "At 2 stacks, this ability causes Yone to dash forward with a wave of wind that Knocks Up for ...",
+      "confidence": "high",
+      "alsoIn": ["R — Fate Sealed"]
+    },
+    "Shield": {
+      "ability": "W — Spirit Cleave",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yone.json",
+      "evidence": "Shield for ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "Q — Mortal Steel",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yone.json",
+      "evidence": "At 2 stacks, this ability causes Yone to dash forward with a wave of wind that Knocks Up for ...",
+      "confidence": "high"
+    }
+  },
+  "Yorick": {},
+  "Yunara": {
+    "Dash": {
+      "ability": "E — Kanmei's Steps | Untouchable Shadow",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yunara.json",
+      "evidence": "Transcendent State - Untouchable Shadow: Yunara dashes in a direction.",
+      "confidence": "high"
+    }
+  },
+  "Yuumi": {
+    "Shield": {
+      "ability": "E — Zoomies",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yuumi.json",
+      "evidence": "Yuumi shields herself, blocking ...",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "W — You and Me!",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Yuumi.json",
+      "evidence": "Active: Yuumi dashes to an ally champion and Attaches to them.",
+      "confidence": "high"
+    }
+  },
+  "Zaahen": {
+    "Knockup": {
+      "ability": "Q — The Darkin Glaive",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zaahen.json",
+      "evidence": "bonus physical damage and Knocks the target Up for ...",
+      "confidence": "high",
+      "alsoIn": ["W — Dreaded Return"]
+    },
+    "Dash": {
+      "ability": "E — Aureate Rush",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zaahen.json",
+      "evidence": "Zaahen dashes then slices around himself, dealing ...",
+      "confidence": "high"
+    },
+    "Revive": {
+      "ability": "P — Cultivation of War",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zaahen.json",
+      "evidence": "When filled with Determination, Zaahen gains increased Attack Damage and can revive.",
+      "confidence": "low"
+    }
+  },
+  "Zac": {
+    "Knockup": {
+      "ability": "Q — Stretching Strikes",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zac.json",
+      "evidence": "If Zac hits a different enemy with this Attack, he Knocks Up both towards each other.",
+      "confidence": "high",
+      "alsoIn": ["E — Elastic Slingshot", "R — Let's Bounce!"]
+    },
+    "Dash": {
+      "ability": "E — Elastic Slingshot",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zac.json",
+      "evidence": "Begin Charging: Zac pulls himself taut, charging up a dash over ...",
+      "confidence": "high"
+    },
+    "Revive": {
+      "ability": "P — Cell Division",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zac.json",
+      "evidence": "If any bloblets remain, he will revive with an amount of Health depending on the Health of the surviving bloblets.",
+      "confidence": "high"
+    }
+  },
+  "Zed": {
+    "Dash": {
+      "ability": "W — Living Shadow",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zed.json",
+      "evidence": "Active: Zed's Shadow dashes forward, remaining in place for ...",
+      "confidence": "high",
+      "alsoIn": ["R — Death Mark"]
+    }
+  },
+  "Zeri": {
+    "Dash": {
+      "ability": "E — Spark Surge",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zeri.json",
+      "evidence": "Zeri dashes a short distance and vaults over any terrain she touches, greatly extending the dash range.",
+      "confidence": "high"
+    }
+  },
+  "Ziggs": {
+    "Knockup": {
+      "ability": "W — Satchel Charge",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ziggs.json",
+      "evidence": "magic damage to enemies and Knocks them Back.",
+      "confidence": "high"
+    },
+    "Dash": {
+      "ability": "W — Satchel Charge",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Ziggs.json",
+      "evidence": "Ziggs flings an explosive charge that detonates after ...",
+      "confidence": "low"
+    }
+  },
+  "Zilean": {
+    "Stun": {
+      "ability": "Q — Time Bomb",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zilean.json",
+      "evidence": "Placing a second bomb on a unit that already has one detonates the first bomb immediately and Stuns enemies in the blast for ...",
+      "confidence": "high"
+    },
+    "Revive": {
+      "ability": "R — Chronoshift",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zilean.json",
+      "evidence": "seconds, then reviving them and restoring ...",
+      "confidence": "low"
+    }
+  },
+  "Zoe": {
+    "Dash": {
+      "ability": "R — Portal Jump",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zoe.json",
+      "evidence": "Zoe teleports to a nearby position for 1 second.",
+      "confidence": "low"
+    },
+    "True Damage": {
+      "ability": "E — Sleepy Trouble Bubble",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zoe.json",
+      "evidence": "true damage.",
+      "confidence": "high"
+    }
+  },
+  "Zyra": {
+    "Knockup": {
+      "ability": "R — Stranglethorns",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zyra.json",
+      "evidence": "After 2 seconds, the vines snap upwards, Knocking Up for ...",
+      "confidence": "high"
+    },
+    "Root": {
+      "ability": "E — Grasping Roots",
+      "source": "https://ddragon.leagueoflegends.com/cdn/16.23.1/data/en_US/champion/Zyra.json",
+      "evidence": "Zyra sends vines forward, Rooting for ...",
+      "confidence": "high"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "@rift/pack-lol",
+  "version": "1.0.0",
+  "private": true,
+  "description": "League of Legends data pack for the Rift Possession game engine",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "*.json",
+    "index.js"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  }
+}

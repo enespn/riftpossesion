@@ -1,0 +1,5076 @@
+{
+  "chainingOn": [
+    {
+      "name": "Elise",
+      "maxSingleMoveClaim": 8,
+      "totalBoardMatches": 11,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Shadow Isles",
+        "Coven",
+        "Mage",
+        "Noxus",
+        "Female",
+        "Ranged",
+        "Stun"
+      ]
+    },
+    {
+      "name": "Kai'Sa",
+      "maxSingleMoveClaim": 7,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Human",
+        "Marksman",
+        "Mage",
+        "Dark Star",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Akshan",
+      "maxSingleMoveClaim": 7,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Human",
+        "Marksman",
+        "Ranged",
+        "Shield",
+        "Shurima",
+        "Released 2019-2023",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Sivir",
+      "maxSingleMoveClaim": 7,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Marksman",
+        "Female",
+        "Ranged",
+        "Shurima"
+      ]
+    },
+    {
+      "name": "Diana",
+      "maxSingleMoveClaim": 6,
+      "totalBoardMatches": 10,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Targon",
+        "Dark Star",
+        "Female",
+        "Shield",
+        "Fighter",
+        "Aspect/Celestial",
+        "Winterblessed"
+      ]
+    },
+    {
+      "name": "Ambessa",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Noxus",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Human",
+        "Noxus",
+        "Female",
+        "Shield",
+        "Stun",
+        "Released 2024+",
+        "Energy",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Ashe",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Coven",
+        "Female",
+        "Ranged",
+        "Stun",
+        "Support",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Evelynn",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Charm",
+        "Undead/Spirit",
+        "Coven",
+        "Mage",
+        "Female",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Mordekaiser",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Undead/Spirit",
+        "Coven",
+        "Manaless",
+        "Mage",
+        "Noxus",
+        "Dark Star",
+        "Shield",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Vayne",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Anima Squad",
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Female",
+        "Ranged",
+        "Stun",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Jhin",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Blood Moon",
+        "Human",
+        "Marksman",
+        "Mage",
+        "Dark Star",
+        "Ranged",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Soraka",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Silence",
+        "Targon",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Aspect/Celestial",
+        "Support"
+      ]
+    },
+    {
+      "name": "Azir",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Marksman",
+        "Mage",
+        "Ranged",
+        "Shield",
+        "Shurima",
+        "Aspect/Celestial"
+      ]
+    },
+    {
+      "name": "Fiddlesticks",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Undead/Spirit",
+        "Silence",
+        "Mage",
+        "Ranged",
+        "Support"
+      ]
+    },
+    {
+      "name": "Kalista",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Blood Moon",
+        "Shadow Isles",
+        "Undead/Spirit",
+        "Marksman",
+        "Female",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Samira",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Human",
+        "Marksman",
+        "Noxus",
+        "Female",
+        "Ranged",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Twisted Fate",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Marksman",
+        "Mage",
+        "Ranged",
+        "Stun"
+      ]
+    },
+    {
+      "name": "Naafiri",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Female",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Female",
+        "Shield",
+        "Shurima",
+        "Fighter",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Quinn",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Female",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Mel",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 11,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Human",
+        "Coven",
+        "Mage",
+        "Noxus",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Released 2024+",
+        "Piltover",
+        "Winterblessed",
+        "Support"
+      ]
+    },
+    {
+      "name": "Camille",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 10,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2014-2018",
+        "Human",
+        "Coven",
+        "Female",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Piltover",
+        "Winterblessed"
+      ]
+    },
+    {
+      "name": "Urgot",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 10,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Human",
+        "Coven",
+        "Noxus",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Akali",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Coven",
+        "Female",
+        "Energy",
+        "Stealth",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Janna",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Undead/Spirit",
+        "Coven",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Support"
+      ]
+    },
+    {
+      "name": "Karma",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Dark Star",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Undead/Spirit",
+        "Mage",
+        "Dark Star",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Support"
+      ]
+    },
+    {
+      "name": "Lissandra",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Coven",
+        "Mage",
+        "Dark Star",
+        "Female",
+        "Ranged",
+        "Stun",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Lux",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Dark Star",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Dark Star",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Empyrean",
+        "Support"
+      ]
+    },
+    {
+      "name": "Morgana",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Coven",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Support"
+      ]
+    },
+    {
+      "name": "Senna",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Undead/Spirit",
+        "Marksman",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Released 2019-2023",
+        "Winterblessed",
+        "Stealth",
+        "Support"
+      ]
+    },
+    {
+      "name": "Vi",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Female",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Piltover"
+      ]
+    },
+    {
+      "name": "Anivia",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Undead/Spirit",
+        "Coven",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Stun",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "K'Sante",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Human",
+        "Shield",
+        "Stun",
+        "Shurima",
+        "Fighter",
+        "Tank",
+        "Released 2019-2023",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Katarina",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Manaless",
+        "Mage",
+        "Noxus",
+        "Female"
+      ]
+    },
+    {
+      "name": "Orianna",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Dark Star",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Mage",
+        "Dark Star",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Piltover",
+        "Support"
+      ]
+    },
+    {
+      "name": "Varus",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Mage",
+        "Dark Star",
+        "Ranged",
+        "Shurima",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Vex",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Female",
+      "matchingHexCriteria": [
+        "Shadow Isles",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Yordle",
+        "Released 2019-2023",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Xerath",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Mage",
+        "Dark Star",
+        "Ranged",
+        "Stun",
+        "Shurima",
+        "Aspect/Celestial",
+        "Support"
+      ]
+    },
+    {
+      "name": "Yasuo",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Anima Squad",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Manaless",
+        "Shield",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Zoe",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Targon",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Targon",
+        "Mage",
+        "Dark Star",
+        "Female",
+        "Ranged",
+        "Aspect/Celestial",
+        "Winterblessed"
+      ]
+    },
+    {
+      "name": "Ahri",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Charm",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Charm",
+        "Coven",
+        "Mage",
+        "Female",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Ekko",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Assassin",
+        "Released 2014-2018",
+        "Human",
+        "Mage",
+        "Shield",
+        "Stun"
+      ]
+    },
+    {
+      "name": "Jinx",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Anima Squad",
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Female",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Kayle",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Lulu",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Female",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Yordle",
+        "Support"
+      ]
+    },
+    {
+      "name": "Miss Fortune",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Anima Squad",
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Mage",
+        "Female",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Nilah",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Human",
+        "Coven",
+        "Female",
+        "Shield",
+        "Fighter",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Renekton",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Shurima",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Manaless",
+        "Stun",
+        "Shurima",
+        "Fighter",
+        "Tank",
+        "Aspect/Celestial"
+      ]
+    },
+    {
+      "name": "Sett",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Manaless",
+      "matchingHexCriteria": [
+        "Human",
+        "Manaless",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Tank",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Sion",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Undead/Spirit",
+        "Noxus",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Tryndamere",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Manaless",
+        "Fighter",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Caitlyn",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Female",
+        "Ranged",
+        "Piltover"
+      ]
+    },
+    {
+      "name": "Jayce",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Ranged",
+        "Fighter",
+        "Piltover"
+      ]
+    },
+    {
+      "name": "Karthus",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Shadow Isles",
+        "Undead/Spirit",
+        "Mage",
+        "Noxus",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Kled",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Manaless",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Manaless",
+        "Noxus",
+        "Shield",
+        "Fighter",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Lucian",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Ranged",
+        "Winterblessed"
+      ]
+    },
+    {
+      "name": "Rumble",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Manaless",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Manaless",
+        "Mage",
+        "Shield",
+        "Fighter",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Talon",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Noxus",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Yone",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Manaless",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Human",
+        "Manaless",
+        "Shield",
+        "Fighter",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Zed",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Energy",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Zeri",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Human",
+        "Marksman",
+        "Female",
+        "Ranged",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Aphelios",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Human",
+        "Targon",
+        "Marksman",
+        "Ranged",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Master Yi",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Nasus",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Shurima",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Shurima",
+        "Fighter",
+        "Tank",
+        "Aspect/Celestial"
+      ]
+    },
+    {
+      "name": "Yunara",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Human",
+        "Marksman",
+        "Female",
+        "Ranged",
+        "Released 2024+"
+      ]
+    },
+    {
+      "name": "Seraphine",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 12,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Anima Squad",
+        "Human",
+        "Charm",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Piltover",
+        "Released 2019-2023",
+        "Support"
+      ]
+    },
+    {
+      "name": "Thresh",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 11,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Shadow Isles",
+        "Undead/Spirit",
+        "Dark Star",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Tank",
+        "Winterblessed",
+        "Support"
+      ]
+    },
+    {
+      "name": "Annie",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 10,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Noxus",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Winterblessed",
+        "Support"
+      ]
+    },
+    {
+      "name": "Riven",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 10,
+      "bestHexCriteria": "Manaless",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Anima Squad",
+        "Released 2009-2013",
+        "Human",
+        "Manaless",
+        "Noxus",
+        "Female",
+        "Shield",
+        "Stun",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "LeBlanc",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Coven",
+        "Mage",
+        "Noxus",
+        "Female",
+        "Ranged",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Renata Glasc",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Female",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Human",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Released 2019-2023",
+        "Support"
+      ]
+    },
+    {
+      "name": "Brand",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Empyrean",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Ranged",
+        "Stun",
+        "Empyrean",
+        "Support",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Cassiopeia",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Coven",
+        "Mage",
+        "Noxus",
+        "Female",
+        "Ranged",
+        "Stun"
+      ]
+    },
+    {
+      "name": "Gnar",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Manaless",
+        "Ranged",
+        "Stun",
+        "Fighter",
+        "Yordle",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Leona",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Tank",
+      "matchingHexCriteria": [
+        "Anima Squad",
+        "Released 2009-2013",
+        "Targon",
+        "Female",
+        "Stun",
+        "Tank",
+        "Aspect/Celestial",
+        "Support"
+      ]
+    },
+    {
+      "name": "Pyke",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2014-2018",
+        "Blood Moon",
+        "Undead/Spirit",
+        "Stun",
+        "Stealth",
+        "Empyrean",
+        "Support"
+      ]
+    },
+    {
+      "name": "Sona",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Female",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Support"
+      ]
+    },
+    {
+      "name": "Taliyah",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Female",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Human",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Stun",
+        "Shurima",
+        "Support"
+      ]
+    },
+    {
+      "name": "Volibear",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Undead/Spirit",
+        "Coven",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Zilean",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Mage",
+        "Ranged",
+        "Stun",
+        "Winterblessed",
+        "Support"
+      ]
+    },
+    {
+      "name": "Zyra",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Coven",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Ixtal",
+        "Support"
+      ]
+    },
+    {
+      "name": "Garen",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Manaless",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Silence",
+        "Manaless",
+        "Shield",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Heimerdinger",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Mage",
+        "Ranged",
+        "Stun",
+        "Yordle",
+        "Piltover",
+        "Support"
+      ]
+    },
+    {
+      "name": "Hwei",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Released 2019-2023",
+      "matchingHexCriteria": [
+        "Human",
+        "Mage",
+        "Ranged",
+        "Shield",
+        "Released 2019-2023",
+        "Winterblessed",
+        "Support"
+      ]
+    },
+    {
+      "name": "Ivern",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Undead/Spirit",
+        "Coven",
+        "Mage",
+        "Ranged",
+        "Shield",
+        "Support"
+      ]
+    },
+    {
+      "name": "Malphite",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Coven",
+        "Mage",
+        "Dark Star",
+        "Shield",
+        "Ixtal",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Milio",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Human",
+        "Mage",
+        "Ranged",
+        "Shield",
+        "Ixtal",
+        "Released 2019-2023",
+        "Support"
+      ]
+    },
+    {
+      "name": "Nami",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Coven",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Stun",
+        "Support"
+      ]
+    },
+    {
+      "name": "Poppy",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Female",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Yordle",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Syndra",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Coven",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Stun"
+      ]
+    },
+    {
+      "name": "Taric",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Tank",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Targon",
+        "Shield",
+        "Stun",
+        "Tank",
+        "Aspect/Celestial",
+        "Support"
+      ]
+    },
+    {
+      "name": "Tristana",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Marksman",
+        "Female",
+        "Ranged",
+        "Stun",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Viktor",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Mage",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Piltover"
+      ]
+    },
+    {
+      "name": "Yuumi",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Female",
+      "matchingHexCriteria": [
+        "Anima Squad",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Released 2019-2023",
+        "Support"
+      ]
+    },
+    {
+      "name": "Blitzcrank",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Silence",
+        "Shield",
+        "Tank",
+        "Support"
+      ]
+    },
+    {
+      "name": "Ezreal",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Mage",
+        "Ranged",
+        "Piltover"
+      ]
+    },
+    {
+      "name": "Illaoi",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Anima Squad",
+        "Human",
+        "Female",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Pantheon",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Targon",
+        "Stun",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Shen",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Shield",
+        "Energy",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Shyvana",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Manaless",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Manaless",
+        "Female",
+        "Shield",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Skarner",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Shield",
+        "Ixtal",
+        "Stun",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Twitch",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Assassin",
+        "Released 2009-2013",
+        "Marksman",
+        "Ranged",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Cho'Gath",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Silence",
+        "Mage",
+        "Dark Star",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Draven",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Noxus",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Ryze",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Mage",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Smolder",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Marksman",
+        "Mage",
+        "Noxus",
+        "Ranged",
+        "Released 2024+"
+      ]
+    },
+    {
+      "name": "Xayah",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Anima Squad",
+        "Marksman",
+        "Female",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Graves",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Kayn",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2014-2018",
+        "Human",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Aurora",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Female",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Anima Squad",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Released 2024+",
+        "Stealth",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Briar",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Noxus",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Anima Squad",
+        "Manaless",
+        "Noxus",
+        "Female",
+        "Stun",
+        "Fighter",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Neeko",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Ixtal",
+        "Stun",
+        "Stealth",
+        "Support"
+      ]
+    },
+    {
+      "name": "Rell",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Noxus",
+      "matchingHexCriteria": [
+        "Human",
+        "Noxus",
+        "Female",
+        "Shield",
+        "Stun",
+        "Tank",
+        "Released 2019-2023",
+        "Support"
+      ]
+    },
+    {
+      "name": "Viego",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Fighter",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Shadow Isles",
+        "Undead/Spirit",
+        "Manaless",
+        "Stun",
+        "Fighter",
+        "Released 2019-2023",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Kennen",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Mage",
+        "Ranged",
+        "Stun",
+        "Energy",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Nidalee",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Ixtal"
+      ]
+    },
+    {
+      "name": "Qiyana",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Human",
+        "Female",
+        "Ixtal",
+        "Stun",
+        "Released 2019-2023",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Swain",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Noxus",
+        "Ranged",
+        "Winterblessed",
+        "Support"
+      ]
+    },
+    {
+      "name": "Sylas",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Anima Squad",
+        "Human",
+        "Mage",
+        "Dark Star",
+        "Released 2019-2023",
+        "Winterblessed"
+      ]
+    },
+    {
+      "name": "Udyr",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Vladimir",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Manaless",
+        "Mage",
+        "Noxus",
+        "Ranged",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Bard",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Mage",
+        "Ranged",
+        "Stun",
+        "Aspect/Celestial",
+        "Support"
+      ]
+    },
+    {
+      "name": "Braum",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Human",
+        "Stun",
+        "Tank",
+        "Support",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Dr. Mundo",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Human",
+        "Manaless",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Fiora",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Female",
+        "Stun",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Hecarim",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Shadow Isles",
+        "Undead/Spirit",
+        "Fighter",
+        "Tank",
+        "Winterblessed"
+      ]
+    },
+    {
+      "name": "Irelia",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Female",
+        "Stun",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Jarvan IV",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Dark Star",
+        "Shield",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Lee Sin",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Shield",
+        "Energy",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Malzahar",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Silence",
+        "Mage",
+        "Ranged",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Nautilus",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Undead/Spirit",
+        "Shield",
+        "Stun",
+        "Tank",
+        "Support"
+      ]
+    },
+    {
+      "name": "Nocturne",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Undead/Spirit",
+        "Coven",
+        "Fighter",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Olaf",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Shield",
+        "Fighter",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Rengar",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Manaless",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Manaless",
+        "Ixtal",
+        "Fighter",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Singed",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Piltover",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Teemo",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Marksman",
+        "Mage",
+        "Ranged",
+        "Yordle",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Warwick",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Coven",
+        "Fighter",
+        "Tank",
+        "Winterblessed"
+      ]
+    },
+    {
+      "name": "Yorick",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Shadow Isles",
+        "Dark Star",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Zac",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Manaless",
+        "Fighter",
+        "Tank",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Aatrox",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Manaless",
+        "Shurima",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Aurelion Sol",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Mage",
+        "Ranged",
+        "Stun",
+        "Aspect/Celestial"
+      ]
+    },
+    {
+      "name": "Corki",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Marksman",
+        "Mage",
+        "Ranged",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Gwen",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Human",
+        "Shadow Isles",
+        "Female",
+        "Fighter",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Kassadin",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Shield"
+      ]
+    },
+    {
+      "name": "Veigar",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Mage",
+        "Ranged",
+        "Stun",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Ziggs",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Mage",
+        "Ranged",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Bel'Veth",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Fighter",
+      "matchingHexCriteria": [
+        "Manaless",
+        "Female",
+        "Fighter",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Fizz",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Fighter",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Fighter",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Kindred",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Undead/Spirit",
+        "Marksman",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Kog'Maw",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Marksman",
+        "Mage",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Lillia",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Fighter",
+      "matchingHexCriteria": [
+        "Mage",
+        "Female",
+        "Fighter",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Locke",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Human",
+        "Mage",
+        "Released 2024+"
+      ]
+    },
+    {
+      "name": "Wukong",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Tank",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Fighter",
+        "Tank",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Amumu",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Stun",
+        "Shurima",
+        "Yordle",
+        "Tank",
+        "Support"
+      ]
+    },
+    {
+      "name": "Nunu & Willump",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Shield",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Sejuani",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Female",
+        "Stun",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Tahm Kench",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Undead/Spirit",
+        "Shield",
+        "Stun",
+        "Tank",
+        "Support"
+      ]
+    },
+    {
+      "name": "Darius",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Noxus",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Gragas",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Fighter",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Rek'Sai",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Manaless",
+        "Female",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Shaco",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Dark Star",
+        "Winterblessed",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Xin Zhao",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Noxus",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Alistar",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Stun",
+        "Tank",
+        "Support"
+      ]
+    },
+    {
+      "name": "Galio",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Mage",
+        "Shield",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Jax",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Stun",
+        "Fighter",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Kha'Zix",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Dark Star",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Maokai",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Shadow Isles",
+        "Tank",
+        "Support"
+      ]
+    },
+    {
+      "name": "Ornn",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Undead/Spirit",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Rakan",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Charm",
+        "Shield",
+        "Support"
+      ]
+    },
+    {
+      "name": "Trundle",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Fighter",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Vel'Koz",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Mage",
+        "Ranged",
+        "Support"
+      ]
+    },
+    {
+      "name": "Gangplank",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 3,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Rammus",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 3,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Shurima",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Zaahen",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 2,
+      "bestHexCriteria": "Released 2024+",
+      "matchingHexCriteria": [
+        "Released 2024+",
+        "Fighter"
+      ]
+    }
+  ],
+  "chainingOff": [
+    {
+      "name": "Ashe",
+      "maxSingleMoveClaim": 5,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Coven",
+        "Female",
+        "Ranged",
+        "Stun",
+        "Support",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Elise",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 11,
+      "bestHexCriteria": "Blood Moon",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Shadow Isles",
+        "Coven",
+        "Mage",
+        "Noxus",
+        "Female",
+        "Ranged",
+        "Stun"
+      ]
+    },
+    {
+      "name": "Mel",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 11,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Human",
+        "Coven",
+        "Mage",
+        "Noxus",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Released 2024+",
+        "Piltover",
+        "Winterblessed",
+        "Support"
+      ]
+    },
+    {
+      "name": "Diana",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 10,
+      "bestHexCriteria": "Blood Moon",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Targon",
+        "Dark Star",
+        "Female",
+        "Shield",
+        "Fighter",
+        "Aspect/Celestial",
+        "Winterblessed"
+      ]
+    },
+    {
+      "name": "Urgot",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 10,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Human",
+        "Coven",
+        "Noxus",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Akali",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Blood Moon",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Coven",
+        "Female",
+        "Energy",
+        "Stealth",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Ambessa",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Released 2024+",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Human",
+        "Noxus",
+        "Female",
+        "Shield",
+        "Stun",
+        "Released 2024+",
+        "Energy",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Janna",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Undead/Spirit",
+        "Coven",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Support"
+      ]
+    },
+    {
+      "name": "Kai'Sa",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Human",
+        "Marksman",
+        "Mage",
+        "Dark Star",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Mordekaiser",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Undead/Spirit",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Undead/Spirit",
+        "Coven",
+        "Manaless",
+        "Mage",
+        "Noxus",
+        "Dark Star",
+        "Shield",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Morgana",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Coven",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Support"
+      ]
+    },
+    {
+      "name": "Senna",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Undead/Spirit",
+        "Marksman",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Released 2019-2023",
+        "Winterblessed",
+        "Stealth",
+        "Support"
+      ]
+    },
+    {
+      "name": "Vayne",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Anima Squad",
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Female",
+        "Ranged",
+        "Stun",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Akshan",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Human",
+        "Marksman",
+        "Ranged",
+        "Shield",
+        "Shurima",
+        "Released 2019-2023",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Jhin",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Blood Moon",
+        "Human",
+        "Marksman",
+        "Mage",
+        "Dark Star",
+        "Ranged",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "K'Sante",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Fighter",
+      "matchingHexCriteria": [
+        "Human",
+        "Shield",
+        "Stun",
+        "Shurima",
+        "Fighter",
+        "Tank",
+        "Released 2019-2023",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Katarina",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Blood Moon",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Manaless",
+        "Mage",
+        "Noxus",
+        "Female"
+      ]
+    },
+    {
+      "name": "Yasuo",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Blood Moon",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Anima Squad",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Manaless",
+        "Shield",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Zoe",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Female",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Targon",
+        "Mage",
+        "Dark Star",
+        "Female",
+        "Ranged",
+        "Aspect/Celestial",
+        "Winterblessed"
+      ]
+    },
+    {
+      "name": "Azir",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Marksman",
+        "Mage",
+        "Ranged",
+        "Shield",
+        "Shurima",
+        "Aspect/Celestial"
+      ]
+    },
+    {
+      "name": "Ekko",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Assassin",
+        "Released 2014-2018",
+        "Human",
+        "Mage",
+        "Shield",
+        "Stun"
+      ]
+    },
+    {
+      "name": "Fiddlesticks",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Undead/Spirit",
+        "Silence",
+        "Mage",
+        "Ranged",
+        "Support"
+      ]
+    },
+    {
+      "name": "Jinx",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Anima Squad",
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Female",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Kalista",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Blood Moon",
+        "Shadow Isles",
+        "Undead/Spirit",
+        "Marksman",
+        "Female",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Kayle",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Miss Fortune",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Anima Squad",
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Mage",
+        "Female",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Samira",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Human",
+        "Marksman",
+        "Noxus",
+        "Female",
+        "Ranged",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Sivir",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Marksman",
+        "Female",
+        "Ranged",
+        "Shurima"
+      ]
+    },
+    {
+      "name": "Tryndamere",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Blood Moon",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Manaless",
+        "Fighter",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Caitlyn",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Female",
+        "Ranged",
+        "Piltover"
+      ]
+    },
+    {
+      "name": "Karthus",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Undead/Spirit",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Shadow Isles",
+        "Undead/Spirit",
+        "Mage",
+        "Noxus",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Kled",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Manaless",
+        "Noxus",
+        "Shield",
+        "Fighter",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Naafiri",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Shurima",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Female",
+        "Shield",
+        "Shurima",
+        "Fighter",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Quinn",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Female",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Rumble",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Manaless",
+        "Mage",
+        "Shield",
+        "Fighter",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Talon",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Blood Moon",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Noxus",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Zed",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Blood Moon",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Energy",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Zeri",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Human",
+        "Marksman",
+        "Female",
+        "Ranged",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Aphelios",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Human",
+        "Targon",
+        "Marksman",
+        "Ranged",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Master Yi",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Blood Moon",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Yunara",
+      "maxSingleMoveClaim": 4,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Human",
+        "Marksman",
+        "Female",
+        "Ranged",
+        "Released 2024+"
+      ]
+    },
+    {
+      "name": "Seraphine",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 12,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Anima Squad",
+        "Human",
+        "Charm",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Piltover",
+        "Released 2019-2023",
+        "Support"
+      ]
+    },
+    {
+      "name": "Thresh",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 11,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Shadow Isles",
+        "Undead/Spirit",
+        "Dark Star",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Tank",
+        "Winterblessed",
+        "Support"
+      ]
+    },
+    {
+      "name": "Annie",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 10,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Noxus",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Winterblessed",
+        "Support"
+      ]
+    },
+    {
+      "name": "Camille",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 10,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2014-2018",
+        "Human",
+        "Coven",
+        "Female",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Piltover",
+        "Winterblessed"
+      ]
+    },
+    {
+      "name": "Riven",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 10,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Anima Squad",
+        "Released 2009-2013",
+        "Human",
+        "Manaless",
+        "Noxus",
+        "Female",
+        "Shield",
+        "Stun",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Evelynn",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Blood Moon",
+        "Charm",
+        "Undead/Spirit",
+        "Coven",
+        "Mage",
+        "Female",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Karma",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Undead/Spirit",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Undead/Spirit",
+        "Mage",
+        "Dark Star",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Support"
+      ]
+    },
+    {
+      "name": "LeBlanc",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Coven",
+        "Mage",
+        "Noxus",
+        "Female",
+        "Ranged",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Lissandra",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Female",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Coven",
+        "Mage",
+        "Dark Star",
+        "Female",
+        "Ranged",
+        "Stun",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Lux",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Female",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Dark Star",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Empyrean",
+        "Support"
+      ]
+    },
+    {
+      "name": "Renata Glasc",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Human",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Released 2019-2023",
+        "Support"
+      ]
+    },
+    {
+      "name": "Vi",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 9,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Female",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Piltover"
+      ]
+    },
+    {
+      "name": "Anivia",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Undead/Spirit",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Undead/Spirit",
+        "Coven",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Stun",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Brand",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Support",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Ranged",
+        "Stun",
+        "Empyrean",
+        "Support",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Cassiopeia",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Coven",
+        "Mage",
+        "Noxus",
+        "Female",
+        "Ranged",
+        "Stun"
+      ]
+    },
+    {
+      "name": "Gnar",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Fighter",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Manaless",
+        "Ranged",
+        "Stun",
+        "Fighter",
+        "Yordle",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Leona",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Aspect/Celestial",
+      "matchingHexCriteria": [
+        "Anima Squad",
+        "Released 2009-2013",
+        "Targon",
+        "Female",
+        "Stun",
+        "Tank",
+        "Aspect/Celestial",
+        "Support"
+      ]
+    },
+    {
+      "name": "Orianna",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Female",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Mage",
+        "Dark Star",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Piltover",
+        "Support"
+      ]
+    },
+    {
+      "name": "Pyke",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2014-2018",
+        "Blood Moon",
+        "Undead/Spirit",
+        "Stun",
+        "Stealth",
+        "Empyrean",
+        "Support"
+      ]
+    },
+    {
+      "name": "Sona",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Support"
+      ]
+    },
+    {
+      "name": "Soraka",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Silence",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Silence",
+        "Targon",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Aspect/Celestial",
+        "Support"
+      ]
+    },
+    {
+      "name": "Taliyah",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Female",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Human",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Stun",
+        "Shurima",
+        "Support"
+      ]
+    },
+    {
+      "name": "Varus",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Mage",
+        "Dark Star",
+        "Ranged",
+        "Shurima",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Vex",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Shadow Isles",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Yordle",
+        "Released 2019-2023",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Volibear",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Undead/Spirit",
+        "Coven",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Xerath",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Shurima",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Mage",
+        "Dark Star",
+        "Ranged",
+        "Stun",
+        "Shurima",
+        "Aspect/Celestial",
+        "Support"
+      ]
+    },
+    {
+      "name": "Zilean",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Blood Moon",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Mage",
+        "Ranged",
+        "Stun",
+        "Winterblessed",
+        "Support"
+      ]
+    },
+    {
+      "name": "Zyra",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Coven",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Ixtal",
+        "Support"
+      ]
+    },
+    {
+      "name": "Ahri",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Charm",
+        "Coven",
+        "Mage",
+        "Female",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Garen",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Silence",
+        "Manaless",
+        "Shield",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Heimerdinger",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Stun",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Mage",
+        "Ranged",
+        "Stun",
+        "Yordle",
+        "Piltover",
+        "Support"
+      ]
+    },
+    {
+      "name": "Hwei",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Released 2019-2023",
+      "matchingHexCriteria": [
+        "Human",
+        "Mage",
+        "Ranged",
+        "Shield",
+        "Released 2019-2023",
+        "Winterblessed",
+        "Support"
+      ]
+    },
+    {
+      "name": "Ivern",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Coven",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Undead/Spirit",
+        "Coven",
+        "Mage",
+        "Ranged",
+        "Shield",
+        "Support"
+      ]
+    },
+    {
+      "name": "Lulu",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Yordle",
+        "Support"
+      ]
+    },
+    {
+      "name": "Malphite",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Coven",
+        "Mage",
+        "Dark Star",
+        "Shield",
+        "Ixtal",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Milio",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Human",
+        "Mage",
+        "Ranged",
+        "Shield",
+        "Ixtal",
+        "Released 2019-2023",
+        "Support"
+      ]
+    },
+    {
+      "name": "Nami",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Coven",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Stun",
+        "Support"
+      ]
+    },
+    {
+      "name": "Nilah",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Human",
+        "Coven",
+        "Female",
+        "Shield",
+        "Fighter",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Poppy",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Female",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Yordle",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Renekton",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Shurima",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Manaless",
+        "Stun",
+        "Shurima",
+        "Fighter",
+        "Tank",
+        "Aspect/Celestial"
+      ]
+    },
+    {
+      "name": "Sett",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Human",
+        "Manaless",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Tank",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Sion",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Undead/Spirit",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Undead/Spirit",
+        "Noxus",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Syndra",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Coven",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Stun"
+      ]
+    },
+    {
+      "name": "Taric",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Aspect/Celestial",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Targon",
+        "Shield",
+        "Stun",
+        "Tank",
+        "Aspect/Celestial",
+        "Support"
+      ]
+    },
+    {
+      "name": "Tristana",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Marksman",
+        "Female",
+        "Ranged",
+        "Stun",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Twisted Fate",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Blood Moon",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Marksman",
+        "Mage",
+        "Ranged",
+        "Stun"
+      ]
+    },
+    {
+      "name": "Viktor",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Stun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Mage",
+        "Ranged",
+        "Shield",
+        "Stun",
+        "Piltover"
+      ]
+    },
+    {
+      "name": "Yuumi",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Ranged",
+      "matchingHexCriteria": [
+        "Anima Squad",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Shield",
+        "Released 2019-2023",
+        "Support"
+      ]
+    },
+    {
+      "name": "Blitzcrank",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Silence",
+        "Shield",
+        "Tank",
+        "Support"
+      ]
+    },
+    {
+      "name": "Ezreal",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Mage",
+        "Ranged",
+        "Piltover"
+      ]
+    },
+    {
+      "name": "Illaoi",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Anima Squad",
+        "Human",
+        "Female",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Jayce",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Ranged",
+        "Fighter",
+        "Piltover"
+      ]
+    },
+    {
+      "name": "Lucian",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Ranged",
+        "Winterblessed"
+      ]
+    },
+    {
+      "name": "Pantheon",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Targon",
+        "Stun",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Shen",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Blood Moon",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Shield",
+        "Energy",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Shyvana",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Manaless",
+        "Female",
+        "Shield",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Skarner",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Shield",
+        "Ixtal",
+        "Stun",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Twitch",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Assassin",
+        "Released 2009-2013",
+        "Marksman",
+        "Ranged",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Yone",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Human",
+        "Manaless",
+        "Shield",
+        "Fighter",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Cho'Gath",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Silence",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Silence",
+        "Mage",
+        "Dark Star",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Draven",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Noxus",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Nasus",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Shurima",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Shurima",
+        "Fighter",
+        "Tank",
+        "Aspect/Celestial"
+      ]
+    },
+    {
+      "name": "Ryze",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Blood Moon",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Human",
+        "Mage",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Smolder",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Noxus",
+      "matchingHexCriteria": [
+        "Marksman",
+        "Mage",
+        "Noxus",
+        "Ranged",
+        "Released 2024+"
+      ]
+    },
+    {
+      "name": "Xayah",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Anima Squad",
+        "Marksman",
+        "Female",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Graves",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Marksman",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Kayn",
+      "maxSingleMoveClaim": 3,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2014-2018",
+        "Human",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Aurora",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Female",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Anima Squad",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Released 2024+",
+        "Stealth",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Briar",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Noxus",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Anima Squad",
+        "Manaless",
+        "Noxus",
+        "Female",
+        "Stun",
+        "Fighter",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Neeko",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Ixtal",
+        "Stun",
+        "Stealth",
+        "Support"
+      ]
+    },
+    {
+      "name": "Rell",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Noxus",
+      "matchingHexCriteria": [
+        "Human",
+        "Noxus",
+        "Female",
+        "Shield",
+        "Stun",
+        "Tank",
+        "Released 2019-2023",
+        "Support"
+      ]
+    },
+    {
+      "name": "Viego",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 8,
+      "bestHexCriteria": "Fighter",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Shadow Isles",
+        "Undead/Spirit",
+        "Manaless",
+        "Stun",
+        "Fighter",
+        "Released 2019-2023",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Kennen",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Mage",
+        "Ranged",
+        "Stun",
+        "Energy",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Nidalee",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Female",
+        "Ranged",
+        "Ixtal"
+      ]
+    },
+    {
+      "name": "Qiyana",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Human",
+        "Female",
+        "Ixtal",
+        "Stun",
+        "Released 2019-2023",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Swain",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Noxus",
+        "Ranged",
+        "Winterblessed",
+        "Support"
+      ]
+    },
+    {
+      "name": "Sylas",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Anima Squad",
+        "Human",
+        "Mage",
+        "Dark Star",
+        "Released 2019-2023",
+        "Winterblessed"
+      ]
+    },
+    {
+      "name": "Udyr",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Shield",
+        "Stun",
+        "Fighter",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Vladimir",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 7,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Manaless",
+        "Mage",
+        "Noxus",
+        "Ranged",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Bard",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Mage",
+        "Ranged",
+        "Stun",
+        "Aspect/Celestial",
+        "Support"
+      ]
+    },
+    {
+      "name": "Braum",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Human",
+        "Stun",
+        "Tank",
+        "Support",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Dr. Mundo",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Human",
+        "Manaless",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Fiora",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Female",
+        "Stun",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Hecarim",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Shadow Isles",
+        "Undead/Spirit",
+        "Fighter",
+        "Tank",
+        "Winterblessed"
+      ]
+    },
+    {
+      "name": "Irelia",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Female",
+        "Stun",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Jarvan IV",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Dark Star",
+        "Shield",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Lee Sin",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Shield",
+        "Energy",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Malzahar",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Silence",
+        "Mage",
+        "Ranged",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Nautilus",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Undead/Spirit",
+        "Shield",
+        "Stun",
+        "Tank",
+        "Support"
+      ]
+    },
+    {
+      "name": "Nocturne",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Undead/Spirit",
+        "Coven",
+        "Fighter",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Olaf",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Shield",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Shield",
+        "Fighter",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Rengar",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Manaless",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Manaless",
+        "Ixtal",
+        "Fighter",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Singed",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Piltover",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Teemo",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Marksman",
+        "Mage",
+        "Ranged",
+        "Yordle",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Warwick",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Coven",
+        "Fighter",
+        "Tank",
+        "Winterblessed"
+      ]
+    },
+    {
+      "name": "Yorick",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Shadow Isles",
+        "Dark Star",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Zac",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Manaless",
+        "Fighter",
+        "Tank",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Aatrox",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Blood Moon",
+        "Manaless",
+        "Shurima",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Aurelion Sol",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Mage",
+        "Ranged",
+        "Stun",
+        "Aspect/Celestial"
+      ]
+    },
+    {
+      "name": "Corki",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Marksman",
+        "Mage",
+        "Ranged",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Gwen",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Human",
+      "matchingHexCriteria": [
+        "Human",
+        "Shadow Isles",
+        "Female",
+        "Fighter",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Kassadin",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Shield"
+      ]
+    },
+    {
+      "name": "Veigar",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Mage",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Mage",
+        "Ranged",
+        "Stun",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Ziggs",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Zaun",
+      "matchingHexCriteria": [
+        "Zaun",
+        "Released 2009-2013",
+        "Mage",
+        "Ranged",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Bel'Veth",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Fighter",
+      "matchingHexCriteria": [
+        "Manaless",
+        "Female",
+        "Fighter",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Fizz",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Fighter",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Fighter",
+        "Yordle"
+      ]
+    },
+    {
+      "name": "Kindred",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Undead/Spirit",
+        "Marksman",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Kog'Maw",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Marksman",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Marksman",
+        "Mage",
+        "Ranged"
+      ]
+    },
+    {
+      "name": "Lillia",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Fighter",
+      "matchingHexCriteria": [
+        "Mage",
+        "Female",
+        "Fighter",
+        "Released 2019-2023"
+      ]
+    },
+    {
+      "name": "Locke",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Human",
+        "Mage",
+        "Released 2024+"
+      ]
+    },
+    {
+      "name": "Wukong",
+      "maxSingleMoveClaim": 2,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Tank",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Fighter",
+        "Tank",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Amumu",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Stun",
+        "Shurima",
+        "Yordle",
+        "Tank",
+        "Support"
+      ]
+    },
+    {
+      "name": "Nunu & Willump",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Shield",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Sejuani",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Female",
+        "Stun",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Tahm Kench",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 6,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Undead/Spirit",
+        "Shield",
+        "Stun",
+        "Tank",
+        "Support"
+      ]
+    },
+    {
+      "name": "Darius",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Noxus",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Gragas",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Mage",
+        "Fighter",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Rek'Sai",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Manaless",
+        "Female",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Shaco",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Dark Star",
+        "Winterblessed",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Xin Zhao",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 5,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Noxus",
+        "Fighter",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Alistar",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Stun",
+        "Tank",
+        "Support"
+      ]
+    },
+    {
+      "name": "Galio",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Mage",
+        "Shield",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Jax",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Stun",
+        "Fighter",
+        "Empyrean"
+      ]
+    },
+    {
+      "name": "Kha'Zix",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Assassin",
+      "matchingHexCriteria": [
+        "Assassin",
+        "Released 2009-2013",
+        "Dark Star",
+        "Stealth"
+      ]
+    },
+    {
+      "name": "Maokai",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Shadow Isles",
+        "Tank",
+        "Support"
+      ]
+    },
+    {
+      "name": "Ornn",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Undead/Spirit",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Rakan",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Charm",
+        "Shield",
+        "Support"
+      ]
+    },
+    {
+      "name": "Trundle",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Fighter",
+        "Tank",
+        "Freljord"
+      ]
+    },
+    {
+      "name": "Vel'Koz",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 4,
+      "bestHexCriteria": "Released 2014-2018",
+      "matchingHexCriteria": [
+        "Released 2014-2018",
+        "Mage",
+        "Ranged",
+        "Support"
+      ]
+    },
+    {
+      "name": "Gangplank",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 3,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Human",
+        "Fighter"
+      ]
+    },
+    {
+      "name": "Rammus",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 3,
+      "bestHexCriteria": "Released 2009-2013",
+      "matchingHexCriteria": [
+        "Released 2009-2013",
+        "Shurima",
+        "Tank"
+      ]
+    },
+    {
+      "name": "Zaahen",
+      "maxSingleMoveClaim": 1,
+      "totalBoardMatches": 2,
+      "bestHexCriteria": "Released 2024+",
+      "matchingHexCriteria": [
+        "Released 2024+",
+        "Fighter"
+      ]
+    }
+  ]
+}

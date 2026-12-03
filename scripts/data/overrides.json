@@ -1,0 +1,96 @@
+{
+  "_comment": "Registered exceptions applied AFTER the automatic sources. Every record needs { champion|criterion, field, value, source (https URL), reason }. Records without source or reason fail the data tests. Champion records set the final champion field; criterion records adjust how a skin criterion is built (field 'skinNamePrefix' keeps only skins whose name starts with the value).",
+  "overrides": [
+    {
+      "criterion": "Dragonslayer",
+      "field": "skinNamePrefix",
+      "value": "Dragonslayer ",
+      "source": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/default/v1/skins.json",
+      "reason": "CommunityDragon has no 'Dragonslayer' skin line; the skins live in the 'Dragon World' line (id 13). User decision: the criterion keeps its name and only the champions with a skin named 'Dragonslayer <champion>' in that line qualify."
+    },
+    {
+      "criterion": "Dragonslayer",
+      "field": "localizedName.tr",
+      "value": "Ejderkatili",
+      "source": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/tr_tr/v1/skins.json",
+      "reason": "No tr_TR skinline is named Dragonslayer (line 13 is 'Ejderha Dünyası' = Dragon World). Official tr_TR skin names of the Dragonslayer skins all start with 'Ejderkatili ' (e.g. Ejderkatili Olaf, Ejderkatili Vayne). data:sync verifies this value against the fetched skin names."
+    },
+    {
+      "criterion": "Dragonslayer",
+      "field": "localizedName.ko",
+      "value": "용 사냥꾼",
+      "source": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/skins.json",
+      "reason": "No ko_KR skinline is named Dragonslayer (line 13 is '용의 세계' = Dragon World). Official ko_KR skin names of the Dragonslayer skins all start with '용 사냥꾼 ' (e.g. 용 사냥꾼 올라프, 용 사냥꾼 베인). data:sync verifies this value against the fetched skin names."
+    },
+    {
+      "criterion": "Star Guardian",
+      "field": "localizedName.ko",
+      "value": "별 수호자",
+      "source": "https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/skinlines.json",
+      "reason": "The four official ko_KR line names are '별 수호자 시즌 1' to '별 수호자 시즌 4' (en: Star Guardian Season 1-4). Their common leading words include the season word '시즌', which is not part of the series name; the series name is '별 수호자'. data:sync verifies it is a prefix of all four line names."
+    },
+    {
+      "champion": "Jayce",
+      "field": "ranges",
+      "value": ["Melee", "Ranged"],
+      "source": "https://wiki.leagueoflegends.com/en-us/Jayce",
+      "reason": "Form-changing champion: Mercury Hammer (melee) and Mercury Cannon (ranged). User decision: both Melee and Ranged."
+    },
+    {
+      "champion": "Nidalee",
+      "field": "ranges",
+      "value": ["Melee", "Ranged"],
+      "source": "https://wiki.leagueoflegends.com/en-us/Nidalee",
+      "reason": "Form-changing champion: Human form (ranged) and Cougar form (melee). User decision: both Melee and Ranged."
+    },
+    {
+      "champion": "Elise",
+      "field": "ranges",
+      "value": ["Melee", "Ranged"],
+      "source": "https://wiki.leagueoflegends.com/en-us/Elise",
+      "reason": "Form-changing champion: Human form (ranged) and Spider form (melee). User decision: both Melee and Ranged."
+    },
+    {
+      "champion": "Gnar",
+      "field": "ranges",
+      "value": ["Melee", "Ranged"],
+      "source": "https://wiki.leagueoflegends.com/en-us/Gnar",
+      "reason": "Form-changing champion: Mini Gnar (ranged) and Mega Gnar (melee). User decision: both Melee and Ranged."
+    },
+    {
+      "champion": "Kayle",
+      "field": "ranges",
+      "value": ["Melee", "Ranged"],
+      "source": "https://wiki.leagueoflegends.com/en-us/Kayle",
+      "reason": "Form-changing champion: melee at first and ranged once Ascension is reached (Divine Ascent). User decision: both Melee and Ranged."
+    },
+    {
+      "champion": "Jax",
+      "field": "species",
+      "value": [],
+      "source": "https://wiki.leagueoflegends.com/en-us/Universe:Jax",
+      "reason": "Species is 'Unknown' in Riot lore (wiki infobox: Unknown, possibly Sand-Troll). User decision 2026-12-02: matches no species criterion."
+    },
+    {
+      "champion": "Rammus",
+      "field": "species",
+      "value": [],
+      "source": "https://wiki.leagueoflegends.com/en-us/Universe:Rammus",
+      "reason": "Species is 'Unknown' in Riot lore (wiki infobox: Unknown, possibly Baccai). User decision 2026-12-02: matches no species criterion."
+    },
+    {
+      "champion": "Shaco",
+      "field": "species",
+      "value": [],
+      "source": "https://wiki.leagueoflegends.com/en-us/Universe:Shaco",
+      "reason": "Species is 'Unknown' in Riot lore (wiki infobox: Unknown). User decision 2026-12-02: matches no species criterion."
+    },
+    {
+      "champion": "Zyra",
+      "field": "species",
+      "value": [],
+      "source": "https://wiki.leagueoflegends.com/en-us/Universe:Zyra",
+      "reason": "Species is 'Unknown' in Riot lore (wiki infobox: Unknown, possibly a new species). User decision 2026-12-02: matches no species criterion."
+    }
+  ]
+}

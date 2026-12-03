@@ -1,0 +1,33 @@
+# Render Blueprint (free plan). The web client is hosted separately (Cloudflare Pages); this service runs
+# the API + Socket.IO and still serves public/ as a fallback.
+services:
+  - type: web
+    name: rift-possession
+    runtime: node
+    plan: free
+    # Runtime needs no devDependencies (pino-pretty is dev-only and skipped when NODE_ENV=production).
+    buildCommand: npm ci --omit=dev
+    # Render Free has no pre-deploy command, so migrations run on boot. Safe because the runner is idempotent
+    # (applied files are recorded in schema_migrations), each file runs in one transaction under a Postgres
+    # advisory lock, and the service runs a single instance. A failed migration stops the boot (exit 1)
+    # and Render keeps the previous deploy serving.
+    startCommand: npm run db:migrate && npm start
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      # One Render proxy hop: without it every client shares one IP in REST rate limits.
+      - key: TRUST_PROXY
+        value: "1"
+      # Comma-separated browser origins allowed for REST + Socket.IO, e.g. https://<name>.pages.dev
+      - key: CORS_ORIGIN
+        sync: false
+      # Neon pooler connection string (sslmode=require).
+      - key: DATABASE_URL
+        sync: false
+      # Signs guest tokens (min 16 chars). Changing it invalidates every issued token.
+      - key: SESSION_SECRET
+        sync: false

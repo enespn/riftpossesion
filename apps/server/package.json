@@ -1,0 +1,32 @@
+{
+  "name": "@rift/server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rift Possession game server (Express + Socket.IO)",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "vitest run",
+    "test:integration": "vitest run --config vitest.integration.config.mjs"
+  },
+  "dependencies": {
+    "@rift/game-core": "*",
+    "@rift/pack-lol": "*",
+    "compression": "^1.8.2",
+    "cors": "^2.8.6",
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "pg": "^8.23.1",
+    "pino": "^10.4.0",
+    "socket.io": "^4.7.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "pino-pretty": "^13.2.0",
+    "vitest": "^5.1.2"
+  }
+}

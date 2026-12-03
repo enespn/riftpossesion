@@ -1,0 +1,156 @@
+{
+  "Aatrox": {
+    "extra": ["Shurima"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/aatrox/index.json",
+    "evidence": "a mighty champion of Shurima was brought before the Sun Disc to become the avatar",
+    "confidence": "high",
+    "note": "Universe lists Aatrox as unaffiliated; Shurima is the only criteria region his story names as his origin."
+  },
+  "Annie": {
+    "extra": ["Noxus"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/annie/index.json",
+    "evidence": "she wanders the dark forests of Noxus",
+    "confidence": "high",
+    "note": "Universe lists Annie as unaffiliated."
+  },
+  "Brand": {
+    "extra": ["Freljord"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/brand/index.json",
+    "evidence": "The son of a Freljordian healer, Kegan Rodhe was born an outsider.",
+    "confidence": "high",
+    "note": "Universe lists Brand as unaffiliated."
+  },
+  "Elise": {
+    "extra": ["Noxus"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/elise/index.json",
+    "evidence": "born centuries ago to House Kythera, one of the oldest bloodlines of Noxus",
+    "confidence": "high"
+  },
+  "Fizz": {
+    "extra": ["Bilgewater"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/fizz/index.json",
+    "evidence": "he came to the port city of Bilgewater",
+    "confidence": "high",
+    "note": "Universe lists Fizz as unaffiliated."
+  },
+  "Karthus": {
+    "extra": ["Noxus"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/karthus/index.json",
+    "evidence": "Karthus guided his bone-cart around the streets of Noxus to gather the dead every day.",
+    "confidence": "high"
+  },
+  "Lucian": {
+    "extra": ["Demacia"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/lucian/index.json",
+    "evidence": "While Lucian remained home in Demacia",
+    "confidence": "high",
+    "note": "Universe lists Lucian as unaffiliated."
+  },
+  "Mel": {
+    "extra": ["Piltover"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/mel/index.json",
+    "evidence": "I earned the Council's trust, and nearly had Piltover in the palm of my hand.",
+    "confidence": "high"
+  },
+  "Riven": {
+    "extra": ["Ionia"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/riven/index.json",
+    "evidence": "Riven chose to exile herself, wandering Ionia",
+    "confidence": "high"
+  },
+  "Singed": {
+    "extra": ["Piltover"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/singed/index.json",
+    "evidence": "began his life as an ordinary man in Piltover",
+    "confidence": "high"
+  },
+  "Smolder": {
+    "extra": ["Noxus"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/smolder/index.json",
+    "evidence": "borne by the current to a nearby island off mainland Noxus",
+    "confidence": "low",
+    "note": "Universe lists Smolder as unaffiliated; wiki also lists Camavor (Noxus)."
+  },
+  "Taric": {
+    "extra": ["Demacia"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/taric/index.json",
+    "evidence": "it was Taric's steady rise that would bring about his eventual downfall",
+    "confidence": "low",
+    "note": "Quote only implies Demacian service (\"as far as Demacia was concerned\")."
+  },
+  "Udyr": {
+    "extra": ["Ionia"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/udyr/index.json",
+    "evidence": "He invited Udyr to train in his homeland of Ionia.",
+    "confidence": "low"
+  },
+  "Urgot": {
+    "extra": ["Noxus"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/urgot/index.json",
+    "evidence": "to eliminate a supposed conspiracy against the ruler of Noxus",
+    "confidence": "low",
+    "note": "Implies Noxian service; Universe faction is Zaun."
+  },
+  "Varus": {
+    "extra": ["Shurima"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/varus/index.json",
+    "evidence": "A skilled archer of the ancient Shuriman empire, he was appointed as a temple warden",
+    "confidence": "high"
+  },
+  "Vex": {
+    "extra": ["Bandle City"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/vex/index.json",
+    "evidence": "Growing up in Bandle City, Vex never felt she belonged.",
+    "confidence": "high"
+  },
+  "Vi": {
+    "extra": ["Zaun"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/vi/index.json",
+    "evidence": "Vi remembers little of her childhood in Zaun",
+    "confidence": "high"
+  },
+  "Viktor": {
+    "extra": ["Piltover"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/viktor/index.json",
+    "evidence": "He was taken up to Piltover Academy for a full education, and to serve as the professor's assistant.",
+    "confidence": "high"
+  },
+  "Xin Zhao": {
+    "extra": ["Noxus", "Ionia"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/xinzhao/index.json",
+    "evidence": "Noxus celebrated strength, and his patron deemed him to be a strong fighter. | an Ionian fishing boat he served aboard off the coast of Raikkon",
+    "confidence": "low",
+    "note": "Noxus: held in the capital as a fighter; Ionia: served aboard an Ionian boat."
+  },
+  "Ziggs": {
+    "extra": ["Bandle City"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/ziggs/index.json",
+    "evidence": "Ziggs prepared to return to Bandle City in shame.",
+    "confidence": "high",
+    "note": "Universe faction is Zaun."
+  },
+  "Seraphine": {
+    "extra": ["Zaun"],
+    "source": "https://universe-meeps.leagueoflegends.com/v1/en_us/champions/seraphine/index.json",
+    "evidence": "She resolved to seek perspective in the city her parents had worked so hard to leave: Zaun.",
+    "confidence": "low",
+    "note": "Parents are lifelong Zaunites; may be only a visit."
+  },
+  "_noCriteriaRegion": {
+    "Alistar": "Universe: unaffiliated. Story ties him to Noxus by conquest (\"The larger clans had already pledged themselves to Noxus\"), not a stated home region.",
+    "Aurelion Sol": "Unaffiliated. Targon is only where mortals named him.",
+    "Bard": "Unaffiliated wanderer; Ionia is a visit.",
+    "Evelynn": "Unaffiliated; no region stated.",
+    "Fiddlesticks": "Unaffiliated; legends in every region, no home.",
+    "Jax": "Unaffiliated. \"grew up in Icathia, a satrapy of the Shuriman empire\" (Icathia is not a criteria region).",
+    "Kindred": "Unaffiliated; present in every region.",
+    "Nami": "Unaffiliated. Marai tribe lives \"in the seas to the west of Mount Targon\".",
+    "Nocturne": "Unaffiliated; no region stated.",
+    "Ryze": "Unaffiliated; roams Runeterra.",
+    "Senna": "Unaffiliated; Demacia is only where she visited Urias' family.",
+    "Shaco": "Unaffiliated; no region stated.",
+    "Tahm Kench": "Unaffiliated; travels everywhere.",
+    "Zaahen": "Unaffiliated. Only a vague Shurima mention.",
+    "Zilean": "Unaffiliated. Icathian-born (\"studied ... Ixtal, Faraj\"), no criteria region as home."
+  }
+}

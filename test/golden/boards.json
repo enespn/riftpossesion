@@ -1,0 +1,2678 @@
+{
+  "2026-01-01": [
+    {
+      "id": "hex_0_-3",
+      "q": 0,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Arcade",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 11
+      }
+    },
+    {
+      "id": "hex_1_-3",
+      "q": 1,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2019-2023",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_2_-3",
+      "q": 2,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Zaun",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_3_-3",
+      "q": 3,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Global Ult",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_-1_-2",
+      "q": -1,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Dash",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_0_-2",
+      "q": 0,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Tank",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_1_-2",
+      "q": 1,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Winterblessed",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 11
+      }
+    },
+    {
+      "id": "hex_2_-2",
+      "q": 2,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2014-2018",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_3_-2",
+      "q": 3,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Freljord",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 15
+      }
+    },
+    {
+      "id": "hex_-2_-1",
+      "q": -2,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Noxus",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-1_-1",
+      "q": -1,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Golem/Construct",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 7
+      }
+    },
+    {
+      "id": "hex_0_-1",
+      "q": 0,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Mana",
+        "cat": "RESOURCE",
+        "color": "#4ade80",
+        "weight": 30
+      }
+    },
+    {
+      "id": "hex_1_-1",
+      "q": 1,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Charm",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_2_-1",
+      "q": 2,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Coven",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 15
+      }
+    },
+    {
+      "id": "hex_3_-1",
+      "q": 3,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Mage",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-3_0",
+      "q": -3,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Spirit Blossom",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 22
+      }
+    },
+    {
+      "id": "hex_-2_0",
+      "q": -2,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Shield",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-1_0",
+      "q": -1,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Support",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_0_0",
+      "q": 0,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Male",
+        "cat": "GENDER",
+        "color": "#ec4899",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_1_0",
+      "q": 1,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Monster/Beast",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_2_0",
+      "q": 2,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Bandle City",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_3_0",
+      "q": 3,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2024+",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_-3_1",
+      "q": -3,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Assassin",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-2_1",
+      "q": -2,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Shurima",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_-1_1",
+      "q": -1,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2009-2013",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 35
+      }
+    },
+    {
+      "id": "hex_0_1",
+      "q": 0,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Empyrean",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_1_1",
+      "q": 1,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Fear",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_2_1",
+      "q": 2,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Energy",
+        "cat": "RESOURCE",
+        "color": "#4ade80",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_-3_2",
+      "q": -3,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Astronaut",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 9
+      }
+    },
+    {
+      "id": "hex_-2_2",
+      "q": -2,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Vastaya",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_-1_2",
+      "q": -1,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Piltover",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_0_2",
+      "q": 0,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Melee",
+        "cat": "RANGE",
+        "color": "#e2e8f0",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_1_2",
+      "q": 1,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Marksman",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-3_3",
+      "q": -3,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Shadow Isles",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_-2_3",
+      "q": -2,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Silence",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_-1_3",
+      "q": -1,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Fighter",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_0_3",
+      "q": 0,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Undead/Spirit",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 14
+      }
+    }
+  ],
+  "2026-10-29": [
+    {
+      "id": "hex_0_-3",
+      "q": 0,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Shadow Isles",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_1_-3",
+      "q": 1,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "True Damage",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_2_-3",
+      "q": 2,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Winterblessed",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 11
+      }
+    },
+    {
+      "id": "hex_3_-3",
+      "q": 3,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Void",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 9
+      }
+    },
+    {
+      "id": "hex_-1_-2",
+      "q": -1,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Support",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_0_-2",
+      "q": 0,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2024+",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_1_-2",
+      "q": 1,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Freljord",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 15
+      }
+    },
+    {
+      "id": "hex_2_-2",
+      "q": 2,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Monster/Beast",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_3_-2",
+      "q": 3,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Shield",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-2_-1",
+      "q": -2,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Noxus",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-1_-1",
+      "q": -1,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Blind",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 9
+      }
+    },
+    {
+      "id": "hex_0_-1",
+      "q": 0,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Energy",
+        "cat": "RESOURCE",
+        "color": "#4ade80",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_1_-1",
+      "q": 1,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2014-2018",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_2_-1",
+      "q": 2,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Porcelain",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_3_-1",
+      "q": 3,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Mage",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-3_0",
+      "q": -3,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "K/DA",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 13
+      }
+    },
+    {
+      "id": "hex_-2_0",
+      "q": -2,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Fighter",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-1_0",
+      "q": -1,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Shurima",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_0_0",
+      "q": 0,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Charm",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_1_0",
+      "q": 1,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Marksman",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_2_0",
+      "q": 2,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Ionia",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 22
+      }
+    },
+    {
+      "id": "hex_3_0",
+      "q": 3,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Human",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 30
+      }
+    },
+    {
+      "id": "hex_-3_1",
+      "q": -3,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Undead/Spirit",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_-2_1",
+      "q": -2,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "True Damage",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_-1_1",
+      "q": -1,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Assassin",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_0_1",
+      "q": 0,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Piltover",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_1_1",
+      "q": 1,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Silence",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_2_1",
+      "q": 2,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Manaless",
+        "cat": "RESOURCE",
+        "color": "#4ade80",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-3_2",
+      "q": -3,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Bilgewater",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 13
+      }
+    },
+    {
+      "id": "hex_-2_2",
+      "q": -2,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Vastaya",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_-1_2",
+      "q": -1,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Fear",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_0_2",
+      "q": 0,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "High Noon",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_1_2",
+      "q": 1,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2009-2013",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 35
+      }
+    },
+    {
+      "id": "hex_-3_3",
+      "q": -3,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Blood Moon",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-2_3",
+      "q": -2,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2019-2023",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_-1_3",
+      "q": -1,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Zaun",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_0_3",
+      "q": 0,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Tank",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    }
+  ],
+  "2026-12-02": [
+    {
+      "id": "hex_0_-3",
+      "q": 0,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Zaun",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_1_-3",
+      "q": 1,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Assassin",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_2_-3",
+      "q": 2,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2014-2018",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_3_-3",
+      "q": 3,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Anima Squad",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_-1_-2",
+      "q": -1,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2009-2013",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 35
+      }
+    },
+    {
+      "id": "hex_0_-2",
+      "q": 0,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Blood Moon",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_1_-2",
+      "q": 1,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Human",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 30
+      }
+    },
+    {
+      "id": "hex_2_-2",
+      "q": 2,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Shadow Isles",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_3_-2",
+      "q": 3,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Charm",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_-2_-1",
+      "q": -2,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Undead/Spirit",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_-1_-1",
+      "q": -1,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Silence",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_0_-1",
+      "q": 0,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Targon",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 9
+      }
+    },
+    {
+      "id": "hex_1_-1",
+      "q": 1,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Marksman",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_2_-1",
+      "q": 2,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Coven",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 15
+      }
+    },
+    {
+      "id": "hex_3_-1",
+      "q": 3,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Manaless",
+        "cat": "RESOURCE",
+        "color": "#4ade80",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-3_0",
+      "q": -3,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Mage",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-2_0",
+      "q": -2,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Noxus",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-1_0",
+      "q": -1,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Dark Star",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_0_0",
+      "q": 0,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Female",
+        "cat": "GENDER",
+        "color": "#ec4899",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_1_0",
+      "q": 1,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Ranged",
+        "cat": "RANGE",
+        "color": "#e2e8f0",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_2_0",
+      "q": 2,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Shield",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_3_0",
+      "q": 3,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Ixtal",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 8
+      }
+    },
+    {
+      "id": "hex_-3_1",
+      "q": -3,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Stun",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-2_1",
+      "q": -2,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2024+",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_-1_1",
+      "q": -1,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Energy",
+        "cat": "RESOURCE",
+        "color": "#4ade80",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_0_1",
+      "q": 0,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Shurima",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_1_1",
+      "q": 1,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Fighter",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_2_1",
+      "q": 2,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Yordle",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_-3_2",
+      "q": -3,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Piltover",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_-2_2",
+      "q": -2,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Tank",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-1_2",
+      "q": -1,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Aspect/Celestial",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_0_2",
+      "q": 0,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2019-2023",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_1_2",
+      "q": 1,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Winterblessed",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 11
+      }
+    },
+    {
+      "id": "hex_-3_3",
+      "q": -3,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Stealth",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_-2_3",
+      "q": -2,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Empyrean",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_-1_3",
+      "q": -1,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Support",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_0_3",
+      "q": 0,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Freljord",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 15
+      }
+    }
+  ],
+  "2027-02-28": [
+    {
+      "id": "hex_0_-3",
+      "q": 0,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Elderwood",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 11
+      }
+    },
+    {
+      "id": "hex_1_-3",
+      "q": 1,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Targon",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 9
+      }
+    },
+    {
+      "id": "hex_2_-3",
+      "q": 2,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2024+",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_3_-3",
+      "q": 3,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Suppression",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_-1_-2",
+      "q": -1,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Ionia",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 22
+      }
+    },
+    {
+      "id": "hex_0_-2",
+      "q": 0,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Global Ult",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_1_-2",
+      "q": 1,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Fighter",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_2_-2",
+      "q": 2,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "PROJECT",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_3_-2",
+      "q": 3,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Golem/Construct",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 7
+      }
+    },
+    {
+      "id": "hex_-2_-1",
+      "q": -2,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2014-2018",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_-1_-1",
+      "q": -1,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Winterblessed",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 11
+      }
+    },
+    {
+      "id": "hex_0_-1",
+      "q": 0,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Demacia",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_1_-1",
+      "q": 1,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Mana",
+        "cat": "RESOURCE",
+        "color": "#4ade80",
+        "weight": 30
+      }
+    },
+    {
+      "id": "hex_2_-1",
+      "q": 2,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Stun",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_3_-1",
+      "q": 3,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Tank",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-3_0",
+      "q": -3,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "True Damage",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_-2_0",
+      "q": -2,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Marksman",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-1_0",
+      "q": -1,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Undead/Spirit",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_0_0",
+      "q": 0,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Female",
+        "cat": "GENDER",
+        "color": "#ec4899",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_1_0",
+      "q": 1,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Freljord",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 15
+      }
+    },
+    {
+      "id": "hex_2_0",
+      "q": 2,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "HEARTSTEEL",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 13
+      }
+    },
+    {
+      "id": "hex_3_0",
+      "q": 3,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Noxus",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-3_1",
+      "q": -3,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Dark Star",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_-2_1",
+      "q": -2,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2019-2023",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_-1_1",
+      "q": -1,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Zaun",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_0_1",
+      "q": 0,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Yordle",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_1_1",
+      "q": 1,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Silence",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_2_1",
+      "q": 2,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Support",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-3_2",
+      "q": -3,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Manaless",
+        "cat": "RESOURCE",
+        "color": "#4ade80",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-2_2",
+      "q": -2,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Root",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-1_2",
+      "q": -1,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Ranged",
+        "cat": "RANGE",
+        "color": "#e2e8f0",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_0_2",
+      "q": 0,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2009-2013",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 35
+      }
+    },
+    {
+      "id": "hex_1_2",
+      "q": 1,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Bilgewater",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 13
+      }
+    },
+    {
+      "id": "hex_-3_3",
+      "q": -3,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Assassin",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-2_3",
+      "q": -2,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Monster/Beast",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-1_3",
+      "q": -1,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Piltover",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_0_3",
+      "q": 0,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Empyrean",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 12
+      }
+    }
+  ],
+  "2027-06-15": [
+    {
+      "id": "hex_0_-3",
+      "q": 0,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Stealth",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_1_-3",
+      "q": 1,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Mage",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_2_-3",
+      "q": 2,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Zaun",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_3_-3",
+      "q": 3,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Spirit Blossom",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 22
+      }
+    },
+    {
+      "id": "hex_-1_-2",
+      "q": -1,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Aspect/Celestial",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_0_-2",
+      "q": 0,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Dark Star",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_1_-2",
+      "q": 1,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Blind",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 9
+      }
+    },
+    {
+      "id": "hex_2_-2",
+      "q": 2,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Fighter",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_3_-2",
+      "q": 3,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Piltover",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_-2_-1",
+      "q": -2,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2024+",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_-1_-1",
+      "q": -1,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Tank",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_0_-1",
+      "q": 0,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Shadow Isles",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_1_-1",
+      "q": 1,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Star Guardian",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 19
+      }
+    },
+    {
+      "id": "hex_2_-1",
+      "q": 2,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Golem/Construct",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 7
+      }
+    },
+    {
+      "id": "hex_3_-1",
+      "q": 3,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Dash",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-3_0",
+      "q": -3,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "True Damage",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_-2_0",
+      "q": -2,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Ixtal",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 8
+      }
+    },
+    {
+      "id": "hex_-1_0",
+      "q": -1,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2014-2018",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_0_0",
+      "q": 0,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Male",
+        "cat": "GENDER",
+        "color": "#ec4899",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_1_0",
+      "q": 1,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Bandle City",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_2_0",
+      "q": 2,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Mana",
+        "cat": "RESOURCE",
+        "color": "#4ade80",
+        "weight": 30
+      }
+    },
+    {
+      "id": "hex_3_0",
+      "q": 3,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Marksman",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-3_1",
+      "q": -3,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Support",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-2_1",
+      "q": -2,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Undead/Spirit",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_-1_1",
+      "q": -1,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Demacia",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_0_1",
+      "q": 0,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2009-2013",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 35
+      }
+    },
+    {
+      "id": "hex_1_1",
+      "q": 1,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Root",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_2_1",
+      "q": 2,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Empyrean",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_-3_2",
+      "q": -3,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Shurima",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_-2_2",
+      "q": -2,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Winterblessed",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 11
+      }
+    },
+    {
+      "id": "hex_-1_2",
+      "q": -1,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Stun",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_0_2",
+      "q": 0,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Assassin",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_1_2",
+      "q": 1,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2019-2023",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_-3_3",
+      "q": -3,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Charm",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_-2_3",
+      "q": -2,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Manaless",
+        "cat": "RESOURCE",
+        "color": "#4ade80",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-1_3",
+      "q": -1,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Vastaya",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_0_3",
+      "q": 0,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Noxus",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 18
+      }
+    }
+  ],
+  "2028-02-29": [
+    {
+      "id": "hex_0_-3",
+      "q": 0,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Shadow Isles",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_1_-3",
+      "q": 1,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2009-2013",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 35
+      }
+    },
+    {
+      "id": "hex_2_-3",
+      "q": 2,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Undead/Spirit",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_3_-3",
+      "q": 3,
+      "r": -3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Stun",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-1_-2",
+      "q": -1,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Tank",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_0_-2",
+      "q": 0,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Porcelain",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_1_-2",
+      "q": 1,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Female",
+        "cat": "GENDER",
+        "color": "#ec4899",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_2_-2",
+      "q": 2,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Manaless",
+        "cat": "RESOURCE",
+        "color": "#4ade80",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_3_-2",
+      "q": 3,
+      "r": -2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Demacia",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_-2_-1",
+      "q": -2,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Battle Academia",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_-1_-1",
+      "q": -1,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Bandle City",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_0_-1",
+      "q": 0,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Human",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 30
+      }
+    },
+    {
+      "id": "hex_1_-1",
+      "q": 1,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Knockup",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_2_-1",
+      "q": 2,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Support",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_3_-1",
+      "q": 3,
+      "r": -1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Melee",
+        "cat": "RANGE",
+        "color": "#e2e8f0",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-3_0",
+      "q": -3,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Noxus",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-2_0",
+      "q": -2,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2024+",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_-1_0",
+      "q": -1,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Revive",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 8
+      }
+    },
+    {
+      "id": "hex_0_0",
+      "q": 0,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Assassin",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_1_0",
+      "q": 1,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Ixtal",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 8
+      }
+    },
+    {
+      "id": "hex_2_0",
+      "q": 2,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Dragonslayer",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 9
+      }
+    },
+    {
+      "id": "hex_3_0",
+      "q": 3,
+      "r": 0,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Marksman",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-3_1",
+      "q": -3,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Mage",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_-2_1",
+      "q": -2,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Ionia",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 22
+      }
+    },
+    {
+      "id": "hex_-1_1",
+      "q": -1,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Aspect/Celestial",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_0_1",
+      "q": 0,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Star Guardian",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 19
+      }
+    },
+    {
+      "id": "hex_1_1",
+      "q": 1,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2014-2018",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_2_1",
+      "q": 2,
+      "r": 1,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Root",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 18
+      }
+    },
+    {
+      "id": "hex_-3_2",
+      "q": -3,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Dark Star",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_-2_2",
+      "q": -2,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Global Ult",
+        "cat": "MECH",
+        "color": "#c084fc",
+        "weight": 12
+      }
+    },
+    {
+      "id": "hex_-1_2",
+      "q": -1,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Fighter",
+        "cat": "ROLE",
+        "color": "#f97316",
+        "weight": 20
+      }
+    },
+    {
+      "id": "hex_0_2",
+      "q": 0,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Piltover",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 14
+      }
+    },
+    {
+      "id": "hex_1_2",
+      "q": 1,
+      "r": 2,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Vastaya",
+        "cat": "SPECIES",
+        "color": "#a855f7",
+        "weight": 10
+      }
+    },
+    {
+      "id": "hex_-3_3",
+      "q": -3,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Shurima",
+        "cat": "REGION",
+        "color": "#38bdf8",
+        "weight": 16
+      }
+    },
+    {
+      "id": "hex_-2_3",
+      "q": -2,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Mana",
+        "cat": "RESOURCE",
+        "color": "#4ade80",
+        "weight": 30
+      }
+    },
+    {
+      "id": "hex_-1_3",
+      "q": -1,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Released 2019-2023",
+        "cat": "YEAR",
+        "color": "#facc15",
+        "weight": 25
+      }
+    },
+    {
+      "id": "hex_0_3",
+      "q": 0,
+      "r": 3,
+      "owner": 0,
+      "criteriaObj": {
+        "name": "Elderwood",
+        "cat": "SKIN",
+        "color": "#ec4899",
+        "weight": 11
+      }
+    }
+  ]
+}

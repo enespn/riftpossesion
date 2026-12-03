@@ -1,0 +1,1732 @@
+{
+  "Jayce": {
+    "regions": ["Piltover"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Fighter", "Marksman"],
+    "resource": "Mana",
+    "ranges": ["Melee", "Ranged"],
+    "year": 2012,
+    "traits": ["Knockup", "Dash"]
+  },
+  "Nidalee": {
+    "regions": ["Ixtal"],
+    "species": ["Human", "Vastaya"],
+    "gender": "Female",
+    "roles": ["Assassin", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Melee", "Ranged"],
+    "year": 2009,
+    "traits": ["Dash"]
+  },
+  "Elise": {
+    "regions": ["Noxus", "Shadow Isles"],
+    "species": ["Human", "Monster/Beast"],
+    "gender": "Female",
+    "roles": ["Mage", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Melee", "Ranged"],
+    "year": 2012,
+    "traits": ["Stun", "Untargetable", "Dash"]
+  },
+  "Gnar": {
+    "regions": ["Freljord", "Bandle City"],
+    "species": "Yordle",
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Manaless",
+    "ranges": ["Melee", "Ranged"],
+    "year": 2014,
+    "traits": ["Knockup", "Stun", "Dash"]
+  },
+  "Kayle": {
+    "regions": ["Demacia", "Targon"],
+    "species": ["Human", "Aspect/Celestial"],
+    "gender": "Female",
+    "roles": ["Fighter", "Mage", "Marksman"],
+    "resource": "Mana",
+    "ranges": ["Melee", "Ranged"],
+    "year": 2009,
+    "traits": ["Invulnerable"]
+  },
+  "Samira": {
+    "regions": ["Shurima", "Noxus"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Marksman", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2020,
+    "traits": ["Knockup", "Dash", "True Damage"]
+  },
+  "Aatrox": {
+    "regions": ["Shurima", "Runeterra"],
+    "species": "Darkin",
+    "gender": "Male",
+    "roles": ["Fighter"],
+    "resource": "Manaless",
+    "ranges": ["Melee"],
+    "year": 2013,
+    "traits": ["Knockup", "Dash"]
+  },
+  "Ahri": {
+    "regions": ["Ionia"],
+    "species": "Vastaya",
+    "gender": "Female",
+    "roles": ["Mage", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2011,
+    "traits": ["Charm", "Dash", "True Damage"]
+  },
+  "Akali": {
+    "regions": ["Ionia"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Assassin"],
+    "resource": "Energy",
+    "ranges": ["Melee"],
+    "year": 2010,
+    "traits": ["Stealth", "Dash"]
+  },
+  "Akshan": {
+    "regions": ["Shurima"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Marksman", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2021,
+    "traits": ["Stealth", "Shield", "Hook", "Dash", "Revive"]
+  },
+  "Alistar": {
+    "regions": ["Runeterra", "Noxus"],
+    "species": "Monster/Beast",
+    "gender": "Male",
+    "roles": ["Tank", "Support"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Knockup", "Stun", "Dash"]
+  },
+  "Ambessa": {
+    "regions": ["Noxus"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Fighter", "Assassin"],
+    "resource": "Energy",
+    "ranges": ["Melee"],
+    "year": 2024,
+    "traits": ["Dash", "Stun", "Knockup", "Shield", "Suppression"]
+  },
+  "Amumu": {
+    "regions": ["Shurima"],
+    "species": ["Yordle", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Tank", "Support"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Stun", "Hook", "Dash", "True Damage"]
+  },
+  "Anivia": {
+    "regions": ["Freljord"],
+    "species": ["Aspect/Celestial", "Undead/Spirit"],
+    "gender": "Female",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Stun", "Wall", "Revive", "Knockup"]
+  },
+  "Annie": {
+    "regions": ["Noxus", "Runeterra"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Stun", "Shield"]
+  },
+  "Aphelios": {
+    "regions": ["Targon"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Marksman"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2019,
+    "traits": ["Root", "Global Ult", "Shield"]
+  },
+  "Ashe": {
+    "regions": ["Freljord"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Marksman", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Stun", "Global Ult"]
+  },
+  "Aurelion Sol": {
+    "regions": ["Targon", "Runeterra"],
+    "species": "Aspect/Celestial",
+    "gender": "Male",
+    "roles": ["Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2016,
+    "traits": ["Knockup", "Stun", "Dash"]
+  },
+  "Aurora": {
+    "regions": ["Freljord"],
+    "species": "Vastaya",
+    "gender": "Female",
+    "roles": ["Mage", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2024,
+    "traits": ["Stealth", "Dash", "Untargetable", "Knockup"]
+  },
+  "Azir": {
+    "regions": ["Shurima"],
+    "species": ["Human", "Aspect/Celestial"],
+    "gender": "Male",
+    "roles": ["Mage", "Marksman"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2014,
+    "traits": ["Knockup", "Dash", "Wall", "Shield"]
+  },
+  "Bard": {
+    "regions": ["Targon", "Runeterra"],
+    "species": "Aspect/Celestial",
+    "gender": "Indeterminate",
+    "roles": ["Support", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2015,
+    "traits": ["Stun", "Stasis", "Dash"]
+  },
+  "Bel'Veth": {
+    "regions": ["Void"],
+    "species": "Monster/Beast",
+    "gender": "Female",
+    "roles": ["Fighter"],
+    "resource": "Manaless",
+    "ranges": ["Melee"],
+    "year": 2022,
+    "traits": ["Knockup", "Dash", "True Damage"]
+  },
+  "Blitzcrank": {
+    "regions": ["Zaun"],
+    "species": "Golem/Construct",
+    "gender": "Indeterminate",
+    "roles": ["Tank", "Support"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Hook", "Knockup", "Silence", "Shield"]
+  },
+  "Brand": {
+    "regions": ["Freljord", "Runeterra"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2011,
+    "traits": ["Stun"]
+  },
+  "Braum": {
+    "regions": ["Freljord"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Support", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2014,
+    "traits": ["Stun", "Knockup", "Dash"]
+  },
+  "Briar": {
+    "regions": ["Noxus"],
+    "species": ["Golem/Construct", "Undead/Spirit", "Monster/Beast"],
+    "gender": "Female",
+    "roles": ["Fighter", "Assassin"],
+    "resource": "Manaless",
+    "ranges": ["Melee"],
+    "year": 2023,
+    "traits": ["Stun", "Fear", "Dash", "Global Ult", "Knockup"]
+  },
+  "Caitlyn": {
+    "regions": ["Piltover"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Marksman"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2011,
+    "traits": ["Root", "Global Ult", "Dash"]
+  },
+  "Camille": {
+    "regions": ["Piltover"],
+    "species": ["Human", "Golem/Construct"],
+    "gender": "Female",
+    "roles": ["Fighter", "Tank", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2016,
+    "traits": ["True Damage", "Stun", "Shield", "Hook", "Dash", "Knockup"]
+  },
+  "Cassiopeia": {
+    "regions": ["Noxus", "Shurima"],
+    "species": ["Human", "Monster/Beast"],
+    "gender": "Female",
+    "roles": ["Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2010,
+    "traits": ["Stun", "Poison"]
+  },
+  "Cho'Gath": {
+    "regions": ["Void"],
+    "species": "Monster/Beast",
+    "gender": "Indeterminate",
+    "roles": ["Tank", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Knockup", "Silence", "True Damage"]
+  },
+  "Corki": {
+    "regions": ["Bandle City", "Piltover"],
+    "species": "Yordle",
+    "gender": "Male",
+    "roles": ["Marksman", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Dash", "Knockup", "True Damage"]
+  },
+  "Darius": {
+    "regions": ["Noxus"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2012,
+    "traits": ["Hook", "True Damage", "Bleed", "Knockup", "Fear"]
+  },
+  "Diana": {
+    "regions": ["Targon"],
+    "species": ["Human", "Aspect/Celestial"],
+    "gender": "Female",
+    "roles": ["Fighter", "Assassin", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2012,
+    "traits": ["Knockup", "Dash", "Shield"]
+  },
+  "Dr. Mundo": {
+    "regions": ["Zaun"],
+    "species": ["Human", "Monster/Beast"],
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Health/Other",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": []
+  },
+  "Draven": {
+    "regions": ["Noxus"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Marksman"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2012,
+    "traits": ["Knockup", "Global Ult"]
+  },
+  "Ekko": {
+    "regions": ["Zaun"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Assassin", "Fighter", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2015,
+    "traits": ["Stun", "Dash", "Blink", "Shield"]
+  },
+  "Evelynn": {
+    "regions": ["Runeterra"],
+    "species": "Undead/Spirit",
+    "gender": "Female",
+    "roles": ["Assassin", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Stealth", "Charm", "Dash"]
+  },
+  "Ezreal": {
+    "regions": ["Piltover"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Marksman", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2010,
+    "traits": ["Blink", "Global Ult"]
+  },
+  "Fiddlesticks": {
+    "regions": ["Demacia", "Runeterra"],
+    "species": "Undead/Spirit",
+    "gender": "Indeterminate",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Fear", "Silence", "Blink"]
+  },
+  "Fiora": {
+    "regions": ["Demacia"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Fighter", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2012,
+    "traits": ["True Damage", "Stun", "Dash"]
+  },
+  "Fizz": {
+    "regions": ["Bilgewater", "Bandle City"],
+    "species": "Yordle",
+    "gender": "Male",
+    "roles": ["Assassin", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Knockup", "Untargetable", "Dash"]
+  },
+  "Galio": {
+    "regions": ["Demacia"],
+    "species": "Golem/Construct",
+    "gender": "Male",
+    "roles": ["Tank", "Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2010,
+    "traits": ["Knockup", "Taunt", "Global Ult", "Shield", "Dash"]
+  },
+  "Gangplank": {
+    "regions": ["Bilgewater"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Global Ult", "True Damage"]
+  },
+  "Garen": {
+    "regions": ["Demacia"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Manaless",
+    "ranges": ["Melee"],
+    "year": 2010,
+    "traits": ["True Damage", "Silence", "Shield"]
+  },
+  "Gragas": {
+    "regions": ["Freljord"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Fighter", "Mage", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2010,
+    "traits": ["Knockup", "Stun", "Dash"]
+  },
+  "Graves": {
+    "regions": ["Bilgewater"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Marksman", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2011,
+    "traits": ["Dash", "Blind", "Knockup"]
+  },
+  "Gwen": {
+    "regions": ["Shadow Isles"],
+    "species": ["Golem/Construct", "Undead/Spirit", "Human"],
+    "gender": "Female",
+    "roles": ["Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2021,
+    "traits": ["True Damage", "Dash", "Untargetable"]
+  },
+  "Hecarim": {
+    "regions": ["Shadow Isles"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2012,
+    "traits": ["Fear", "Knockup", "Dash"]
+  },
+  "Heimerdinger": {
+    "regions": ["Bandle City", "Piltover"],
+    "species": "Yordle",
+    "gender": "Male",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Stun"]
+  },
+  "Hwei": {
+    "regions": ["Ionia"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2023,
+    "traits": ["Fear", "Root", "Shield", "Knockup"]
+  },
+  "Illaoi": {
+    "regions": ["Bilgewater"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2015,
+    "traits": ["Hook", "Dash"]
+  },
+  "Irelia": {
+    "regions": ["Ionia"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Fighter", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2010,
+    "traits": ["Stun", "Dash"]
+  },
+  "Ivern": {
+    "regions": ["Ionia", "Freljord"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Support", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2016,
+    "traits": ["Root", "Shield", "Knockup", "Dash"]
+  },
+  "Janna": {
+    "regions": ["Zaun"],
+    "species": ["Aspect/Celestial", "Undead/Spirit"],
+    "gender": "Female",
+    "roles": ["Support", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Knockup", "Shield"]
+  },
+  "Jarvan IV": {
+    "regions": ["Demacia"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Tank", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Knockup", "Wall", "Shield", "Dash"]
+  },
+  "Jax": {
+    "regions": ["Shurima", "Runeterra"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Fighter", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Stun", "Dash"]
+  },
+  "Jhin": {
+    "regions": ["Ionia"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Marksman", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2016,
+    "traits": ["Root"]
+  },
+  "Jinx": {
+    "regions": ["Zaun", "Piltover"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Marksman"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2013,
+    "traits": ["Global Ult", "Root"]
+  },
+  "K'Sante": {
+    "regions": ["Shurima"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Tank", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2022,
+    "traits": ["Knockup", "Shield", "True Damage", "Dash", "Stun", "Root"]
+  },
+  "Kai'Sa": {
+    "regions": ["Void", "Shurima"],
+    "species": ["Human", "Monster/Beast"],
+    "gender": "Female",
+    "roles": ["Marksman", "Assassin", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2018,
+    "traits": ["Shield", "Dash", "Stealth"]
+  },
+  "Kalista": {
+    "regions": ["Shadow Isles"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Female",
+    "roles": ["Marksman"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2014,
+    "traits": ["Knockup", "Dash"]
+  },
+  "Karma": {
+    "regions": ["Ionia"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Female",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2011,
+    "traits": ["Root", "Shield"]
+  },
+  "Karthus": {
+    "regions": ["Noxus", "Shadow Isles"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Global Ult", "Wall"]
+  },
+  "Kassadin": {
+    "regions": ["Shurima", "Void"],
+    "species": ["Human", "Monster/Beast"],
+    "gender": "Male",
+    "roles": ["Assassin", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Blink", "Shield"]
+  },
+  "Katarina": {
+    "regions": ["Noxus"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Assassin", "Mage"],
+    "resource": "Manaless",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Blink"]
+  },
+  "Kayn": {
+    "regions": ["Noxus", "Ionia", "Runeterra", "Shurima"],
+    "species": ["Human", "Darkin"],
+    "gender": "Male",
+    "roles": ["Assassin", "Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2017,
+    "traits": ["Untargetable", "Dash", "Knockup"]
+  },
+  "Kennen": {
+    "regions": ["Bandle City", "Ionia"],
+    "species": "Yordle",
+    "gender": "Male",
+    "roles": ["Mage", "Marksman"],
+    "resource": "Energy",
+    "ranges": ["Ranged"],
+    "year": 2010,
+    "traits": ["Stun"]
+  },
+  "Kha'Zix": {
+    "regions": ["Void", "Ixtal"],
+    "species": "Monster/Beast",
+    "gender": "Indeterminate",
+    "roles": ["Assassin"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2012,
+    "traits": ["Stealth", "Dash"]
+  },
+  "Kindred": {
+    "regions": ["Runeterra"],
+    "species": ["Aspect/Celestial", "Undead/Spirit"],
+    "gender": "Indeterminate",
+    "roles": ["Marksman"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2015,
+    "traits": ["Invulnerable", "Dash"]
+  },
+  "Kled": {
+    "regions": ["Bandle City", "Noxus"],
+    "species": "Yordle",
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Manaless",
+    "ranges": ["Melee"],
+    "year": 2016,
+    "traits": ["Hook", "Shield", "Dash", "Knockup"]
+  },
+  "Kog'Maw": {
+    "regions": ["Void"],
+    "species": "Monster/Beast",
+    "gender": "Indeterminate",
+    "roles": ["Marksman", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2010,
+    "traits": ["True Damage"]
+  },
+  "LeBlanc": {
+    "regions": ["Noxus"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Assassin", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2010,
+    "traits": ["Root", "Blink", "Stealth", "Dash"]
+  },
+  "Lee Sin": {
+    "regions": ["Ionia"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Fighter", "Assassin"],
+    "resource": "Energy",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Knockup", "Shield", "Dash", "Root"]
+  },
+  "Leona": {
+    "regions": ["Targon"],
+    "species": ["Human", "Aspect/Celestial"],
+    "gender": "Female",
+    "roles": ["Tank", "Support"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Stun", "Root", "Dash"]
+  },
+  "Lillia": {
+    "regions": ["Ionia"],
+    "species": ["Undead/Spirit", "Monster/Beast"],
+    "gender": "Female",
+    "roles": ["Fighter", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2020,
+    "traits": ["Sleep", "True Damage", "Dash"]
+  },
+  "Lissandra": {
+    "regions": ["Freljord"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Female",
+    "roles": ["Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2013,
+    "traits": ["Stun", "Root", "Blink"]
+  },
+  "Locke": {
+    "regions": ["Piltover", "Zaun"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Marksman", "Assassin", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2025,
+    "traits": ["Stealth", "Dash"]
+  },
+  "Lucian": {
+    "regions": ["Demacia", "Shadow Isles"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Marksman", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2013,
+    "traits": ["Dash"]
+  },
+  "Lulu": {
+    "regions": ["Bandle City", "Ionia"],
+    "species": "Yordle",
+    "gender": "Female",
+    "roles": ["Support", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2012,
+    "traits": ["Knockup", "Shield", "Silence"]
+  },
+  "Lux": {
+    "regions": ["Demacia"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2010,
+    "traits": ["Root", "Shield"]
+  },
+  "Malphite": {
+    "regions": ["Ixtal", "Shurima"],
+    "species": "Golem/Construct",
+    "gender": "Indeterminate",
+    "roles": ["Tank", "Fighter", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Knockup", "Shield", "Dash"]
+  },
+  "Malzahar": {
+    "regions": ["Shurima", "Void"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Mage", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2010,
+    "traits": ["Suppression", "Silence"]
+  },
+  "Maokai": {
+    "regions": ["Shadow Isles"],
+    "species": ["Undead/Spirit", "Monster/Beast"],
+    "gender": "Male",
+    "roles": ["Tank", "Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Root", "Knockup", "Dash"]
+  },
+  "Master Yi": {
+    "regions": ["Ionia"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Assassin", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["True Damage", "Untargetable"]
+  },
+  "Mel": {
+    "regions": ["Noxus", "Piltover"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2025,
+    "traits": ["Shield", "Stun"]
+  },
+  "Milio": {
+    "regions": ["Ixtal"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Support", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2023,
+    "traits": ["Knockup", "Shield"]
+  },
+  "Miss Fortune": {
+    "regions": ["Bilgewater"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Marksman", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2010,
+    "traits": []
+  },
+  "Mordekaiser": {
+    "regions": ["Noxus", "Shadow Isles"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Fighter", "Mage"],
+    "resource": "Shield/Other",
+    "ranges": ["Melee"],
+    "year": 2010,
+    "traits": ["Hook", "Shield", "Knockup"]
+  },
+  "Morgana": {
+    "regions": ["Demacia", "Targon"],
+    "species": ["Human", "Aspect/Celestial"],
+    "gender": "Female",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Root", "Stun", "Shield"]
+  },
+  "Naafiri": {
+    "regions": ["Shurima"],
+    "species": ["Darkin", "Monster/Beast"],
+    "gender": "Female",
+    "roles": ["Assassin", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2023,
+    "traits": ["Dash", "Shield"]
+  },
+  "Nami": {
+    "regions": ["Bilgewater", "Targon"],
+    "species": "Vastaya",
+    "gender": "Female",
+    "roles": ["Support", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2012,
+    "traits": ["Knockup", "Stun"]
+  },
+  "Nasus": {
+    "regions": ["Shurima"],
+    "species": ["Human", "Aspect/Celestial"],
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": []
+  },
+  "Nautilus": {
+    "regions": ["Bilgewater"],
+    "species": ["Golem/Construct", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Tank", "Support", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2012,
+    "traits": ["Hook", "Root", "Knockup", "Shield", "Dash", "Stun"]
+  },
+  "Neeko": {
+    "regions": ["Ixtal"],
+    "species": "Vastaya",
+    "gender": "Female",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2018,
+    "traits": ["Root", "Stun", "Stealth", "Shield"]
+  },
+  "Nilah": {
+    "regions": ["Bilgewater"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Fighter", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2022,
+    "traits": ["Knockup", "Dash", "Shield"]
+  },
+  "Nocturne": {
+    "regions": ["Demacia", "Runeterra"],
+    "species": "Undead/Spirit",
+    "gender": "Indeterminate",
+    "roles": ["Assassin", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Fear", "Global Ult", "Dash", "Blind"]
+  },
+  "Nunu & Willump": {
+    "regions": ["Freljord"],
+    "species": ["Human", "Monster/Beast"],
+    "gender": "Male",
+    "roles": ["Tank", "Fighter", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Knockup", "Root", "Shield"]
+  },
+  "Olaf": {
+    "regions": ["Freljord", "Bilgewater"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2010,
+    "traits": ["True Damage", "Shield"]
+  },
+  "Orianna": {
+    "regions": ["Piltover", "Zaun"],
+    "species": ["Human", "Golem/Construct"],
+    "gender": "Female",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2011,
+    "traits": ["Knockup", "Shield"]
+  },
+  "Ornn": {
+    "regions": ["Freljord"],
+    "species": ["Aspect/Celestial", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Tank", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2017,
+    "traits": ["Knockup", "Brittle", "Dash"]
+  },
+  "Pantheon": {
+    "regions": ["Targon"],
+    "species": ["Human", "Aspect/Celestial"],
+    "gender": "Male",
+    "roles": ["Fighter", "Assassin", "Support"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2010,
+    "traits": ["Stun", "Global Ult", "Invulnerable", "Dash"]
+  },
+  "Poppy": {
+    "regions": ["Bandle City", "Demacia"],
+    "species": "Yordle",
+    "gender": "Female",
+    "roles": ["Tank", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2010,
+    "traits": ["Stun", "Knockup", "Shield", "Dash"]
+  },
+  "Pyke": {
+    "regions": ["Bilgewater"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Support", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2018,
+    "traits": ["Hook", "Stun", "Stealth", "True Damage", "Dash", "Knockup"]
+  },
+  "Qiyana": {
+    "regions": ["Ixtal"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Assassin", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2019,
+    "traits": ["Stun", "Root", "Stealth", "Dash", "Knockup"]
+  },
+  "Quinn": {
+    "regions": ["Demacia"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Marksman", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2013,
+    "traits": ["Blind", "Knockup", "Dash"]
+  },
+  "Rakan": {
+    "regions": ["Ionia"],
+    "species": "Vastaya",
+    "gender": "Male",
+    "roles": ["Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2017,
+    "traits": ["Charm", "Knockup", "Shield", "Dash"]
+  },
+  "Rammus": {
+    "regions": ["Shurima"],
+    "species": "Monster/Beast",
+    "gender": "Male",
+    "roles": ["Tank", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Taunt", "Knockup", "Stun"]
+  },
+  "Rek'Sai": {
+    "regions": ["Void", "Shurima"],
+    "species": "Monster/Beast",
+    "gender": "Female",
+    "roles": ["Fighter", "Assassin", "Tank"],
+    "resource": "Fury/Other",
+    "ranges": ["Melee"],
+    "year": 2014,
+    "traits": ["Knockup", "Dash"]
+  },
+  "Rell": {
+    "regions": ["Noxus"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Tank", "Support"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2020,
+    "traits": ["Knockup", "Stun", "Shield", "Dash"]
+  },
+  "Renata Glasc": {
+    "regions": ["Zaun", "Piltover"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Support", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2022,
+    "traits": ["Root", "Berserk", "Shield", "Hook", "Knockup", "Stun", "Revive", "True Damage"]
+  },
+  "Renekton": {
+    "regions": ["Shurima"],
+    "species": ["Human", "Aspect/Celestial"],
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Fury/Other",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Stun", "Dash"]
+  },
+  "Rengar": {
+    "regions": ["Ixtal", "Shurima"],
+    "species": "Vastaya",
+    "gender": "Male",
+    "roles": ["Assassin", "Fighter"],
+    "resource": "Fury/Other",
+    "ranges": ["Melee"],
+    "year": 2012,
+    "traits": ["Root", "Stealth", "Dash"]
+  },
+  "Riven": {
+    "regions": ["Noxus", "Ionia"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Fighter", "Assassin"],
+    "resource": "Manaless",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Knockup", "Stun", "Shield", "Dash"]
+  },
+  "Rumble": {
+    "regions": ["Bandle City", "Shurima"],
+    "species": "Yordle",
+    "gender": "Male",
+    "roles": ["Fighter", "Mage"],
+    "resource": "Heat/Other",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Shield"]
+  },
+  "Ryze": {
+    "regions": ["Runeterra", "Noxus"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Mage", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Root", "Global Ult"]
+  },
+  "Sejuani": {
+    "regions": ["Freljord"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Tank", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2012,
+    "traits": ["Stun", "Knockup", "Dash"]
+  },
+  "Senna": {
+    "regions": ["Demacia", "Shadow Isles"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Female",
+    "roles": ["Support", "Marksman"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2019,
+    "traits": ["Root", "Stealth", "Global Ult", "Shield"]
+  },
+  "Seraphine": {
+    "regions": ["Piltover", "Zaun"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2020,
+    "traits": ["Charm", "Root", "Stun", "Shield"]
+  },
+  "Sett": {
+    "regions": ["Ionia", "Noxus"],
+    "species": ["Human", "Vastaya"],
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Grit/Other",
+    "ranges": ["Melee"],
+    "year": 2020,
+    "traits": ["True Damage", "Knockup", "Stun", "Shield", "Hook", "Suppression"]
+  },
+  "Shaco": {
+    "regions": ["Runeterra"],
+    "species": ["Golem/Construct", "Undead/Spirit"],
+    "gender": "Indeterminate",
+    "roles": ["Assassin"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Stealth", "Fear", "Blink", "Root"]
+  },
+  "Shen": {
+    "regions": ["Ionia"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Tank", "Support"],
+    "resource": "Energy",
+    "ranges": ["Melee"],
+    "year": 2010,
+    "traits": ["Global Ult", "Taunt", "Shield", "Dash"]
+  },
+  "Shyvana": {
+    "regions": ["Demacia"],
+    "species": ["Human", "Monster/Beast"],
+    "gender": "Female",
+    "roles": ["Fighter", "Tank", "Mage"],
+    "resource": "Fury/Other",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Knockup", "Dash"]
+  },
+  "Singed": {
+    "regions": ["Zaun", "Piltover", "Noxus"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Tank", "Fighter", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Knockup", "Root", "Ground"]
+  },
+  "Sion": {
+    "regions": ["Noxus"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Tank", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Knockup", "Stun", "Shield", "Dash"]
+  },
+  "Sivir": {
+    "regions": ["Shurima"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Marksman"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": []
+  },
+  "Skarner": {
+    "regions": ["Ixtal", "Shurima"],
+    "species": "Monster/Beast",
+    "gender": "Male",
+    "roles": ["Tank", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Suppression", "Stun", "Shield", "Dash"]
+  },
+  "Smolder": {
+    "regions": ["Noxus"],
+    "species": "Monster/Beast",
+    "gender": "Male",
+    "roles": ["Marksman", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2024,
+    "traits": ["True Damage"]
+  },
+  "Sona": {
+    "regions": ["Ionia", "Demacia"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Support", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2010,
+    "traits": ["Stun", "Shield"]
+  },
+  "Soraka": {
+    "regions": ["Targon", "Ionia"],
+    "species": "Aspect/Celestial",
+    "gender": "Female",
+    "roles": ["Support", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Silence", "Root", "Global Ult"]
+  },
+  "Swain": {
+    "regions": ["Noxus"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Mage", "Fighter", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2010,
+    "traits": ["Root", "Hook", "Knockup"]
+  },
+  "Sylas": {
+    "regions": ["Demacia", "Freljord"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Mage", "Assassin", "Fighter"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2019,
+    "traits": ["Dash", "Hook", "Knockup", "Stun"]
+  },
+  "Syndra": {
+    "regions": ["Ionia"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2012,
+    "traits": ["Stun", "Knockup", "True Damage"]
+  },
+  "Tahm Kench": {
+    "regions": ["Bilgewater", "Runeterra"],
+    "species": "Undead/Spirit",
+    "gender": "Male",
+    "roles": ["Support", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2015,
+    "traits": ["Stun", "Knockup", "Shield", "Blink", "Suppression"]
+  },
+  "Taliyah": {
+    "regions": ["Shurima", "Ionia"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2016,
+    "traits": ["Knockup", "Wall", "Dash"]
+  },
+  "Talon": {
+    "regions": ["Noxus"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Assassin"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Stealth", "Bleed", "Dash"]
+  },
+  "Taric": {
+    "regions": ["Demacia", "Targon"],
+    "species": ["Human", "Aspect/Celestial"],
+    "gender": "Male",
+    "roles": ["Support", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Stun", "Invulnerable", "Shield"]
+  },
+  "Teemo": {
+    "regions": ["Bandle City"],
+    "species": "Yordle",
+    "gender": "Male",
+    "roles": ["Marksman", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Stealth", "Blind"]
+  },
+  "Thresh": {
+    "regions": ["Shadow Isles"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Support", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2013,
+    "traits": ["Hook", "Knockup", "Shield", "Dash", "Stun"]
+  },
+  "Tristana": {
+    "regions": ["Bandle City"],
+    "species": "Yordle",
+    "gender": "Female",
+    "roles": ["Marksman", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Knockup", "Dash"]
+  },
+  "Trundle": {
+    "regions": ["Freljord"],
+    "species": "Monster/Beast",
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2010,
+    "traits": ["Pillar", "Knockup"]
+  },
+  "Tryndamere": {
+    "regions": ["Freljord"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Fighter", "Assassin"],
+    "resource": "Fury/Other",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Invulnerable", "Dash"]
+  },
+  "Twisted Fate": {
+    "regions": ["Bilgewater"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Mage", "Marksman"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Stun", "Global Ult"]
+  },
+  "Twitch": {
+    "regions": ["Zaun"],
+    "species": "Monster/Beast",
+    "gender": "Male",
+    "roles": ["Marksman", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Stealth", "True Damage"]
+  },
+  "Udyr": {
+    "regions": ["Freljord", "Ionia"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Stun", "Shield"]
+  },
+  "Urgot": {
+    "regions": ["Noxus", "Zaun"],
+    "species": ["Human", "Golem/Construct"],
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2010,
+    "traits": ["Shield", "Execute", "Dash", "Knockup", "Suppression", "True Damage", "Stun", "Fear"]
+  },
+  "Varus": {
+    "regions": ["Shurima", "Ionia"],
+    "species": ["Darkin", "Human"],
+    "gender": "Male",
+    "roles": ["Marksman", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2012,
+    "traits": ["Root", "Blight"]
+  },
+  "Vayne": {
+    "regions": ["Demacia"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Marksman", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2011,
+    "traits": ["True Damage", "Stealth", "Stun", "Dash", "Knockup"]
+  },
+  "Veigar": {
+    "regions": ["Bandle City", "Noxus"],
+    "species": "Yordle",
+    "gender": "Male",
+    "roles": ["Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Stun"]
+  },
+  "Vel'Koz": {
+    "regions": ["Void"],
+    "species": "Monster/Beast",
+    "gender": "Indeterminate",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2014,
+    "traits": ["True Damage", "Knockup"]
+  },
+  "Vex": {
+    "regions": ["Bandle City", "Shadow Isles"],
+    "species": "Yordle",
+    "gender": "Female",
+    "roles": ["Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2021,
+    "traits": ["Fear", "Shield", "Dash"]
+  },
+  "Vi": {
+    "regions": ["Zaun", "Piltover"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Fighter", "Assassin"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2012,
+    "traits": ["Knockup", "Shield", "Dash"]
+  },
+  "Viego": {
+    "regions": ["Shadow Isles"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Assassin", "Fighter"],
+    "resource": "Manaless",
+    "ranges": ["Melee"],
+    "year": 2021,
+    "traits": ["Stun", "Stealth", "Invulnerable", "Dash", "Knockup"]
+  },
+  "Viktor": {
+    "regions": ["Zaun", "Piltover"],
+    "species": ["Human", "Golem/Construct"],
+    "gender": "Male",
+    "roles": ["Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2011,
+    "traits": ["Stun", "Shield"]
+  },
+  "Vladimir": {
+    "regions": ["Noxus", "Shadow Isles"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Mage", "Tank", "Fighter"],
+    "resource": "Manaless",
+    "ranges": ["Ranged"],
+    "year": 2010,
+    "traits": ["Untargetable"]
+  },
+  "Volibear": {
+    "regions": ["Freljord"],
+    "species": ["Aspect/Celestial", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Stun", "Shield", "Disabled Turret", "Dash"]
+  },
+  "Warwick": {
+    "regions": ["Zaun"],
+    "species": ["Human", "Monster/Beast"],
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2009,
+    "traits": ["Suppression", "Fear", "Dash"]
+  },
+  "Wukong": {
+    "regions": ["Ionia"],
+    "species": "Vastaya",
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Knockup", "Stealth", "Dash"]
+  },
+  "Xayah": {
+    "regions": ["Ionia"],
+    "species": "Vastaya",
+    "gender": "Female",
+    "roles": ["Marksman"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2017,
+    "traits": ["Root", "Untargetable"]
+  },
+  "Xerath": {
+    "regions": ["Shurima"],
+    "species": "Aspect/Celestial",
+    "gender": "Male",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2011,
+    "traits": ["Stun", "Global Ult"]
+  },
+  "Xin Zhao": {
+    "regions": ["Ionia", "Noxus", "Demacia"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2010,
+    "traits": ["Knockup", "Dash"]
+  },
+  "Yasuo": {
+    "regions": ["Ionia"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Fighter", "Assassin"],
+    "resource": "Manaless",
+    "ranges": ["Melee"],
+    "year": 2013,
+    "traits": ["Knockup", "Shield", "Dash", "Wall"]
+  },
+  "Yone": {
+    "regions": ["Ionia"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Assassin", "Fighter"],
+    "resource": "Manaless",
+    "ranges": ["Melee"],
+    "year": 2020,
+    "traits": ["Knockup", "True Damage", "Shield", "Dash", "Blink"]
+  },
+  "Yorick": {
+    "regions": ["Shadow Isles"],
+    "species": ["Human", "Undead/Spirit"],
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2011,
+    "traits": ["Wall", "Knockup"]
+  },
+  "Yunara": {
+    "regions": ["Ionia"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Marksman"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2025,
+    "traits": ["Dash", "Untargetable"]
+  },
+  "Yuumi": {
+    "regions": ["Bandle City"],
+    "species": "Monster/Beast",
+    "gender": "Female",
+    "roles": ["Support", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2019,
+    "traits": ["Root", "Untargetable", "Shield", "Dash"]
+  },
+  "Zaahen": {
+    "regions": ["Ionia", "Shurima", "Runeterra"],
+    "species": "Darkin",
+    "gender": "Male",
+    "roles": ["Fighter", "Tank"],
+    "resource": "Mana",
+    "ranges": ["Melee"],
+    "year": 2024,
+    "traits": ["Knockup", "Dash", "Revive"]
+  },
+  "Zac": {
+    "regions": ["Zaun"],
+    "species": ["Golem/Construct", "Monster/Beast"],
+    "gender": "Indeterminate",
+    "roles": ["Tank", "Support", "Fighter"],
+    "resource": "Health/Other",
+    "ranges": ["Melee"],
+    "year": 2013,
+    "traits": ["Knockup", "Dash", "Revive", "Root"]
+  },
+  "Zed": {
+    "regions": ["Ionia"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Assassin"],
+    "resource": "Energy",
+    "ranges": ["Melee"],
+    "year": 2012,
+    "traits": ["Blink", "Untargetable", "Dash"]
+  },
+  "Zeri": {
+    "regions": ["Zaun"],
+    "species": "Human",
+    "gender": "Female",
+    "roles": ["Marksman"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2022,
+    "traits": ["Dash"]
+  },
+  "Ziggs": {
+    "regions": ["Bandle City", "Zaun", "Piltover"],
+    "species": "Yordle",
+    "gender": "Male",
+    "roles": ["Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2012,
+    "traits": ["Knockup", "Global Ult", "Dash"]
+  },
+  "Zilean": {
+    "regions": ["Shurima", "Runeterra"],
+    "species": "Human",
+    "gender": "Male",
+    "roles": ["Support", "Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2009,
+    "traits": ["Stun", "Revive"]
+  },
+  "Zoe": {
+    "regions": ["Targon"],
+    "species": ["Human", "Aspect/Celestial"],
+    "gender": "Female",
+    "roles": ["Mage"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2017,
+    "traits": ["Sleep", "Blink", "True Damage"]
+  },
+  "Zyra": {
+    "regions": ["Ixtal", "Shurima"],
+    "species": ["Monster/Beast", "Undead/Spirit"],
+    "gender": "Female",
+    "roles": ["Mage", "Support"],
+    "resource": "Mana",
+    "ranges": ["Ranged"],
+    "year": 2012,
+    "traits": ["Root", "Knockup"]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "_comment": "Riot Universe champion-browse `associated-faction-slug` -> our REGION criterion name. A null value means the faction is not one of our region criteria: the champion then belongs to no region (stored as ['Runeterra'], which never matches a hex). Source: https://universe-meeps.leagueoflegends.com/v1/en_us/champion-browse/index.json",
+  "map": {
+    "ionia": "Ionia",
+    "noxus": "Noxus",
+    "piltover": "Piltover",
+    "zaun": "Zaun",
+    "demacia": "Demacia",
+    "freljord": "Freljord",
+    "shurima": "Shurima",
+    "shadow-isles": "Shadow Isles",
+    "bilgewater": "Bilgewater",
+    "bandle-city": "Bandle City",
+    "mount-targon": "Targon",
+    "void": "Void",
+    "ixtal": "Ixtal",
+    "unaffiliated": null
+  }
+}
